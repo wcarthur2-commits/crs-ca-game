@@ -1,0 +1,109 @@
+{
+ "schema": "unverified",
+ "items": [
+  {
+   "id": "UC1",
+   "text": "Amended-CRS (CRS 2.0) rules for Canada come from Bill C-31, which had not received Royal Assent on 2026-11-27. Wording and dates may change.",
+   "applies_to": "every item citing source C31, NWMM26, NWMM26N, FIN25, BUD24, BUD25",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "UC2",
+   "text": "CRA pages on canada.ca could not be re-downloaded on 2026-11-27 (connection refused for scripts); texts are the 2026-11-18 copies. The guidance revision date (July 2, 2026) was re-confirmed live.",
+   "applies_to": "CRA_SLIPS, CRA_XML27, CRA_XML28, CRA_WN27",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "UC3",
+   "text": "Budget 2024 proposed removing LSVCCs from the non-reporting FI list and a new LSVCC excluded account. Income Tax Regulations s.9005(a) (consolidated to 2026-11-12) still prescribes LSVCCs as non-reporting FIs, CRA guidance para 3.51 (July 2, 2026) no longer lists them, and Bill C-31 cl.91-97 do not contain the change. Implementation not confirmed.",
+   "applies_to": "ca-nrfi",
+   "kb": "crs2/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "UC4",
+   "text": "No Canadian statutory text on dual residence (no treaty tie-breaker) was found in Bill C-31 Part XIX clauses; the rule shown comes from CRA guidance (Chapter 8, Sandro example).",
+   "applies_to": "ca-dual",
+   "kb": "crs2/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "UCC1",
+   "text": "Final enacted text, Royal Assent date and chapter of Bill C-31 (Part XXI): not available; bill at third reading in the House on 2026-11-27.",
+   "applies_to": "cc-status",
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "UCC2",
+   "text": "Effect of Royal Assent after January 1, 2027 on the 2027 application year: no official statement found.",
+   "applies_to": "cc-status",
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "UCC3",
+   "text": "Canada's first CARF exchange date: only the OECD 'by 2028' list; no CRA or Finance date.",
+   "applies_to": "cc-oecd",
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "UCC4",
+   "text": "Whether Canada has activated CARF MCAA exchange relationships (Section 7 notifications): not found.",
+   "applies_to": "cc-oecd",
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "UCC5",
+   "text": "Prescribed form for the Part XXI information return: not published (only the bill names it in ITR 205(3)).",
+   "applies_to": "cc-file",
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "UCC6",
+   "text": "CRA list of partner jurisdictions for Part XXI: not published.",
+   "applies_to": "cc-rcasp",
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "UCC7",
+   "text": "Manner of the s.297(7) notification to the Minister: not specified.",
+   "applies_to": "cc-rcasp",
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "UCC8",
+   "text": "CRA guidance, XML schema and filing channel for Part XXI: not published (CRA XML page modified 2026-10-16 lists Parts XVIII, XIX and XX only).",
+   "applies_to": "cc-file",
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "UCC10",
+   "text": "Whether ITA s.162(7), (7.01) and (7.02) apply to Part XXI returns and RCASP failures: not officially explained.",
+   "applies_to": "cc-enf",
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "UCC11",
+   "text": "Practical scope of \"carries on a business in Canada\" (s.297(1)(d)) versus the OECD \"regular place of business\": not explained officially.",
+   "applies_to": "cc-cmp",
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "UCC13",
+   "text": "Interaction with PCMLTFA/FINTRAC registration and KYC rules referenced in the AML/KYC definition: not researched from FINTRAC sources.",
+   "applies_to": "cc-dd",
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  }
+ ],
+ "pending_slots": []
+}

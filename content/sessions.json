@@ -1,0 +1,287 @@
+{
+ "id": "sessions",
+ "track": "INTEG",
+ "updated": "2026-11-27",
+ "note": "Reference only: session presets and draw rules. The app team may change them.",
+ "presets": [
+  {
+   "id": "p5",
+   "minutes": 5,
+   "draw": {
+    "short_items": [
+     3,
+     5
+    ],
+    "from": [
+     "quiz",
+     "flashcards"
+    ],
+    "max_minutes_per_item": 1
+   },
+   "news": 0
+  },
+  {
+   "id": "p15",
+   "minutes": 15,
+   "draw": {
+    "levels": "budget",
+    "news": 1,
+    "max_long": 1
+   }
+  },
+  {
+   "id": "p30",
+   "minutes": 30,
+   "draw": {
+    "levels": "budget",
+    "news": 2,
+    "max_long": 2
+   }
+  },
+  {
+   "id": "custom",
+   "minutes": null,
+   "draw": {
+    "levels": "budget",
+    "news": "minutes // 15"
+   }
+  }
+ ],
+ "rules": [
+  "Budget = minutes - news cards x 0.5 minutes",
+  "Avoid two levels of the same kind in a row on the first pass",
+  "Filter by track: only levels/quiz/flashcards of that track",
+  "5 minutes: draw from items with minutes <= 1"
+ ],
+ "tonight": {
+  "rotation_by_weekday": {
+   "0": [
+    "story",
+    "quiz"
+   ],
+   "1": [
+    "match"
+   ],
+   "2": [
+    "sort",
+    "order"
+   ],
+   "3": [
+    "spot"
+   ],
+   "4": [
+    "story"
+   ],
+   "5": [
+    "quiz"
+   ],
+   "6": [
+    "build",
+    "write"
+   ]
+  },
+  "seed": "YYYYMMDD",
+  "note": "Same level all day for a given date (seed YYYYMMDD); show one news card after it. CA has no case, so Sunday uses story/quiz. If a track has no non-long level of the day's kind, the app falls back to any non-long level of that track. short_items: verified 1-minute quiz/flashcard ids per track for a quick 3-5 item add-on.",
+  "levels_by_track": {
+   "CRS2": {
+    "match": [
+     "L2C-001",
+     "L2C-002",
+     "L2C-003"
+    ],
+    "sort": [
+     "L2C-004",
+     "L2C-005",
+     "L2C-006"
+    ],
+    "order": [
+     "L2C-007",
+     "L2C-008",
+     "L2C-009"
+    ],
+    "spot": [
+     "L2C-010",
+     "L2C-011",
+     "L2C-012"
+    ],
+    "story": [
+     "L2C-013",
+     "L2C-014",
+     "L2C-015"
+    ],
+    "build": [
+     "L2C-016",
+     "L2C-017",
+     "L2C-018"
+    ],
+    "write": [
+     "L2C-019",
+     "L2C-020",
+     "L2C-021"
+    ],
+    "quiz": [
+     "L2C-022",
+     "L2C-023",
+     "L2C-024"
+    ]
+   },
+   "CARF": {
+    "match": [
+     "LCC-001",
+     "LCC-008"
+    ],
+    "sort": [
+     "LCC-002",
+     "LCC-003",
+     "LCC-009"
+    ],
+    "order": [
+     "LCC-004"
+    ],
+    "spot": [
+     "LCC-005",
+     "LCC-010"
+    ],
+    "story": [
+     "LCC-007"
+    ]
+   },
+   "INTEG": {
+    "match": [
+     "LIC-002"
+    ],
+    "sort": [
+     "LIC-001"
+    ]
+   }
+  },
+  "short_items": {
+   "CRS2": [
+    "Q2C-0001",
+    "Q2C-0449",
+    "Q2C-0014",
+    "Q2C-0033",
+    "Q2C-0049",
+    "Q2C-0065",
+    "Q2C-0081",
+    "Q2C-0098",
+    "Q2C-0114",
+    "Q2C-0131",
+    "Q2C-0147",
+    "Q2C-0163",
+    "Q2C-0180",
+    "Q2C-0196",
+    "Q2C-0212",
+    "Q2C-0228",
+    "Q2C-0245",
+    "Q2C-0261",
+    "Q2C-0277",
+    "Q2C-0293",
+    "Q2C-0309",
+    "Q2C-0326",
+    "Q2C-0343",
+    "Q2C-0359",
+    "Q2C-0375",
+    "Q2C-0392",
+    "Q2C-0410",
+    "Q2C-0428",
+    "Q2C-0445",
+    "Q2C-0463",
+    "F2C-001",
+    "F2C-011",
+    "F2C-021",
+    "F2C-031",
+    "F2C-041",
+    "F2C-051",
+    "F2C-061",
+    "F2C-071",
+    "F2C-081",
+    "F2C-091"
+   ],
+   "CARF": [
+    "QCC-0001",
+    "QCC-0013",
+    "QCC-0031",
+    "QCC-0052",
+    "QCC-0069",
+    "QCC-0085",
+    "QCC-0101",
+    "QCC-0119",
+    "QCC-0135",
+    "QCC-0151",
+    "QCC-0167",
+    "QCC-0183",
+    "QCC-0199",
+    "QCC-0215",
+    "QCC-0231",
+    "QCC-0247",
+    "QCC-0266",
+    "QCC-0284",
+    "QCC-0300",
+    "QCC-0317",
+    "QCC-0333",
+    "QCC-0349",
+    "QCC-0366",
+    "QCC-0382",
+    "QCC-0399",
+    "QCC-0416",
+    "QCC-0434",
+    "QCC-0451",
+    "QCC-0467",
+    "QCC-0483",
+    "FCC-001",
+    "FCC-007",
+    "FCC-013",
+    "FCC-019",
+    "FCC-025",
+    "FCC-031",
+    "FCC-037",
+    "FCC-043",
+    "FCC-049",
+    "FCC-055"
+   ],
+   "INTEG": [
+    "QIA-0003",
+    "QIA-0043",
+    "QIA-0002",
+    "QIA-0006",
+    "QIA-0010",
+    "QIA-0013",
+    "QIA-0016",
+    "QIA-0019",
+    "QIA-0022",
+    "QIA-0025",
+    "QIA-0029",
+    "QIA-0032",
+    "QIA-0035",
+    "QIA-0038",
+    "QIA-0041",
+    "QIA-0045",
+    "QIA-0048",
+    "QIA-0051",
+    "QIA-0055",
+    "QIA-0058",
+    "QIC-0001",
+    "QIC-0004",
+    "QIC-0007",
+    "QIC-0010",
+    "QIC-0013",
+    "QIC-0016",
+    "QIC-0019",
+    "QIC-0022",
+    "QIC-0025",
+    "QIC-0028",
+    "FIC-001",
+    "FIC-002",
+    "FIC-003",
+    "FIC-004",
+    "FIC-005",
+    "FIC-006",
+    "FIC-007",
+    "FIC-008",
+    "FIC-009",
+    "FIC-010"
+   ]
+  }
+ }
+}

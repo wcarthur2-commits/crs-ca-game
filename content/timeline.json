@@ -1,0 +1,454 @@
+{
+ "schema": "timeline",
+ "items": [
+  {
+   "id": "TLC-01",
+   "track": "CRS2",
+   "date": "2017-07-01",
+   "title": "Part XIX (CRS 1.0) due diligence starts in Canada",
+   "short": "Part XIX (CRS 1.0) due diligence starts in Canada",
+   "detail": "Preexisting accounts are those maintained on June 30, 2017; new accounts are opened after June 2017 (ITA s.270(1)).",
+   "nature": "In force",
+   "kind": "enacted",
+   "sources": [
+    "CRA_CRS",
+    "ITA"
+   ],
+   "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/enhanced-financial-account-information-reporting/reporting-sharing-financial-account-information-other-jurisdictions/guidance-on-common-reporting-standard-part-income-tax-act.html",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLC-02",
+   "track": "CRS2",
+   "date": "2023-06-08",
+   "title": "OECD Council revises the CRS Recommendation (2023 amendments)",
+   "short": "OECD Council revises the CRS Recommendation (2023 amendments)",
+   "detail": "OECD (2023): the Recommendation \"was adopted by the OECD Council on 15 July 2014 and revised on 8 June 2023\".",
+   "nature": "OECD standard",
+   "kind": "event",
+   "sources": [
+    "OECD2023"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLK-01",
+   "track": "CARF",
+   "date": "2023-11-10",
+   "title": "Joint statement: commitment to implement CARF",
+   "short": "Joint statement: commitment to implement CARF",
+   "detail": "Canada joined the joint statement aiming for exchanges to commence by 2027, subject to national legislative procedures.",
+   "nature": "Political commitment",
+   "kind": "event",
+   "sources": [
+    "CC_STMT23"
+   ],
+   "source_url": "https://www.canada.ca/en/department-finance/news/2023/11/collective-engagement-to-implement-the-crypto-asset-reporting-framework.html",
+   "status": "verified",
+   "unverified_reason": null,
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLC-03",
+   "track": "CRS2",
+   "date": "2024-04-16",
+   "title": "Budget 2024 proposes CARF and the amended CRS, to apply from 2026",
+   "short": "Budget 2024 proposes CARF and the amended CRS, to apply from 2026",
+   "detail": "Date from the Budget 2024 page metadata (dcterms.issued 2024-04-16).",
+   "nature": "Budget proposal",
+   "kind": "proposed",
+   "sources": [
+    "BUD24"
+   ],
+   "source_url": "https://budget.canada.ca/2024/report-rapport/tm-mf-en.html",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLK-02",
+   "track": "CARF",
+   "date": "2024-04-16",
+   "title": "Budget 2024 proposes CARF for Canada",
+   "short": "Budget 2024 proposes CARF for Canada",
+   "detail": "Budget 2024 proposed to implement the CARF, then to apply from the 2026 calendar year.",
+   "nature": "Announcement",
+   "kind": "event",
+   "sources": [
+    "BUD24"
+   ],
+   "source_url": "https://budget.canada.ca/2024/report-rapport/tm-mf-en.html",
+   "status": "verified",
+   "unverified_reason": null,
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLC-04",
+   "track": "CRS2",
+   "date": "2024-11-22",
+   "title": "Canada signs the Addendum to the CRS MCAA",
+   "short": "Canada signs the Addendum to the CRS MCAA",
+   "detail": null,
+   "nature": "International agreement",
+   "kind": "event",
+   "sources": [
+    "OECD_ADD"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/addendum-crs-mcaa-signatories.pdf",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLK-03",
+   "track": "CARF",
+   "date": "2024-11-22",
+   "title": "Canada signs the CARF MCAA",
+   "short": "Canada signs the CARF MCAA",
+   "detail": "OECD signatory list (status as of 30 October 2026): \"7. CANADA 22-11-2024\".",
+   "nature": "International agreement",
+   "kind": "event",
+   "sources": [
+    "CC_MCAA"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/carf-mcaa-signatories.pdf",
+   "status": "verified",
+   "unverified_reason": null,
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLC-05",
+   "track": "CRS2",
+   "date": "2025-08-15",
+   "title": "Finance releases draft legislation (Part XIX amendments, then for 2026)",
+   "short": "Finance releases draft legislation (Part XIX amendments, then for 2026)",
+   "detail": "Date from Budget 2025 (\"Legislative and regulatory proposals released on August 15, 2025\"); page date 2025-08-13.",
+   "nature": "Draft legislation",
+   "kind": "proposed",
+   "sources": [
+    "FIN25",
+    "BUD25"
+   ],
+   "source_url": "https://fin.canada.ca/drleg-apl/2025/ita-lir-0825-l-eng.html",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLK-04",
+   "track": "CARF",
+   "date": "2025-08-15",
+   "title": "Draft Part XXI released for consultation",
+   "short": "Draft Part XXI released for consultation",
+   "detail": "Finance draft legislation added Part XXI, then applying to 2026. Superseded by Bill C-31.",
+   "nature": "Draft (superseded)",
+   "kind": "event",
+   "sources": [
+    "FIN25",
+    "CC_NEWS25"
+   ],
+   "source_url": "https://fin.canada.ca/drleg-apl/2025/ita-lir-0825-l-eng.html",
+   "status": "verified",
+   "unverified_reason": null,
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLC-06",
+   "track": "CRS2",
+   "date": "2025-11-04",
+   "title": "Budget 2025 defers CARF and amended CRS to January 1, 2027",
+   "short": "Budget 2025 defers CARF and amended CRS to January 1, 2027",
+   "detail": "Budget tabled November 4, 2025 (Bill C-31 long title); CARF and CRS \"subject to a deferred application date of January 1, 2027\".",
+   "nature": "Budget proposal",
+   "kind": "proposed",
+   "sources": [
+    "BUD25",
+    "LEGIS"
+   ],
+   "source_url": "https://budget.canada.ca/2025/report-rapport/tm-mf-en.html",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLK-05",
+   "track": "CARF",
+   "date": "2025-11-04",
+   "title": "Budget 2025 defers CARF to January 1, 2027",
+   "short": "Budget 2025 defers CARF to January 1, 2027",
+   "detail": "Budget 2025 listed CARF and CRS as subject to a deferred application date of January 1, 2027.",
+   "nature": "Announcement",
+   "kind": "event",
+   "sources": [
+    "BUD25"
+   ],
+   "source_url": "https://budget.canada.ca/2025/report-rapport/tm-mf-en.html",
+   "status": "verified",
+   "unverified_reason": null,
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLC-07",
+   "track": "CRS2",
+   "date": "2026-05-06",
+   "title": "Bill C-31 introduced and read a first time (House of Commons)",
+   "short": "Bill C-31 introduced and read a first time (House of Commons)",
+   "detail": null,
+   "nature": "Bill",
+   "kind": "event",
+   "sources": [
+    "LEGIS",
+    "C31"
+   ],
+   "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLK-06",
+   "track": "CARF",
+   "date": "2026-05-06",
+   "title": "Bill C-31 first reading (Part XXI in clause 99)",
+   "short": "Bill C-31 first reading (Part XXI in clause 99)",
+   "detail": "Bill C-31, Budget 2025 Implementation Act, No. 2, introduced in the House of Commons.",
+   "nature": "Bill",
+   "kind": "proposed",
+   "sources": [
+    "CC_LEGIS2",
+    "C31"
+   ],
+   "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027.",
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLC-08",
+   "track": "CRS2",
+   "date": "2026-06-03",
+   "title": "Bill C-31 passes second reading (House of Commons)",
+   "short": "Bill C-31 passes second reading (House of Commons)",
+   "detail": null,
+   "nature": "Bill",
+   "kind": "event",
+   "sources": [
+    "LEGIS"
+   ],
+   "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLC-09",
+   "track": "CRS2",
+   "date": "2026-07-02",
+   "title": "CRA revises its CRS guidance for the 2027 amendments (based on the NWMM)",
+   "short": "CRA revises its CRS guidance for the 2027 amendments (based on the NWMM)",
+   "detail": null,
+   "nature": "Guidance",
+   "kind": "event",
+   "sources": [
+    "CRA_CRS"
+   ],
+   "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/enhanced-financial-account-information-reporting/reporting-sharing-financial-account-information-other-jurisdictions/guidance-on-common-reporting-standard-part-income-tax-act.html",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLC-10",
+   "track": "CRS2",
+   "date": "2026-10-30",
+   "title": "Bill C-31: committee stage completed",
+   "short": "Bill C-31: committee stage completed",
+   "detail": null,
+   "nature": "Bill",
+   "kind": "event",
+   "sources": [
+    "LEGIS"
+   ],
+   "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLC-11",
+   "track": "CRS2",
+   "date": "2026-11-24",
+   "title": "Bill C-31: report stage completed; third reading debate under way",
+   "short": "Bill C-31: report stage completed; third reading debate under way",
+   "detail": null,
+   "nature": "Bill",
+   "kind": "event",
+   "sources": [
+    "LEGIS"
+   ],
+   "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLK-07",
+   "track": "CARF",
+   "date": "2026-11-26",
+   "title": "Bill C-31 at third reading in the House",
+   "short": "Bill C-31 at third reading in the House",
+   "detail": "Debate at third reading on November 26, 2026. No Royal Assent as of 2026-11-27.",
+   "nature": "Bill",
+   "kind": "proposed",
+   "sources": [
+    "CC_LEGIS2"
+   ],
+   "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027.",
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLC-14",
+   "track": "CRS2",
+   "date": "2026-11-27",
+   "title": "Royal Assent of Bill C-31: not given yet; no date announced",
+   "short": "Royal Assent of Bill C-31: not given yet; no date announced",
+   "detail": null,
+   "nature": "Unknown",
+   "kind": "unannounced",
+   "sources": [
+    "LEGIS"
+   ],
+   "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+   "status": "UNVERIFIED",
+   "unverified_reason": "No Royal Assent as of 2026-11-27; no official date announced. Shown so the UI can display it as unknown.",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLC-12",
+   "track": "CRS2",
+   "date": "2027-01-01",
+   "title": "Proposed start of amended CRS (applies to 2027 and later calendar years)",
+   "short": "Proposed start of amended CRS (applies to 2027 and later calendar years)",
+   "detail": "Bill C-31 cl.91(15): \"apply to the 2027 and subsequent calendar years\". Not law until Royal Assent.",
+   "nature": "Proposed application date",
+   "kind": "proposed",
+   "sources": [
+    "C31",
+    "BUD25"
+   ],
+   "source_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLK-08",
+   "track": "CARF",
+   "date": "2027-01-01",
+   "title": "Proposed first CARF reporting year begins",
+   "short": "Proposed first CARF reporting year begins",
+   "detail": "Clause 99(2): Part XXI applies to the 2027 and subsequent calendar years (if enacted).",
+   "nature": "Proposed",
+   "kind": "proposed",
+   "sources": [
+    "C31"
+   ],
+   "source_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027.",
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLK-09",
+   "track": "CARF",
+   "date": "2027-12-31",
+   "title": "Preexisting-user review deadline (before 2028)",
+   "short": "Preexisting-user review deadline (before 2028)",
+   "detail": "Proposed s.299(6): due diligence for preexisting crypto-asset users before 2028.",
+   "nature": "Proposed",
+   "kind": "proposed",
+   "sources": [
+    "C31"
+   ],
+   "source_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027.",
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLK-11",
+   "track": "CARF",
+   "date": "2028",
+   "title": "First CARF exchanges by 2028 (OECD list)",
+   "short": "First CARF exchanges by 2028 (OECD list)",
+   "detail": "OECD Global Forum list: Canada is among jurisdictions undertaking first exchanges by 2028. No CRA date published.",
+   "nature": "OECD commitment",
+   "kind": "planned",
+   "sources": [
+    "CC_COMMIT"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/commitments-carf.pdf",
+   "status": "verified",
+   "unverified_reason": null,
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLC-13",
+   "track": "CRS2",
+   "date": "2028-05-01",
+   "title": "First Part XIX return covering 2027 due (before May 2, 2028) if the bill is enacted",
+   "short": "First Part XIX return covering 2027 due (before May 2, 2028) if the bill is enac",
+   "detail": "ITA s.278(1): file \"before May 2 of each calendar year\". Applying it to 2027 data assumes Bill C-31 becomes law.",
+   "nature": "Filing deadline (derived)",
+   "kind": "proposed",
+   "sources": [
+    "ITA",
+    "C31"
+   ],
+   "source_url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/page-229.html",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "TLK-10",
+   "track": "CARF",
+   "date": "2028-05-01",
+   "title": "First Part XXI return due (before May 2, 2028)",
+   "short": "First Part XXI return due (before May 2, 2028)",
+   "detail": "Proposed s.300(1): file before May 2 for the preceding calendar year; for 2027 that is before May 2, 2028 (inference).",
+   "nature": "Proposed",
+   "kind": "proposed",
+   "sources": [
+    "C31"
+   ],
+   "source_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027. The date \"before May 2, 2028\" is derived from proposed s.300(1) (\"before May 2\" of the following year) and clause 99(2) (2027 is the first year); it is not a date published by the CRA or Finance.",
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  }
+ ]
+}

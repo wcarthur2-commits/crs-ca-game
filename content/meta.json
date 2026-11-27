@@ -1,0 +1,96 @@
+{
+ "schema_version": "1.0.0",
+ "jurisdiction": "CA",
+ "language": "en",
+ "content_version": "2026.11.27-54",
+ "generated_at": "2026-11-27T06:14:00-05:00",
+ "last_checked": "2026-11-27T04:45:00-05:00",
+ "last_checked_note": "LEGISinfo C-31 status, Justice Laws consolidation date and CRA guidance revision date re-checked.",
+ "status_as_of": "2026-11-27",
+ "tracks": {
+  "CRS2": "CRS 2.0 (amended CRS) - Canada",
+  "CARF": "CARF - Canada",
+  "INTEG": "Integrated management"
+ },
+ "timezone": "America/Toronto",
+ "files": [
+  "badges.json",
+  "case.json",
+  "changelog.json",
+  "comparison.json",
+  "diagrams.json",
+  "elements.json",
+  "flashcards.json",
+  "industries.json",
+  "levels.json",
+  "library.json",
+  "meta.json",
+  "news.json",
+  "provisions.json",
+  "quiz.json",
+  "roles.json",
+  "sessions.json",
+  "sources.json",
+  "terms.json",
+  "timeline.json",
+  "trees.json",
+  "unverified.json"
+ ],
+ "generator": "tools/build_content.py",
+ "disclaimer": "Educational use only. Not tax or legal advice. Canada's amended-CRS and CARF rules are in Bill C-31, which is not law until Royal Assent.",
+ "targets": {
+  "CRS2": {
+   "quiz": 500,
+   "short_min": 30
+  },
+  "CARF": {
+   "quiz": 500,
+   "short_min": 30
+  },
+  "INTEG": {
+   "quiz": 120,
+   "short_min": 30
+  }
+ },
+ "enforce_targets": [],
+ "changelog_baseline": {
+  "field": "baseline",
+  "baseline_date": "2026-11-27",
+  "meaning": "baseline:true = initial build entries (UI need not mark them as new); later entries baseline:false"
+ },
+ "terms_total": 101,
+ "provisions_total": 207,
+ "kb_files": [
+  "crs2/kb_001",
+  "carf/kb_001",
+  "integ/kb_carf_001",
+  "integ/kb_crs2_001"
+ ],
+ "batch_files": [
+  "crs2/batch_001",
+  "crs2/batch_002",
+  "crs2/batch_003",
+  "crs2/batch_004",
+  "crs2/batch_005",
+  "crs2/batch_006",
+  "crs2/batch_007",
+  "crs2/batch_008",
+  "crs2/batch_009",
+  "crs2/batch_010",
+  "crs2/batch_011",
+  "crs2/batch_012",
+  "carf/batch_001",
+  "carf/batch_002",
+  "carf/batch_003",
+  "carf/batch_004",
+  "carf/batch_005",
+  "carf/batch_006",
+  "carf/batch_007",
+  "carf/batch_008",
+  "carf/batch_009",
+  "carf/batch_010",
+  "carf/batch_011",
+  "integ/batch_carf_001",
+  "integ/batch_crs2_001"
+ ]
+}

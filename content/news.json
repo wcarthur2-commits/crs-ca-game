@@ -1,0 +1,70 @@
+{
+ "schema": "news",
+ "order": "newest first; prepend new cards",
+ "items": [
+  {
+   "id": "NC-2026-11-24-01",
+   "track": "CRS2",
+   "date": "2026-11-24",
+   "title": "Bill C-31 clears report stage",
+   "short": "Amended CRS is still a bill: third reading in the House, no Royal Assent yet.",
+   "detail": "Amended CRS is still a bill: third reading in the House, no Royal Assent yet.",
+   "quotes": [
+    {
+     "text": "At third reading in the House of Commons",
+     "pin": "LEGISinfo status field",
+     "source_id": "LEGIS",
+     "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "LEGIS"
+   ],
+   "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+   "status": "proposed",
+   "verification": "verified",
+   "unverified_reason": null,
+   "element_ids": [
+    "ca-status"
+   ],
+   "minutes": 0.5,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "NC-2026-07-02-01",
+   "track": "CRS2",
+   "date": "2026-07-02",
+   "title": "CRA updates its CRS guidance for 2027",
+   "short": "CRA guidance covers the 2027 changes (based on the NWMM); enacted law prevails.",
+   "detail": "CRA guidance covers the 2027 changes (based on the NWMM); enacted law prevails.",
+   "quotes": [
+    {
+     "text": "If there are any discrepancies between the amendments published in the NWMM and the amendments that will receive Royal Assent, the legislation as enacted should be applied and this Guidance will be updated accordingly.",
+     "pin": "Summary of the revisions published on July 2, 2026",
+     "source_id": "CRA_CRS",
+     "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/enhanced-financial-account-information-reporting/reporting-sharing-financial-account-information-other-jurisdictions/guidance-on-common-reporting-standard-part-income-tax-act.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRA_CRS"
+   ],
+   "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/enhanced-financial-account-information-reporting/reporting-sharing-financial-account-information-other-jurisdictions/guidance-on-common-reporting-standard-part-income-tax-act.html",
+   "status": "proposed",
+   "verification": "verified",
+   "unverified_reason": null,
+   "element_ids": [
+    "ca-status"
+   ],
+   "minutes": 0.5,
+   "updated": "2026-11-27"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "schema": "comparison",
+ "items": [
+  {
+   "id": "cmp-hk-ca",
+   "track": "CRS2",
+   "title": "Hong Kong vs Canada: amended CRS",
+   "short": "Same OECD standard, different law, dates and status",
+   "detail": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "sources": [
+    "ITA",
+    "C31",
+    "LEGIS",
+    "HK_O8",
+    "OECD_ADD"
+   ],
+   "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+   "columns": {
+    "hk": "Hong Kong",
+    "ca": "Canada"
+   },
+   "caveat": "Canada column: Bill C-31 is not law yet (2026-11-27).",
+   "rows": [
+    {
+     "id": "law",
+     "topic": "Legal status of the amended CRS",
+     "hk": "Enacted: Ord. No. 8 of 2026 (enacted 13 November 2026)",
+     "ca": "Bill C-31 - third reading in the House of Commons, no Royal Assent (2026-11-27)",
+     "relation": "Different: Hong Kong is law, Canada is still a bill",
+     "sources": [
+      "HK_O8",
+      "LEGIS"
+     ],
+     "element_id": "ca-status"
+    },
+    {
+     "id": "start",
+     "topic": "Amended CRS applies from",
+     "hk": "1 January 2028 (Division 2 of Part 2 of Ord. No. 8)",
+     "ca": "2027 and subsequent calendar years (Bill C-31 cl.91(15), proposed)",
+     "relation": "Canada proposes to start one year earlier",
+     "sources": [
+      "HK_O8",
+      "C31"
+     ],
+     "element_id": "ca-status"
+    },
+    {
+     "id": "dual",
+     "topic": "Dual residence on self-certifications",
+     "hk": "Statute: Sch 17D Pt 7 s.2B, no reliance on tiebreaker rules",
+     "ca": "CRA guidance (Sandro example): after 2026 declare all residences; no matching Bill C-31 Part XIX clause found",
+     "relation": "Same outcome, different legal basis",
+     "sources": [
+      "HK_O8",
+      "CRA_CRS"
+     ],
+     "element_id": "ca-dual"
+    },
+    {
+     "id": "rj",
+     "topic": "Reportable jurisdictions",
+     "hk": "Listed in Schedule 17E to Cap. 112",
+     "ca": "Any jurisdiction other than Canada and the United States (ITA s.270(1))",
+     "relation": "Different approach: list vs all except two",
+     "sources": [
+      "ITA"
+     ],
+     "element_id": "ca-rp"
+    },
+    {
+     "id": "add",
+     "topic": "Addendum to the CRS MCAA",
+     "hk": "Not on the OECD signatory list (status 10 November 2026)",
+     "ca": "Signed 22 November 2024",
+     "relation": "Different",
+     "sources": [
+      "OECD_ADD"
+     ],
+     "element_id": "ca-oecd"
+    },
+    {
+     "id": "filing",
+     "topic": "Annual CRS return deadline",
+     "hk": "See IRD guidance (not compared here)",
+     "ca": "Before May 2 each year, electronic filing (ITA s.278)",
+     "relation": "Canada: statutory date",
+     "sources": [
+      "ITA"
+     ],
+     "element_id": "ca-file"
+    }
+   ],
+   "updated": "2026-11-27"
+  }
+ ]
+}

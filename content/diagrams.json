@@ -1,0 +1,583 @@
+{
+ "schema": "diagrams",
+ "items": [
+  {
+   "id": "dg-ca-crs2-map",
+   "track": "CRS2",
+   "title": "CRS 2.0 Canada: knowledge map",
+   "short": "Status -> scope -> due diligence -> reporting -> enforcement",
+   "detail": null,
+   "nodes": [
+    {
+     "id": "ca-status",
+     "label": "Legal status and timeline",
+     "group": "Status",
+     "element_id": "ca-status"
+    },
+    {
+     "id": "ca-oecd",
+     "label": "OECD standard and interpretation",
+     "group": "Status",
+     "element_id": "ca-oecd"
+    },
+    {
+     "id": "ca-fi",
+     "label": "Financial institutions and investment entities",
+     "group": "Scope",
+     "element_id": "ca-fi"
+    },
+    {
+     "id": "ca-emoney",
+     "label": "E-money products and CBDCs",
+     "group": "Scope",
+     "element_id": "ca-emoney"
+    },
+    {
+     "id": "ca-fa",
+     "label": "Financial assets, crypto and ACRS accounts",
+     "group": "Scope",
+     "element_id": "ca-fa"
+    },
+    {
+     "id": "ca-nrfi",
+     "label": "Non-reporting financial institutions",
+     "group": "Scope",
+     "element_id": "ca-nrfi"
+    },
+    {
+     "id": "ca-excl",
+     "label": "Excluded accounts",
+     "group": "Accounts",
+     "element_id": "ca-excl"
+    },
+    {
+     "id": "ca-rp",
+     "label": "Reportable persons and jurisdictions",
+     "group": "Scope",
+     "element_id": "ca-rp"
+    },
+    {
+     "id": "ca-cp",
+     "label": "Controlling persons",
+     "group": "Due diligence",
+     "element_id": "ca-cp"
+    },
+    {
+     "id": "ca-pind",
+     "label": "Preexisting individual accounts",
+     "group": "Due diligence",
+     "element_id": "ca-pind"
+    },
+    {
+     "id": "ca-pent",
+     "label": "Preexisting entity accounts",
+     "group": "Due diligence",
+     "element_id": "ca-pent"
+    },
+    {
+     "id": "ca-new",
+     "label": "New accounts and self-certification",
+     "group": "Due diligence",
+     "element_id": "ca-new"
+    },
+    {
+     "id": "ca-dual",
+     "label": "Dual residence and valid self-certification",
+     "group": "Due diligence",
+     "element_id": "ca-dual"
+    },
+    {
+     "id": "ca-rep",
+     "label": "What must be reported",
+     "group": "Reporting",
+     "element_id": "ca-rep"
+    },
+    {
+     "id": "ca-file",
+     "label": "Filing, service providers and records",
+     "group": "Administration",
+     "element_id": "ca-file"
+    },
+    {
+     "id": "ca-aa",
+     "label": "Anti-avoidance and penalties",
+     "group": "Enforcement",
+     "element_id": "ca-aa"
+    }
+   ],
+   "edges": [
+    {
+     "from": "ca-status",
+     "to": "ca-oecd",
+     "label": "related"
+    },
+    {
+     "from": "ca-oecd",
+     "to": "ca-status",
+     "label": "related"
+    },
+    {
+     "from": "ca-fi",
+     "to": "ca-emoney",
+     "label": "related"
+    },
+    {
+     "from": "ca-fi",
+     "to": "ca-nrfi",
+     "label": "related"
+    },
+    {
+     "from": "ca-emoney",
+     "to": "ca-excl",
+     "label": "related"
+    },
+    {
+     "from": "ca-emoney",
+     "to": "ca-fi",
+     "label": "related"
+    },
+    {
+     "from": "ca-fa",
+     "to": "ca-pind",
+     "label": "prereq"
+    },
+    {
+     "from": "ca-fa",
+     "to": "ca-pent",
+     "label": "prereq"
+    },
+    {
+     "from": "ca-nrfi",
+     "to": "ca-fi",
+     "label": "related"
+    },
+    {
+     "from": "ca-excl",
+     "to": "ca-emoney",
+     "label": "related"
+    },
+    {
+     "from": "ca-rp",
+     "to": "ca-dual",
+     "label": "related"
+    },
+    {
+     "from": "ca-cp",
+     "to": "ca-pent",
+     "label": "related"
+    },
+    {
+     "from": "ca-cp",
+     "to": "ca-rep",
+     "label": "related"
+    },
+    {
+     "from": "ca-pind",
+     "to": "ca-fa",
+     "label": "prereq"
+    },
+    {
+     "from": "ca-pent",
+     "to": "ca-cp",
+     "label": "related"
+    },
+    {
+     "from": "ca-pent",
+     "to": "ca-fa",
+     "label": "prereq"
+    },
+    {
+     "from": "ca-new",
+     "to": "ca-dual",
+     "label": "related"
+    },
+    {
+     "from": "ca-dual",
+     "to": "ca-new",
+     "label": "related"
+    },
+    {
+     "from": "ca-dual",
+     "to": "ca-rep",
+     "label": "related"
+    },
+    {
+     "from": "ca-rep",
+     "to": "ca-file",
+     "label": "prereq"
+    },
+    {
+     "from": "ca-rep",
+     "to": "ca-cp",
+     "label": "related"
+    },
+    {
+     "from": "ca-file",
+     "to": "ca-rep",
+     "label": "related"
+    },
+    {
+     "from": "ca-aa",
+     "to": "ca-file",
+     "label": "related"
+    }
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "sources": [
+    "ITA",
+    "C31"
+   ],
+   "source_url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/page-229.html",
+   "kb": "crs2/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "dg-ca-legal",
+   "track": "CRS2",
+   "title": "Legal layers (Canada)",
+   "short": "OECD -> Income Tax Act -> Bill C-31 (proposed) -> CRA guidance -> FI",
+   "detail": null,
+   "nodes": [
+    {
+     "id": "oecd",
+     "label": "OECD CRS + Commentary (2023 update)",
+     "layer": 1,
+     "element_id": "ca-oecd"
+    },
+    {
+     "id": "ita",
+     "label": "Income Tax Act Part XIX (law, CRS 1.0)",
+     "layer": 2,
+     "element_id": "ca-fi"
+    },
+    {
+     "id": "c31",
+     "label": "Bill C-31 cl.91-97 (proposed CRS 2.0)",
+     "layer": 2,
+     "element_id": "ca-status"
+    },
+    {
+     "id": "cra",
+     "label": "CRA guidance + XML specifications",
+     "layer": 3,
+     "element_id": "ca-file"
+    },
+    {
+     "id": "fi",
+     "label": "FI policies, systems and records",
+     "layer": 4,
+     "element_id": "ca-file"
+    }
+   ],
+   "edges": [
+    {
+     "from": "oecd",
+     "to": "ita"
+    },
+    {
+     "from": "oecd",
+     "to": "c31"
+    },
+    {
+     "from": "c31",
+     "to": "ita",
+     "label": "would amend"
+    },
+    {
+     "from": "ita",
+     "to": "cra"
+    },
+    {
+     "from": "c31",
+     "to": "cra",
+     "label": "CRA relies on NWMM"
+    },
+    {
+     "from": "cra",
+     "to": "fi"
+    }
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "sources": [
+    "OECD2023",
+    "ITA",
+    "C31",
+    "CRA_CRS"
+   ],
+   "source_url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/page-229.html",
+   "kb": "crs2/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "dg-ca-carf-map",
+   "track": "CARF",
+   "title": "CARF Canada: knowledge map",
+   "short": "Status -> scope -> users -> due diligence -> reporting -> enforcement",
+   "detail": null,
+   "nodes": [
+    {
+     "id": "cc-status",
+     "label": "CARF in Canada: status and timeline",
+     "group": "Status",
+     "element_id": "cc-status"
+    },
+    {
+     "id": "cc-oecd",
+     "label": "OECD standard, MCAA and exchange",
+     "group": "Status",
+     "element_id": "cc-oecd"
+    },
+    {
+     "id": "cc-scope",
+     "label": "Crypto-assets and relevant crypto-assets",
+     "group": "Scope",
+     "element_id": "cc-scope"
+    },
+    {
+     "id": "cc-rcasp",
+     "label": "RCASPs and the Canadian nexus",
+     "group": "Scope",
+     "element_id": "cc-rcasp"
+    },
+    {
+     "id": "cc-trans",
+     "label": "Relevant transactions",
+     "group": "Transactions",
+     "element_id": "cc-trans"
+    },
+    {
+     "id": "cc-users",
+     "label": "Crypto-asset users and reportable users",
+     "group": "Users",
+     "element_id": "cc-users"
+    },
+    {
+     "id": "cc-entity",
+     "label": "Entities, active entities and controlling persons",
+     "group": "Users",
+     "element_id": "cc-entity"
+    },
+    {
+     "id": "cc-dd",
+     "label": "Due diligence procedures",
+     "group": "Due diligence",
+     "element_id": "cc-dd"
+    },
+    {
+     "id": "cc-sc",
+     "label": "Self-certification and TIN",
+     "group": "Due diligence",
+     "element_id": "cc-sc"
+    },
+    {
+     "id": "cc-rep",
+     "label": "What an RCASP reports",
+     "group": "Reporting",
+     "element_id": "cc-rep"
+    },
+    {
+     "id": "cc-file",
+     "label": "Filing and record keeping",
+     "group": "Reporting",
+     "element_id": "cc-file"
+    },
+    {
+     "id": "cc-enf",
+     "label": "Anti-avoidance and penalties",
+     "group": "Enforcement",
+     "element_id": "cc-enf"
+    },
+    {
+     "id": "cc-cmp",
+     "label": "Canada vs the OECD model rules",
+     "group": "Comparison",
+     "element_id": "cc-cmp"
+    }
+   ],
+   "edges": [
+    {
+     "from": "cc-status",
+     "to": "cc-scope"
+    },
+    {
+     "from": "cc-scope",
+     "to": "cc-trans"
+    },
+    {
+     "from": "cc-rcasp",
+     "to": "cc-scope"
+    },
+    {
+     "from": "cc-trans",
+     "to": "cc-rep"
+    },
+    {
+     "from": "cc-users",
+     "to": "cc-dd"
+    },
+    {
+     "from": "cc-entity",
+     "to": "cc-users"
+    },
+    {
+     "from": "cc-dd",
+     "to": "cc-rep"
+    },
+    {
+     "from": "cc-sc",
+     "to": "cc-dd"
+    },
+    {
+     "from": "cc-rep",
+     "to": "cc-file"
+    },
+    {
+     "from": "cc-file",
+     "to": "cc-rep"
+    }
+   ],
+   "sources": [
+    "C31"
+   ],
+   "source_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+   "status": "verified",
+   "unverified_reason": null,
+   "kb": "carf/kb_001",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "dg-ca-integ-map",
+   "track": "INTEG",
+   "title": "Integrated management: knowledge map",
+   "short": "9 elements",
+   "detail": null,
+   "nodes": [
+    {
+     "id": "ic-fa",
+     "label": "Crypto as financial assets (CRS side)",
+     "group": "CRS and CARF links",
+     "element_id": "ic-fa"
+    },
+    {
+     "id": "ic-emoney",
+     "label": "E-money and CBDCs: CRS, not CARF",
+     "group": "CRS and CARF links",
+     "element_id": "ic-emoney"
+    },
+    {
+     "id": "ic-dual",
+     "label": "RCASP and RFI at the same time",
+     "group": "CRS and CARF links",
+     "element_id": "ic-dual"
+    },
+    {
+     "id": "ic-relief",
+     "label": "No double reporting of gross proceeds",
+     "group": "CRS and CARF links",
+     "element_id": "ic-relief"
+    },
+    {
+     "id": "ic-time",
+     "label": "CARF and CRS 2.0 timelines",
+     "group": "CRS and CARF links",
+     "element_id": "ic-time"
+    },
+    {
+     "id": "ia-gov",
+     "label": "Programme governance",
+     "group": "Management",
+     "element_id": "ia-gov"
+    },
+    {
+     "id": "ia-roles",
+     "label": "Accountability and good-practice roles",
+     "group": "Management",
+     "element_id": "ia-roles"
+    },
+    {
+     "id": "ia-sys",
+     "label": "Systems and data",
+     "group": "Management",
+     "element_id": "ia-sys"
+    },
+    {
+     "id": "ia-onb",
+     "label": "Shared onboarding and self-certification",
+     "group": "Management",
+     "element_id": "ia-onb"
+    }
+   ],
+   "edges": [
+    {
+     "from": "ic-fa",
+     "to": "ic-dual",
+     "label": "related"
+    },
+    {
+     "from": "ic-emoney",
+     "to": "ic-fa",
+     "label": "related"
+    },
+    {
+     "from": "ic-dual",
+     "to": "ic-relief",
+     "label": "related"
+    },
+    {
+     "from": "ic-dual",
+     "to": "ic-fa",
+     "label": "related"
+    },
+    {
+     "from": "ic-relief",
+     "to": "ic-dual",
+     "label": "prereq"
+    },
+    {
+     "from": "ic-time",
+     "to": "ic-relief",
+     "label": "related"
+    },
+    {
+     "from": "ia-gov",
+     "to": "ia-roles",
+     "label": "related"
+    },
+    {
+     "from": "ia-gov",
+     "to": "ia-sys",
+     "label": "related"
+    },
+    {
+     "from": "ia-roles",
+     "to": "ia-gov",
+     "label": "related"
+    },
+    {
+     "from": "ia-sys",
+     "to": "ia-gov",
+     "label": "related"
+    },
+    {
+     "from": "ia-sys",
+     "to": "ia-onb",
+     "label": "related"
+    },
+    {
+     "from": "ia-onb",
+     "to": "ia-sys",
+     "label": "related"
+    }
+   ],
+   "external_edges": [],
+   "status": "verified",
+   "unverified_reason": null,
+   "sources": [],
+   "source_url": null,
+   "kb": "build (generated from INTEG elements)",
+   "updated": "2026-11-27"
+  }
+ ]
+}

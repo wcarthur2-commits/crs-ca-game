@@ -1,0 +1,109 @@
+{
+ "schema": "industries",
+ "items": [
+  {
+   "id": "all",
+   "track": "INTEG",
+   "title": "All industries",
+   "short": "All industries",
+   "detail": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "notes": null,
+   "sources": [],
+   "source_url": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "bank",
+   "track": "INTEG",
+   "title": "Banks and credit unions",
+   "short": "Banks and credit unions",
+   "detail": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "notes": null,
+   "sources": [],
+   "source_url": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "sec",
+   "track": "INTEG",
+   "title": "Securities dealers",
+   "short": "Securities dealers",
+   "detail": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "notes": null,
+   "sources": [],
+   "source_url": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "fund",
+   "track": "INTEG",
+   "title": "Investment funds and managers",
+   "short": "Investment funds and managers",
+   "detail": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "notes": null,
+   "sources": [],
+   "source_url": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "ins",
+   "track": "INTEG",
+   "title": "Life insurers",
+   "short": "Life insurers",
+   "detail": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "notes": null,
+   "sources": [],
+   "source_url": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "trust",
+   "track": "INTEG",
+   "title": "Trust companies and trusts",
+   "short": "Trust companies and trusts",
+   "detail": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "notes": null,
+   "sources": [],
+   "source_url": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "emoney",
+   "track": "INTEG",
+   "title": "E-money and payment firms",
+   "short": "E-money and payment firms",
+   "detail": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "notes": null,
+   "sources": [],
+   "source_url": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "crypto",
+   "track": "INTEG",
+   "title": "Crypto-asset service providers",
+   "short": "Crypto-asset service providers",
+   "detail": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "notes": null,
+   "sources": [],
+   "source_url": null,
+   "updated": "2026-11-27"
+  }
+ ]
+}

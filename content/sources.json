@@ -1,0 +1,623 @@
+{
+ "schema": "sources",
+ "items": {
+  "ITA": {
+   "id": "ITA",
+   "title": "Income Tax Act (R.S.C. 1985, c. 1 (5th Supp.)), Part XIX (ss. 270-281) - consolidated",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/page-229.html",
+   "kind": "law",
+   "legal_status": "enacted",
+   "lang": "en",
+   "publisher": "Department of Justice Canada (Justice Laws)",
+   "version": "current to 2026-11-12, last amended 2026-06-18",
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/crs2/text/ita_partxix.txt",
+    "sources/crs2/text/ita_s2*.txt",
+    "sources/crs2/text/ita_s162.txt"
+   ],
+   "note": "CRS 1.0 as in force. XML consolidation https://laws-lois.justice.gc.ca/eng/XML/I-3.3.xml; every provision cross-checked against the section HTML pages (tools/check_ita.py).",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  "C31": {
+   "id": "C31",
+   "title": "Bill C-31 (45th Parl., 1st Sess.), Budget 2025 Implementation Act, No. 2 - first reading text (Part XIX: clauses 91-97)",
+   "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+   "kind": "bill",
+   "legal_status": "bill",
+   "lang": "en",
+   "publisher": "Parliament of Canada",
+   "version": "first reading 2026-05-06; wording of cl. 91-97 unchanged in the committee reprint C-31_2 (checked 2026-11-27)",
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/crs2/text/c31_first-reading.txt",
+    "sources/crs2/text/c31_partxix.txt"
+   ],
+   "note": "NOT LAW until Royal Assent. Committee reprint: https://www.parl.ca/Content/Bills/451/Government/C-31/C-31_2/C-31_2.PDF",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  "ITR": {
+   "id": "ITR",
+   "title": "Income Tax Regulations (C.R.C., c. 945), ss. 9005-9006 (prescribed non-reporting FIs and excluded accounts) - consolidated",
+   "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-9006.html",
+   "kind": "law",
+   "legal_status": "enacted",
+   "lang": "en",
+   "publisher": "Department of Justice Canada (Justice Laws)",
+   "version": "current to 2026-11-12, last amended 2026-11-04 (ss.9005-9006 unchanged since 2024, c. 15)",
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/crs2/text/itr_s9005.txt",
+    "sources/crs2/text/itr_s9006.txt"
+   ],
+   "note": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  "LEGIS": {
+   "id": "LEGIS",
+   "title": "LEGISinfo - Bill C-31 (45-1) status",
+   "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+   "kind": "parliament",
+   "legal_status": "other",
+   "lang": "en",
+   "publisher": "Parliament of Canada",
+   "version": "status at 2026-11-27: At third reading in the House of Commons; no Royal Assent",
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/crs2/text/legisinfo_c31_2026-11-27.txt"
+   ],
+   "note": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  "CRA_CRS": {
+   "id": "CRA_CRS",
+   "title": "CRA - Guidance on the Common Reporting Standard, Part XIX of the Income Tax Act (revised July 2, 2026)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/enhanced-financial-account-information-reporting/reporting-sharing-financial-account-information-other-jurisdictions/guidance-on-common-reporting-standard-part-income-tax-act.html",
+   "kind": "cra",
+   "legal_status": "guidance",
+   "lang": "en",
+   "publisher": "Canada Revenue Agency",
+   "version": "July 2, 2026 (archived full text of 2026-11-18; revision date re-confirmed live 2026-11-27)",
+   "accessed": "2026-11-18",
+   "text_files": [
+    "sources/crs2/text/cra_crs_guidance.txt",
+    "sources/crs2/text/cra_crs_guidance_webfetch_2026-11-27.md"
+   ],
+   "note": "Administrative guidance, not law. Its 2027 changes are based on the May 2026 NWMM (CRA itself says enacted legislation prevails).",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  "CRA_SLIPS": {
+   "id": "CRA_SLIPS",
+   "title": "CRA - Completing the Part XIX information return (slips and summary)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/financial-slips-summaries/partxix-information-return-international-exchange-information-financial-accounts-slips-summary/completing-partxix-information-return-slips-summary.html",
+   "kind": "cra",
+   "legal_status": "guidance",
+   "lang": "en",
+   "publisher": "Canada Revenue Agency",
+   "version": null,
+   "accessed": "2026-11-18",
+   "text_files": [
+    "sources/crs2/text/cra_partxix_completing.txt"
+   ],
+   "note": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  "CRA_XML27": {
+   "id": "CRA_XML27",
+   "title": "CRA - XML specification, Part XIX return, 2027 version 1",
+   "url": "https://www.canada.ca/en/revenue-agency/services/e-services/filing-information-returns-electronically-t4-t5-other-types-returns-overview/t619-2027/part-xix-2027.html",
+   "kind": "cra",
+   "legal_status": "guidance",
+   "lang": "en",
+   "publisher": "Canada Revenue Agency",
+   "version": null,
+   "accessed": "2026-11-18",
+   "text_files": [
+    "sources/crs2/text/cra_xml_partxix_2027V1.txt"
+   ],
+   "note": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  "CRA_XML28": {
+   "id": "CRA_XML28",
+   "title": "CRA - XML specification, Part XIX return, 2028 version 2",
+   "url": "https://www.canada.ca/en/revenue-agency/services/e-services/filing-information-returns-electronically-t4-t5-other-types-returns-overview/xml-specs/part-xix-2028.html",
+   "kind": "cra",
+   "legal_status": "guidance",
+   "lang": "en",
+   "publisher": "Canada Revenue Agency",
+   "version": null,
+   "accessed": "2026-11-18",
+   "text_files": [
+    "sources/crs2/text/cra_xml_partxix_2028V2.txt"
+   ],
+   "note": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  "CRA_WN27": {
+   "id": "CRA_WN27",
+   "title": "CRA - What's new for 2027 (information returns XML)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/e-services/filing-information-returns-electronically-t4-t5-other-types-returns-overview/whats-new-2027.html",
+   "kind": "cra",
+   "legal_status": "guidance",
+   "lang": "en",
+   "publisher": "Canada Revenue Agency",
+   "version": null,
+   "accessed": "2026-11-18",
+   "text_files": [
+    "sources/crs2/text/cra_xml_whatsnew_2027.txt"
+   ],
+   "note": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  "BUD24": {
+   "id": "BUD24",
+   "title": "Budget 2024 - Tax Measures: Supplementary Information (Crypto-Asset Reporting Framework and the Common Reporting Standard)",
+   "url": "https://budget.canada.ca/2024/report-rapport/tm-mf-en.html",
+   "kind": "finance",
+   "legal_status": "budget",
+   "lang": "en",
+   "publisher": "Department of Finance Canada",
+   "version": null,
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/crs2/text/budget2024_tm.txt"
+   ],
+   "note": "Budget proposal (April 16, 2024): announced application to 2026; later deferred.",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  "BUD25": {
+   "id": "BUD25",
+   "title": "Budget 2025 - Tax Measures: Supplementary Information (Previously Announced Measures)",
+   "url": "https://budget.canada.ca/2025/report-rapport/tm-mf-en.html",
+   "kind": "finance",
+   "legal_status": "budget",
+   "lang": "en",
+   "publisher": "Department of Finance Canada",
+   "version": null,
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/crs2/text/budget2025_tm.txt"
+   ],
+   "note": "Budget tabled November 4, 2025: confirms the CARF/CRS measures with a deferred application date of January 1, 2027.",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  "FIN25": {
+   "id": "FIN25",
+   "title": "Department of Finance - Legislative proposals relating to the Income Tax Act and Regulations (August 2025)",
+   "url": "https://fin.canada.ca/drleg-apl/2025/ita-lir-0825-l-eng.html",
+   "kind": "finance",
+   "legal_status": "draft",
+   "lang": "en",
+   "publisher": "Department of Finance Canada",
+   "version": null,
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/crs2/text/fin_ita-lir-0825-l-eng.txt"
+   ],
+   "note": "Draft legislation; its Part XIX amendments said \"apply to the 2026 and subsequent calendar years\" (superseded by Budget 2025 deferral and Bill C-31).",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  "FIN25N": {
+   "id": "FIN25N",
+   "title": "Department of Finance - Explanatory notes to the August 2025 legislative proposals",
+   "url": "https://fin.canada.ca/drleg-apl/2025/ita-lir-0825-n-eng.html",
+   "kind": "finance",
+   "legal_status": "draft",
+   "lang": "en",
+   "publisher": "Department of Finance Canada",
+   "version": null,
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/crs2/text/fin_expl_notes_0825.txt"
+   ],
+   "note": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  "NWMM26": {
+   "id": "NWMM26",
+   "title": "Notice of Ways and Means Motion to introduce a second Act to implement certain provisions of Budget 2025 (May 2026)",
+   "url": "https://fin.canada.ca/drleg-apl/2026/nwmm-amvm-0526-eng.html",
+   "kind": "finance",
+   "legal_status": "budget",
+   "lang": "en",
+   "publisher": "Department of Finance Canada",
+   "version": null,
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/crs2/text/fin_nwmm_0526.txt"
+   ],
+   "note": "Notice of Ways and Means Motion (budget implementation, May 2026). A proposal, not law.",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  "NWMM26N": {
+   "id": "NWMM26N",
+   "title": "Explanatory Notes Relating to the Income Tax Act and Other Legislation (May 2026 NWMM / Bill C-31)",
+   "url": "https://fin.canada.ca/drleg-apl/2026/nwmm-amvm-0526-n-2-eng.html",
+   "kind": "finance",
+   "legal_status": "budget",
+   "lang": "en",
+   "publisher": "Department of Finance Canada",
+   "version": null,
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/crs2/text/fin_nwmm_0526_n-2.txt"
+   ],
+   "note": "Clause numbers 91-97 match Bill C-31. Explanatory notes are not law.",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  "OECD2023": {
+   "id": "OECD2023",
+   "title": "OECD (2023), International Standards for Automatic Exchange of Information in Tax Matters: Crypto-Asset Reporting Framework and 2023 update to the Common Reporting Standard",
+   "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+   "kind": "oecd",
+   "legal_status": "oecd",
+   "lang": "en",
+   "publisher": "OECD",
+   "version": null,
+   "accessed": "2026-11-18",
+   "text_files": [
+    "sources/shared/oecd/oecd2023.txt"
+   ],
+   "note": "Part II = amended CRS + Commentary. Printed page = PDF page - 2.",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  "OECD_ADD": {
+   "id": "OECD_ADD",
+   "title": "OECD - Signatories of the Addendum to the CRS MCAA (status as of 10 November 2026)",
+   "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/addendum-crs-mcaa-signatories.pdf",
+   "kind": "oecd",
+   "legal_status": "other",
+   "lang": "en",
+   "publisher": "OECD",
+   "version": null,
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/crs2/text/oecd_addendum.txt"
+   ],
+   "note": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  "HK_O8": {
+   "id": "HK_O8",
+   "title": "Hong Kong: Inland Revenue (Amendment) (Crypto-Asset Reporting Framework and Amended Common Reporting Standard) Ordinance 2026 (Ord. No. 8 of 2026) - for comparison only",
+   "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "kind": "law",
+   "legal_status": "enacted",
+   "lang": "en",
+   "publisher": "Hong Kong Inland Revenue Department (gazette copy)",
+   "version": null,
+   "accessed": "2026-11-26",
+   "text_files": [
+    "../crs/sources/text/o8_en.txt"
+   ],
+   "note": "Used only in comparison.json (Hong Kong vs Canada). Text copy from the Hong Kong project.",
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  "OECD_XML": {
+   "id": "OECD_XML",
+   "title": "OECD (2024), Amended Common Reporting Standard XML Schema: User Guide for Tax Administrations (v4.0 / schema v3.0)",
+   "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/10/amended-common-reporting-standard-xml-schema_27960161/dd7ee57a-en.pdf",
+   "kind": "oecd",
+   "legal_status": "oecd",
+   "lang": "en",
+   "publisher": "OECD",
+   "version": null,
+   "accessed": "2026-11-18",
+   "text_files": [
+    "sources/shared/oecd/crs_xml_ug_v4.txt"
+   ],
+   "note": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-27"
+  },
+  "CC_LEGIS2": {
+   "id": "CC_LEGIS2",
+   "title": "LEGISinfo: Bill C-31 (45-1), Budget 2025 Implementation Act, No. 2 (re-checked 27 Nov 2026 04:47 EST)",
+   "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+   "kind": "parliament",
+   "legal_status": "other",
+   "lang": "en",
+   "publisher": "Parliament of Canada",
+   "version": null,
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/carf/text/legisinfo_c31_2026-11-27_0447.txt"
+   ],
+   "note": "Bill status page. Not law.",
+   "status": "verified",
+   "unverified_reason": null,
+   "kb": "carf/kb_001"
+  },
+  "CC_C31R": {
+   "id": "CC_C31R",
+   "title": "Bill C-31, reprint as amended by the Standing Committee on Finance (reported 30 Oct 2026): CARF clauses 91, 92, 99, 110, 111",
+   "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/second-reading",
+   "kind": "bill",
+   "legal_status": "bill",
+   "lang": "en",
+   "publisher": "Parliament of Canada",
+   "version": "reprint 2026-10-30",
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/carf/text/c31_reprint_carf_clauses.txt"
+   ],
+   "note": "CARF clauses identical to first reading (diff of XML). Not law.",
+   "status": "verified",
+   "unverified_reason": null,
+   "kb": "carf/kb_001"
+  },
+  "CC_COMMIT": {
+   "id": "CC_COMMIT",
+   "title": "OECD Global Forum: Jurisdictions committed to implement the CARF (last update 14 September 2026)",
+   "url": "https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/commitments-carf.pdf",
+   "kind": "oecd",
+   "legal_status": "other",
+   "lang": "en",
+   "publisher": "OECD Global Forum",
+   "version": "2026-09-14",
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/carf/text/oecd_carf_commitments_2026-09-14.txt"
+   ],
+   "note": "Political commitment list, not law.",
+   "status": "verified",
+   "unverified_reason": null,
+   "kb": "carf/kb_001"
+  },
+  "CC_MCAA": {
+   "id": "CC_MCAA",
+   "title": "OECD: Signatories of the CARF Multilateral Competent Authority Agreement (status as of 30 October 2026)",
+   "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/carf-mcaa-signatories.pdf",
+   "kind": "oecd",
+   "legal_status": "other",
+   "lang": "en",
+   "publisher": "OECD",
+   "version": "2026-10-30",
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/carf/text/oecd_carf_mcaa_signatories_2026-10-30.txt"
+   ],
+   "note": "Signature list; activation (Section 7 notifications) not shown.",
+   "status": "verified",
+   "unverified_reason": null,
+   "kb": "carf/kb_001"
+  },
+  "CC_FAQ": {
+   "id": "CC_FAQ",
+   "title": "OECD: Frequently Asked Questions on the Crypto-Asset Reporting Framework (last updated December 2025)",
+   "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "kind": "oecd",
+   "legal_status": "oecd",
+   "lang": "en",
+   "publisher": "OECD",
+   "version": "2025-12",
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/carf/text/oecd_carf_faqs_2025-12.txt"
+   ],
+   "note": "OECD interpretive material; relevant to Canada via proposed s.296(2).",
+   "status": "verified",
+   "unverified_reason": null,
+   "kb": "carf/kb_001"
+  },
+  "CC_ITA162": {
+   "id": "CC_ITA162",
+   "title": "Income Tax Act s.162 (consolidation current to 2026-11-12)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-162.html",
+   "kind": "law",
+   "legal_status": "enacted",
+   "lang": "en",
+   "publisher": "Justice Laws",
+   "version": null,
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/carf/text/ita_s162.txt"
+   ],
+   "note": "Enacted general penalties. Application to Part XXI not officially explained (U10).",
+   "status": "verified",
+   "unverified_reason": null,
+   "kb": "carf/kb_001"
+  },
+  "CC_ITR205": {
+   "id": "CC_ITR205",
+   "title": "Income Tax Regulations ss.205 and 205.1 (consolidation current to 2026-11-12)",
+   "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.%2C_c._945/section-205.html",
+   "kind": "law",
+   "legal_status": "enacted",
+   "lang": "en",
+   "publisher": "Justice Laws",
+   "version": null,
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/carf/text/itr_s205.txt",
+    "sources/carf/text/itr_s205_1.txt"
+   ],
+   "note": "s.205.1: https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.%2C_c._945/section-205.1.html",
+   "status": "verified",
+   "unverified_reason": null,
+   "kb": "carf/kb_001"
+  },
+  "CC_INTERP": {
+   "id": "CC_INTERP",
+   "title": "Interpretation Act s.5",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-21/section-5.html",
+   "kind": "law",
+   "legal_status": "enacted",
+   "lang": "en",
+   "publisher": "Justice Laws",
+   "version": null,
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/carf/text/interpretation_act_s5.txt"
+   ],
+   "note": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "kb": "carf/kb_001"
+  },
+  "CC_LOP": {
+   "id": "CC_LOP",
+   "title": "Library of Parliament, Legislative Summary of Bill C-31",
+   "url": "https://lop.parl.ca/en/researchpublications/legislativesummaries/451c31E",
+   "kind": "parliament",
+   "legal_status": "other",
+   "lang": "en",
+   "publisher": "Library of Parliament",
+   "version": null,
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/carf/text/lop_c31_summary.txt"
+   ],
+   "note": "Parliamentary research aid, not law.",
+   "status": "verified",
+   "unverified_reason": null,
+   "kb": "carf/kb_001"
+  },
+  "CC_FINA6": {
+   "id": "CC_FINA6",
+   "title": "House of Commons Standing Committee on Finance, Report 6: Bill C-31",
+   "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/FINA/report-6",
+   "kind": "parliament",
+   "legal_status": "other",
+   "lang": "en",
+   "publisher": "House of Commons",
+   "version": null,
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/carf/text/fina_report6.txt"
+   ],
+   "note": "Committee amendments; none touch the CARF clauses.",
+   "status": "verified",
+   "unverified_reason": null,
+   "kb": "carf/kb_001"
+  },
+  "CC_HANS171": {
+   "id": "CC_HANS171",
+   "title": "House of Commons Debates, sitting 171 (24 Nov 2026), report stage of Bill C-31",
+   "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-171/hansard",
+   "kind": "parliament",
+   "legal_status": "other",
+   "lang": "en",
+   "publisher": "House of Commons",
+   "version": null,
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/carf/text/hansard_171.txt"
+   ],
+   "note": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "kb": "carf/kb_001"
+  },
+  "CC_CRAXML": {
+   "id": "CC_CRAXML",
+   "title": "CRA: XML specifications for all information return types (date modified 2026-10-16)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/e-services/filing-information-returns-electronically-t4-t5-other-types-returns-overview/xml-specs.html",
+   "kind": "cra",
+   "legal_status": "guidance",
+   "lang": "en",
+   "publisher": "Canada Revenue Agency",
+   "version": null,
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/carf/text/cra_xml_specs_2026-11-27.txt"
+   ],
+   "note": "Lists no Part XXI (crypto-asset) return as of 2026-11-27 (U5, U8).",
+   "status": "verified",
+   "unverified_reason": null,
+   "kb": "carf/kb_001"
+  },
+  "CC_CRAAEOI": {
+   "id": "CC_CRAAEOI",
+   "title": "CRA: Enhanced financial account information reporting (date modified 2025-12-17)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/enhanced-financial-account-information-reporting.html",
+   "kind": "cra",
+   "legal_status": "guidance",
+   "lang": "en",
+   "publisher": "Canada Revenue Agency",
+   "version": null,
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/carf/text/cra_aeoi_2026-11-27.txt"
+   ],
+   "note": "Covers Part XVIII and Part XIX only; no CARF content.",
+   "status": "verified",
+   "unverified_reason": null,
+   "kb": "carf/kb_001"
+  },
+  "CC_STMT23": {
+   "id": "CC_STMT23",
+   "title": "Joint statement: Collective engagement to implement the Crypto-Asset Reporting Framework (10 Nov 2023)",
+   "url": "https://www.canada.ca/en/department-finance/news/2023/11/collective-engagement-to-implement-the-crypto-asset-reporting-framework.html",
+   "kind": "finance",
+   "legal_status": "other",
+   "lang": "en",
+   "publisher": "Department of Finance Canada",
+   "version": null,
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/carf/text/fin_carf_statement_2023-11-10.txt"
+   ],
+   "note": "Political statement; the 2027 exchange target was later deferred.",
+   "status": "verified",
+   "unverified_reason": null,
+   "kb": "carf/kb_001"
+  },
+  "CC_NEWS25": {
+   "id": "CC_NEWS25",
+   "title": "Department of Finance news release: Government releases draft legislation for previously announced tax measures (15 Aug 2025)",
+   "url": "https://www.canada.ca/en/department-finance/news/2025/08/government-releases-draft-legislation-for-previously-announced-tax-measures.html",
+   "kind": "finance",
+   "legal_status": "other",
+   "lang": "en",
+   "publisher": "Department of Finance Canada",
+   "version": null,
+   "accessed": "2026-11-27",
+   "text_files": [
+    "sources/carf/text/fin_news_2025-08-15.txt"
+   ],
+   "note": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "kb": "carf/kb_001"
+  }
+ }
+}

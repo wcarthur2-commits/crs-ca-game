@@ -1,0 +1,70 @@
+{
+ "schema": "roles",
+ "items": [
+  {
+   "id": "r1",
+   "track": "INTEG",
+   "title": "Front-line due diligence",
+   "short": "Account opening, self-certification, reasonableness checks",
+   "detail": "Account opening, self-certification, reasonableness checks",
+   "label": "Front line",
+   "status": "verified",
+   "unverified_reason": null,
+   "sources": [],
+   "source_url": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "r2",
+   "track": "INTEG",
+   "title": "Second line / compliance",
+   "short": "Monitoring, testing, policy, quality of reporting",
+   "detail": "Monitoring, testing, policy, quality of reporting",
+   "label": "Second line",
+   "status": "verified",
+   "unverified_reason": null,
+   "sources": [],
+   "source_url": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "r3",
+   "track": "INTEG",
+   "title": "Reporting officer",
+   "short": "Part XIX / CARF return preparation and filing (game role)",
+   "detail": "Part XIX / CARF return preparation and filing (game role)",
+   "label": "Reporting officer",
+   "status": "verified",
+   "unverified_reason": null,
+   "sources": [],
+   "source_url": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "r4",
+   "track": "INTEG",
+   "title": "Special cases",
+   "short": "Trusts, estates, joint accounts, insurance, dealer accounts",
+   "detail": "Trusts, estates, joint accounts, insurance, dealer accounts",
+   "label": "Special cases",
+   "status": "verified",
+   "unverified_reason": null,
+   "sources": [],
+   "source_url": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "r5",
+   "track": "INTEG",
+   "title": "Programme design",
+   "short": "Governance, systems, data and change projects",
+   "detail": "Governance, systems, data and change projects",
+   "label": "Programme design",
+   "status": "verified",
+   "unverified_reason": null,
+   "sources": [],
+   "source_url": null,
+   "updated": "2026-11-27"
+  }
+ ]
+}

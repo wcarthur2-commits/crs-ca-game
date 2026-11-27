@@ -1,0 +1,128 @@
+{
+ "schema": "badges",
+ "items": [
+  {
+   "id": "first",
+   "track": "INTEG",
+   "icon": null,
+   "title": "First steps",
+   "short": "Finish your first level",
+   "detail": null,
+   "rule": {
+    "type": "levels_completed",
+    "n": 1
+   },
+   "status": "verified",
+   "unverified_reason": null,
+   "sources": [],
+   "source_url": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "streak7",
+   "track": "INTEG",
+   "icon": null,
+   "title": "Seven in a row",
+   "short": "Get 7 quickfire answers right in a row",
+   "detail": null,
+   "rule": {
+    "type": "streak",
+    "n": 7
+   },
+   "status": "verified",
+   "unverified_reason": null,
+   "sources": [],
+   "source_url": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "crs2-25",
+   "track": "CRS2",
+   "icon": null,
+   "title": "CRS 2.0 starter",
+   "short": "Answer 25 different CRS 2.0 questions correctly",
+   "detail": null,
+   "rule": {
+    "type": "track_correct",
+    "track": "CRS2",
+    "n": 25
+   },
+   "status": "verified",
+   "unverified_reason": null,
+   "sources": [],
+   "source_url": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "crs2-100",
+   "track": "CRS2",
+   "icon": null,
+   "title": "CRS 2.0 regular",
+   "short": "Answer 100 different CRS 2.0 questions correctly",
+   "detail": null,
+   "rule": {
+    "type": "track_correct",
+    "track": "CRS2",
+    "n": 100
+   },
+   "status": "verified",
+   "unverified_reason": null,
+   "sources": [],
+   "source_url": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "carf-25",
+   "track": "CARF",
+   "icon": null,
+   "title": "CARF starter",
+   "short": "Answer 25 different CARF questions correctly",
+   "detail": null,
+   "rule": {
+    "type": "track_correct",
+    "track": "CARF",
+    "n": 25
+   },
+   "status": "verified",
+   "unverified_reason": null,
+   "sources": [],
+   "source_url": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "integ-25",
+   "track": "INTEG",
+   "icon": null,
+   "title": "Integrator",
+   "short": "Answer 25 different integrated-management questions correctly",
+   "detail": null,
+   "rule": {
+    "type": "track_correct",
+    "track": "INTEG",
+    "n": 25
+   },
+   "status": "verified",
+   "unverified_reason": null,
+   "sources": [],
+   "source_url": null,
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "status",
+   "track": "INTEG",
+   "icon": null,
+   "title": "Status checker",
+   "short": "Answer every Status and timeline question (all tracks) with no wrong attempt",
+   "detail": null,
+   "rule": {
+    "type": "topic_perfect",
+    "topic": "Status and timeline"
+   },
+   "status": "verified",
+   "unverified_reason": null,
+   "sources": [],
+   "source_url": null,
+   "updated": "2026-11-27"
+  }
+ ]
+}

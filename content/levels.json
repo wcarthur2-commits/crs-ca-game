@@ -1,0 +1,4750 @@
+{
+ "schema": "levels",
+ "kinds": {
+  "match": "Match",
+  "sort": "Sort",
+  "order": "Order",
+  "spot": "Spot the error",
+  "story": "Scenario",
+  "build": "Build a report",
+  "write": "Write",
+  "quiz": "Quickfire"
+ },
+ "role_labels": {
+  "r1": "Front line",
+  "r2": "Second line",
+  "r3": "Reporting officer (game role)",
+  "r4": "Special cases",
+  "r5": "Programme design",
+  "all": "All",
+  "case": "Big case"
+ },
+ "items": [
+  {
+   "id": "L2C-001",
+   "track": "CRS2",
+   "title": "Canadian firms and FI types",
+   "short": "match - about 4 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "depository institution means any entity that accepts deposits in the ordinary course of a banking or similar business.",
+     "pin": "ITA s.270(1), definition of \"depository institution\"",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-270.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "equals or exceeds 20% of the entity’s gross income during",
+     "pin": "ITA s.270(1), definition of \"custodial institution\"",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-270.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "if the entity’s gross income attributable to the relevant activities equals or exceeds 50% of the entity’s gross income during the shorter of",
+     "pin": "ITA s.270(3)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-270.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "specified insurance company means any entity that is an insurance company (or the holding company of an insurance company) that issues, or is obligated to make payments with respect to, cash value insurance contracts or annuity co",
+     "pin": "ITA s.270(1), definition of \"specified insurance company\"",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-270.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "ITA"
+   ],
+   "source_url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-270.html",
+   "minutes": 4,
+   "element_ids": [
+    "ca-fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": null,
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "bank",
+    "sec",
+    "fund",
+    "ins"
+   ],
+   "kind": "match",
+   "difficulty": 1,
+   "icon": null,
+   "pairs": [
+    {
+     "id": "L2C-001-p1",
+     "left": "Credit union taking deposits",
+     "right": "Depository institution",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-001-p2",
+     "left": "Investment dealer holding client securities",
+     "right": "Custodial institution",
+     "source_id": "CRA_CRS"
+    },
+    {
+     "id": "L2C-001-p3",
+     "left": "Mutual fund trust",
+     "right": "Investment entity",
+     "source_id": "CRA_CRS"
+    },
+    {
+     "id": "L2C-001-p4",
+     "left": "Life insurer issuing universal life",
+     "right": "Specified insurance company",
+     "source_id": "ITA"
+    }
+   ],
+   "answers": {
+    "L2C-001-p1": "L2C-001-p1",
+    "L2C-001-p2": "L2C-001-p2",
+    "L2C-001-p3": "L2C-001-p3",
+    "L2C-001-p4": "L2C-001-p4"
+   },
+   "title_long": "Canadian firms and FI types",
+   "batch": "crs2/batch_012",
+   "legal_status": "enacted",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-002",
+   "track": "CRS2",
+   "title": "Account type and what to report",
+   "short": "match - about 4 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "in the case of any depository account, the total gross amount of interest paid or credited to the account during the calendar year or other appropriate reporting period;",
+     "pin": "ITA s.271(1)(g)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-271.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the total gross amount of interest, the total gross amount of dividends and the total gross amount of other income generated with respect to the assets held in the account",
+     "pin": "ITA s.271(1)(f)(i)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-271.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "including, in the case of a cash value insurance contract or annuity contract, the cash value or surrender value",
+     "pin": "ITA s.271(1)(e)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-271.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "if the account was closed during the relevant calendar year or period, on closure of the account;",
+     "pin": "ITA s.271(1)(e)(ii)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-271.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "ITA"
+   ],
+   "source_url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-271.html",
+   "minutes": 4,
+   "element_ids": [
+    "ca-rep"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": null,
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "all"
+   ],
+   "kind": "match",
+   "difficulty": 2,
+   "icon": null,
+   "pairs": [
+    {
+     "id": "L2C-002-p1",
+     "left": "Savings account",
+     "right": "Gross interest paid or credited",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-002-p2",
+     "left": "Brokerage account",
+     "right": "Gross interest, dividends, other income and gross proceeds",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-002-p3",
+     "left": "Universal life policy",
+     "right": "Cash value or surrender value as balance",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-002-p4",
+     "left": "Account closed in June",
+     "right": "Report the closure (CRA: zero balance, flagged closed)",
+     "source_id": "ITA"
+    }
+   ],
+   "answers": {
+    "L2C-002-p1": "L2C-002-p1",
+    "L2C-002-p2": "L2C-002-p2",
+    "L2C-002-p3": "L2C-002-p3",
+    "L2C-002-p4": "L2C-002-p4"
+   },
+   "title_long": "Account type and what to report",
+   "batch": "crs2/batch_012",
+   "legal_status": "enacted",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-003",
+   "track": "CRS2",
+   "title": "Proposed 2027 data points",
+   "short": "match - about 5 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "and whether the account holder has provided a valid self-certification;",
+     "pin": "Bill C-31 cl.92(1), new s.271(1)(a)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the account number (or functional equivalent in the absence of an account number) of the account, the type of account and whether the account is a preexisting account or a new account;",
+     "pin": "Bill C-31 cl.92(3), new s.271(1)(c)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "whether the account is a joint account and, if so, the number of joint account holders; and",
+     "pin": "Bill C-31 cl.92(4), new s.271(1)(i)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "in the case of any equity interest held in an investment entity that is a legal arrangement, the role by virtue of which the reportable person is an equity interest holder.",
+     "pin": "Bill C-31 cl.92(4), new s.271(1)(j)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Subsections (1) to (6) apply to the 2027 and subsequent calendar years.",
+     "pin": "Bill C-31 cl.92(7)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "C31"
+   ],
+   "source_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+   "minutes": 5,
+   "element_ids": [
+    "ca-status",
+    "ca-rep"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Proposed rule: this comes from Bill C-31, which is not law yet (no Royal Assent as of 2026-11-27). Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027.",
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "all"
+   ],
+   "kind": "match",
+   "difficulty": 3,
+   "icon": null,
+   "pairs": [
+    {
+     "id": "L2C-003-p1",
+     "left": "s.271(1)(a) addition",
+     "right": "Valid self-certification flag",
+     "source_id": "C31"
+    },
+    {
+     "id": "L2C-003-p2",
+     "left": "s.271(1)(c) addition",
+     "right": "Account type and new or preexisting",
+     "source_id": "C31"
+    },
+    {
+     "id": "L2C-003-p3",
+     "left": "s.271(1)(i)",
+     "right": "Joint account and number of holders",
+     "source_id": "C31"
+    },
+    {
+     "id": "L2C-003-p4",
+     "left": "s.271(1)(j)",
+     "right": "Role of equity holder in a legal arrangement",
+     "source_id": "C31"
+    },
+    {
+     "id": "L2C-003-p5",
+     "left": "s.271(5)",
+     "right": "Gross proceeds relief where reported under Part XXI",
+     "source_id": "C31"
+    }
+   ],
+   "answers": {
+    "L2C-003-p1": "L2C-003-p1",
+    "L2C-003-p2": "L2C-003-p2",
+    "L2C-003-p3": "L2C-003-p3",
+    "L2C-003-p4": "L2C-003-p4",
+    "L2C-003-p5": "L2C-003-p5"
+   },
+   "title_long": "Proposed 2027 data points",
+   "batch": "crs2/batch_012",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-004",
+   "track": "CRS2",
+   "title": "Excluded or reportable?",
+   "short": "sort - about 4 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "a registered retirement savings plan;",
+     "pin": "Income Tax Regulations s.9006(a)",
+     "source_id": "ITR",
+     "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-9006.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "a TFSA; and",
+     "pin": "Income Tax Regulations s.9006(k)",
+     "source_id": "ITR",
+     "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-9006.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "a FHSA.",
+     "pin": "Income Tax Regulations s.9006(l)",
+     "source_id": "ITR",
+     "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-9006.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "despite paragraph (a), does not include an excluded account.",
+     "pin": "ITA s.270(1), definition of \"financial account\"",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-270.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "ITR",
+    "ITA"
+   ],
+   "source_url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-9006.html",
+   "minutes": 4,
+   "element_ids": [
+    "ca-excl"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": null,
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "all"
+   ],
+   "kind": "sort",
+   "difficulty": 1,
+   "icon": null,
+   "buckets": [
+    "Excluded account",
+    "Financial account to review"
+   ],
+   "items": [
+    {
+     "id": "L2C-004-i1",
+     "text": "RRSP at a bank",
+     "bucket": 0,
+     "explain": "ITR s.9006(a).",
+     "source_id": "ITR"
+    },
+    {
+     "id": "L2C-004-i2",
+     "text": "TFSA at a credit union",
+     "bucket": 0,
+     "explain": "ITR s.9006(k).",
+     "source_id": "ITR"
+    },
+    {
+     "id": "L2C-004-i3",
+     "text": "FHSA at a dealer",
+     "bucket": 0,
+     "explain": "ITR s.9006(l).",
+     "source_id": "ITR"
+    },
+    {
+     "id": "L2C-004-i4",
+     "text": "RDSP",
+     "bucket": 0,
+     "explain": "ITR s.9006(e).",
+     "source_id": "ITR"
+    },
+    {
+     "id": "L2C-004-i5",
+     "text": "Non-registered margin account",
+     "bucket": 1,
+     "explain": "Ordinary custodial account.",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-004-i6",
+     "text": "Chequing account",
+     "bucket": 1,
+     "explain": "Depository account.",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-004-i7",
+     "text": "Universal life policy with cash value",
+     "bucket": 1,
+     "explain": "Cash value contract.",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-004-i8",
+     "text": "DPSP",
+     "bucket": 0,
+     "explain": "ITR s.9006(g).",
+     "source_id": "ITR"
+    }
+   ],
+   "answers": {
+    "L2C-004-i1": 0,
+    "L2C-004-i2": 0,
+    "L2C-004-i3": 0,
+    "L2C-004-i4": 0,
+    "L2C-004-i5": 1,
+    "L2C-004-i6": 1,
+    "L2C-004-i7": 1,
+    "L2C-004-i8": 0
+   },
+   "title_long": "Excluded or reportable?",
+   "batch": "crs2/batch_012",
+   "legal_status": "enacted",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-005",
+   "track": "CRS2",
+   "title": "Law today or proposed?",
+   "short": "sort - about 4 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "Subsections (1) to (6) apply to the 2027 and subsequent calendar years.",
+     "pin": "Bill C-31 cl.92(7)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "new account means a financial account maintained by a reporting financial institution opened after June 2017.",
+     "pin": "ITA s.270(1), definition of \"new account\"",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-270.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "a registered retirement savings plan;",
+     "pin": "Income Tax Regulations s.9006(a)",
+     "source_id": "ITR",
+     "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-9006.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "C31",
+    "ITA",
+    "ITR"
+   ],
+   "source_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+   "minutes": 4,
+   "element_ids": [
+    "ca-status"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Proposed rule: this comes from Bill C-31, which is not law yet (no Royal Assent as of 2026-11-27). Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027.",
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "all"
+   ],
+   "kind": "sort",
+   "difficulty": 2,
+   "icon": null,
+   "buckets": [
+    "In force today",
+    "Proposed (Bill C-31, not law)"
+   ],
+   "items": [
+    {
+     "id": "L2C-005-i1",
+     "text": "Filing before May 2",
+     "bucket": 0,
+     "explain": "s.278(1).",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-005-i2",
+     "text": "Joint account flag",
+     "bucket": 1,
+     "explain": "cl.92(4).",
+     "source_id": "C31"
+    },
+    {
+     "id": "L2C-005-i3",
+     "text": "SEMP accounts as depository accounts",
+     "bucket": 1,
+     "explain": "cl.91(1).",
+     "source_id": "C31"
+    },
+    {
+     "id": "L2C-005-i4",
+     "text": "FHSA excluded",
+     "bucket": 0,
+     "explain": "ITR s.9006(l).",
+     "source_id": "ITR"
+    },
+    {
+     "id": "L2C-005-i5",
+     "text": "Gross proceeds relief with Part XXI",
+     "bucket": 1,
+     "explain": "cl.92(6).",
+     "source_id": "C31"
+    },
+    {
+     "id": "L2C-005-i6",
+     "text": "$500 TIN penalty",
+     "bucket": 0,
+     "explain": "s.281(3).",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-005-i7",
+     "text": "ACRS new accounts after 2026",
+     "bucket": 1,
+     "explain": "cl.91(1).",
+     "source_id": "C31"
+    },
+    {
+     "id": "L2C-005-i8",
+     "text": "Six-year record retention",
+     "bucket": 0,
+     "explain": "s.279(3).",
+     "source_id": "ITA"
+    }
+   ],
+   "answers": {
+    "L2C-005-i1": 0,
+    "L2C-005-i2": 1,
+    "L2C-005-i3": 1,
+    "L2C-005-i4": 0,
+    "L2C-005-i5": 1,
+    "L2C-005-i6": 0,
+    "L2C-005-i7": 1,
+    "L2C-005-i8": 0
+   },
+   "title_long": "Law today or proposed?",
+   "batch": "crs2/batch_012",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-006",
+   "track": "CRS2",
+   "title": "Active NFE, passive NFE or FI?",
+   "short": "sort - about 5 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "interests in the NFE are regularly traded on an established securities market, or",
+     "pin": "ITA s.270(1), definition of \"active NFE\" para (b)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-270.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the NFE has not been a financial institution in any of the past five years and is in the process of liquidating its assets",
+     "pin": "ITA s.270(1), definition of \"active NFE\" para (f)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-270.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "financial institution means an entity, other than a passive NFE, that is a custodial institution, a depository institution, an investment entity or a specified insurance company.",
+     "pin": "ITA s.270(1), definition of \"financial institution\"",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-270.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "An entity is generally considered an investment entity if it functions or holds itself out as a collective investment vehicle, mutual fund, exchange traded fund, private equity fund, hedge fund",
+     "pin": "CRA CRS Guidance para 3.21 (accessed 2026-11-18)",
+     "source_id": "CRA_CRS",
+     "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/enhanced-financial-account-information-reporting/reporting-sharing-financial-account-information-other-jurisdictions/guidance-on-common-reporting-standard-part-income-tax-act.html",
+     "lang": "en",
+     "accessed": "2026-11-18",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "ITA",
+    "CRA_CRS"
+   ],
+   "source_url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-270.html",
+   "minutes": 5,
+   "element_ids": [
+    "ca-pent"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": null,
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "trust",
+    "fund"
+   ],
+   "kind": "sort",
+   "difficulty": 3,
+   "icon": null,
+   "buckets": [
+    "Active NFE",
+    "Financial institution",
+    "Needs look-through (passive NFE)"
+   ],
+   "items": [
+    {
+     "id": "L2C-006-i1",
+     "text": "TSX-listed manufacturer",
+     "bucket": 0,
+     "explain": "Active NFE (b).",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-006-i2",
+     "text": "Wound-down former retailer, liquidating",
+     "bucket": 0,
+     "explain": "Active NFE (f).",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-006-i3",
+     "text": "Hedge fund",
+     "bucket": 1,
+     "explain": "Investment entity (CRA 3.21).",
+     "source_id": "CRA_CRS"
+    },
+    {
+     "id": "L2C-006-i4",
+     "text": "Trust company",
+     "bucket": 1,
+     "explain": "Custodial institution (CRA 3.9).",
+     "source_id": "CRA_CRS"
+    },
+    {
+     "id": "L2C-006-i5",
+     "text": "Family holding company with only a portfolio, self-managed",
+     "bucket": 2,
+     "explain": "Typical passive NFE; identify controlling persons.",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-006-i6",
+     "text": "Family trust with no professional manager",
+     "bucket": 2,
+     "explain": "Passive NFE; report controlling persons.",
+     "source_id": "ITA"
+    }
+   ],
+   "answers": {
+    "L2C-006-i1": 0,
+    "L2C-006-i2": 0,
+    "L2C-006-i3": 1,
+    "L2C-006-i4": 1,
+    "L2C-006-i5": 2,
+    "L2C-006-i6": 2
+   },
+   "title_long": "Active NFE, passive NFE or FI?",
+   "batch": "crs2/batch_012",
+   "legal_status": "enacted",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-007",
+   "track": "CRS2",
+   "title": "Opening a new individual account",
+   "short": "order - about 3 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "Upon opening a new individual account, the reporting financial institution must obtain a self-certification (which may be a part of the account opening documentation) that allows the reporting financial institution to",
+     "pin": "ITA s.274(1)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-274.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "confirm the reasonableness of the self-certification taking into account information obtained by the reporting financial institution in connection with the opening of the account, including any documentation collected in accordanc",
+     "pin": "ITA s.274(1)(b)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-274.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the self-certification must also include the account holder’s TIN with respect to the reportable jurisdiction (subject to subsection 271(4)) and the account holder’s date of birth.",
+     "pin": "ITA s.274(2)(b)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-274.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Every reporting financial institution shall file with the Minister, before May 2 of each calendar year, an information return in prescribed form",
+     "pin": "ITA s.278(1)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-278.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "ITA"
+   ],
+   "source_url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-274.html",
+   "minutes": 3,
+   "element_ids": [
+    "ca-pind"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": null,
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "bank"
+   ],
+   "kind": "order",
+   "difficulty": 1,
+   "icon": null,
+   "items": [
+    {
+     "id": "L2C-007-i1",
+     "text": "Obtain a self-certification at opening",
+     "explain": "s.274(1).",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-007-i2",
+     "text": "Check it is reasonable against AML/KYC records",
+     "explain": "s.274(1)(b).",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-007-i3",
+     "text": "For a reportable person, capture TIN and date of birth",
+     "explain": "s.274(2)(b).",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-007-i4",
+     "text": "Report the account in the next return before May 2",
+     "explain": "s.278(1).",
+     "source_id": "ITA"
+    }
+   ],
+   "answers": [
+    "L2C-007-i1",
+    "L2C-007-i2",
+    "L2C-007-i3",
+    "L2C-007-i4"
+   ],
+   "title_long": "Opening a new individual account",
+   "batch": "crs2/batch_012",
+   "legal_status": "enacted",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-008",
+   "track": "CRS2",
+   "title": "Canada CRS 2.0 timeline",
+   "short": "order - about 3 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "new account means a financial account maintained by a reporting financial institution opened after June 2017.",
+     "pin": "ITA s.270(1), definition of \"new account\"",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-270.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Subsections (1) to (6) apply to the 2027 and subsequent calendar years.",
+     "pin": "Bill C-31 cl.92(7)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "At third reading in the House of Commons",
+     "pin": "LEGISinfo, Bill C-31 (accessed 2026-11-27)",
+     "source_id": "CC_LEGIS2",
+     "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "ITA",
+    "C31",
+    "CC_LEGIS2"
+   ],
+   "source_url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-270.html",
+   "minutes": 3,
+   "element_ids": [
+    "ca-status"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Proposed rule: this comes from Bill C-31, which is not law yet (no Royal Assent as of 2026-11-27). Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027. Derived date, not an official date: worked out by reading the statute together with the proposed application rule.",
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "all"
+   ],
+   "kind": "order",
+   "difficulty": 2,
+   "icon": null,
+   "items": [
+    {
+     "id": "L2C-008-i1",
+     "text": "July 2017: current Part XIX applies to new accounts",
+     "explain": "Accounts opened after June 2017.",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-008-i2",
+     "text": "Budget 2024 proposes a 2026 start",
+     "explain": "Later moved.",
+     "source_id": "C31"
+    },
+    {
+     "id": "L2C-008-i3",
+     "text": "Budget 2025 moves the start to January 1, 2027",
+     "explain": "Reflected in cl.92(7).",
+     "source_id": "C31"
+    },
+    {
+     "id": "L2C-008-i4",
+     "text": "Bill C-31 at third reading in the House (2026-11-27)",
+     "explain": "Not law yet.",
+     "source_id": "CC_LEGIS2"
+    },
+    {
+     "id": "L2C-008-i5",
+     "text": "First return with the new data before May 2, 2028 (derived)",
+     "explain": "Derived from s.278(1) and cl.92(7).",
+     "source_id": "ITA"
+    }
+   ],
+   "answers": [
+    "L2C-008-i1",
+    "L2C-008-i2",
+    "L2C-008-i3",
+    "L2C-008-i4",
+    "L2C-008-i5"
+   ],
+   "title_long": "Canada CRS 2.0 timeline",
+   "batch": "crs2/batch_012",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-009",
+   "track": "CRS2",
+   "title": "Hold mail indicia path",
+   "short": "order - about 4 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "Before reporting the account as undocumented, the financial institution must first attempt to cure the indicia.",
+     "pin": "CRA CRS Guidance para 12.49 (accessed 2026-11-18)",
+     "source_id": "CRA_CRS",
+     "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/enhanced-financial-account-information-reporting/reporting-sharing-financial-account-information-other-jurisdictions/guidance-on-common-reporting-standard-part-income-tax-act.html",
+     "lang": "en",
+     "accessed": "2026-11-18",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Only in these strictly limited circumstances may an account be classified and reported as undocumented.",
+     "pin": "CRA CRS Guidance para 12.48 (accessed 2026-11-18)",
+     "source_id": "CRA_CRS",
+     "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/enhanced-financial-account-information-reporting/reporting-sharing-financial-account-information-other-jurisdictions/guidance-on-common-reporting-standard-part-income-tax-act.html",
+     "lang": "en",
+     "accessed": "2026-11-18",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "For an account to be reported as undocumented, it is necessary that the DD Procedure code be CRS1202 for a preexisting account, and the Account Holder Type Code be 1 for an individual.",
+     "pin": "CRA, Part XIX XML specifications 2028V2 (updated 2026-10-19), undocumented account note",
+     "source_id": "CRA_XML28",
+     "url": "https://www.canada.ca/en/revenue-agency/services/e-services/filing-information-returns-electronically-t4-t5-other-types-returns-overview/xml-specs/part-xix-2028.html",
+     "lang": "en",
+     "accessed": "2026-11-18",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRA_CRS",
+    "CRA_XML28"
+   ],
+   "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/enhanced-financial-account-information-reporting/reporting-sharing-financial-account-information-other-jurisdictions/guidance-on-common-reporting-standard-part-income-tax-act.html",
+   "minutes": 4,
+   "element_ids": [
+    "ca-pind"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "CRA guidance on the proposed 2027 amendments (based on the May 2026 NWMM). Not law until Bill C-31 receives Royal Assent (none as of 2026-11-27).",
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "all"
+   ],
+   "kind": "order",
+   "difficulty": 3,
+   "icon": null,
+   "items": [
+    {
+     "id": "L2C-009-i1",
+     "text": "Electronic search finds only a hold mail instruction",
+     "explain": "Starting point (CRA 12.49).",
+     "source_id": "CRA_CRS"
+    },
+    {
+     "id": "L2C-009-i2",
+     "text": "Try to cure the indicia",
+     "explain": "CRA para 7.27 steps.",
+     "source_id": "CRA_CRS"
+    },
+    {
+     "id": "L2C-009-i3",
+     "text": "If not cured, treat as potentially undocumented",
+     "explain": "Strictly limited cases.",
+     "source_id": "CRA_CRS"
+    },
+    {
+     "id": "L2C-009-i4",
+     "text": "Report with codes CRS1202 and holder type 1",
+     "explain": "2028V2 spec.",
+     "source_id": "CRA_XML28"
+    }
+   ],
+   "answers": [
+    "L2C-009-i1",
+    "L2C-009-i2",
+    "L2C-009-i3",
+    "L2C-009-i4"
+   ],
+   "title_long": "Hold mail indicia path",
+   "batch": "crs2/batch_012",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-010",
+   "track": "CRS2",
+   "title": "Bank self-certification form check",
+   "short": "spot - about 4 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "the self-certification must also include the account holder’s TIN with respect to the reportable jurisdiction (subject to subsection 271(4)) and the account holder’s date of birth.",
+     "pin": "ITA s.274(2)(b)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-274.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "reportable jurisdiction means a jurisdiction other than Canada and the United States of America.",
+     "pin": "ITA s.270(1), definition of \"reportable jurisdiction\"",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-270.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "must provide a reasonable explanation on their self-certification . The reportable person must provide the TIN to the reporting financial institution as soon as it becomes available.",
+     "pin": "CRA CRS Guidance para 8.12 (accessed 2026-11-18)",
+     "source_id": "CRA_CRS",
+     "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/enhanced-financial-account-information-reporting/reporting-sharing-financial-account-information-other-jurisdictions/guidance-on-common-reporting-standard-part-income-tax-act.html",
+     "lang": "en",
+     "accessed": "2026-11-18",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "ITA",
+    "CRA_CRS"
+   ],
+   "source_url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-274.html",
+   "minutes": 4,
+   "element_ids": [
+    "ca-pind"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": null,
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "bank"
+   ],
+   "kind": "spot",
+   "difficulty": 2,
+   "icon": null,
+   "doc_title": "Draft individual self-certification (credit union)",
+   "lines": [
+    {
+     "id": "L2C-010-l1",
+     "text": "Name, address and date of birth",
+     "is_error": false,
+     "explain": null,
+     "source_id": null
+    },
+    {
+     "id": "L2C-010-l2",
+     "text": "Jurisdiction(s) of residence for tax purposes",
+     "is_error": false,
+     "explain": null,
+     "source_id": null
+    },
+    {
+     "id": "L2C-010-l3",
+     "text": "TIN: optional for all clients",
+     "is_error": true,
+     "explain": "TIN is required for reportable persons, subject to s.271(4).",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-010-l4",
+     "text": "If no TIN yet: explain why",
+     "is_error": false,
+     "explain": null,
+     "source_id": null
+    },
+    {
+     "id": "L2C-010-l5",
+     "text": "US residents: report to the CRA under Part XIX",
+     "is_error": true,
+     "explain": "The US is not a reportable jurisdiction under Part XIX.",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-010-l6",
+     "text": "Signature and date",
+     "is_error": false,
+     "explain": null,
+     "source_id": null
+    }
+   ],
+   "answers": [
+    "L2C-010-l3",
+    "L2C-010-l5"
+   ],
+   "title_long": "Bank self-certification form check",
+   "batch": "crs2/batch_012",
+   "legal_status": "enacted",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-011",
+   "track": "CRS2",
+   "title": "Year-end report checklist",
+   "short": "spot - about 4 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "The balance or value of the account is not to be reduced by a liability or obligation incurred by an account holder with respect to the account",
+     "pin": "CRA CRS Guidance para 12.43 (accessed 2026-11-18)",
+     "source_id": "CRA_CRS",
+     "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/enhanced-financial-account-information-reporting/reporting-sharing-financial-account-information-other-jurisdictions/guidance-on-common-reporting-standard-part-income-tax-act.html",
+     "lang": "en",
+     "accessed": "2026-11-18",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The information reported must identify the currency in which each amount is denominated.",
+     "pin": "ITA s.271(2)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-271.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "each holder of a jointly held financial account shall be attributed the entire balance or value of the jointly held financial account",
+     "pin": "ITA s.277(3)(a)(ii)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-277.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The balance or value of an account is determined on the last day of the calendar year or other appropriate reporting period.",
+     "pin": "ITA s.272(2)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-272.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRA_CRS",
+    "ITA"
+   ],
+   "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/enhanced-financial-account-information-reporting/reporting-sharing-financial-account-information-other-jurisdictions/guidance-on-common-reporting-standard-part-income-tax-act.html",
+   "minutes": 4,
+   "element_ids": [
+    "ca-rep"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": null,
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "sec"
+   ],
+   "kind": "spot",
+   "difficulty": 2,
+   "icon": null,
+   "doc_title": "Investment dealer year-end Part XIX checklist",
+   "lines": [
+    {
+     "id": "L2C-011-l1",
+     "text": "Balances as of December 31",
+     "is_error": false,
+     "explain": null,
+     "source_id": null
+    },
+    {
+     "id": "L2C-011-l2",
+     "text": "Balances net of margin loans",
+     "is_error": true,
+     "explain": "CRA para 12.43: do not reduce by liabilities.",
+     "source_id": "CRA_CRS"
+    },
+    {
+     "id": "L2C-011-l3",
+     "text": "Currency of each amount stated",
+     "is_error": false,
+     "explain": null,
+     "source_id": null
+    },
+    {
+     "id": "L2C-011-l4",
+     "text": "Joint accounts: split balance between holders",
+     "is_error": true,
+     "explain": "Each reportable holder gets the full balance.",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-011-l5",
+     "text": "Closed accounts: report zero and flag closed",
+     "is_error": false,
+     "explain": null,
+     "source_id": null
+    },
+    {
+     "id": "L2C-011-l6",
+     "text": "File electronically before May 2",
+     "is_error": false,
+     "explain": null,
+     "source_id": null
+    }
+   ],
+   "answers": [
+    "L2C-011-l2",
+    "L2C-011-l4"
+   ],
+   "title_long": "Year-end report checklist",
+   "batch": "crs2/batch_012",
+   "legal_status": "enacted",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-012",
+   "track": "CRS2",
+   "title": "Board briefing on 2027 changes",
+   "short": "spot - about 4 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "At third reading in the House of Commons",
+     "pin": "LEGISinfo, Bill C-31 (accessed 2026-11-27)",
+     "source_id": "CC_LEGIS2",
+     "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Subsections (1) to (6) apply to the 2027 and subsequent calendar years.",
+     "pin": "Bill C-31 cl.92(7)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "7. CANADA                                                     22-11-2024",
+     "pin": "OECD, CARF-MCAA signatories (status as of 30 October 2026)",
+     "source_id": "CC_MCAA",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/carf-mcaa-signatories.pdf",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the gross proceeds from the sale or redemption of a financial asset are not required to be reported to the extent that the gross proceeds are reported by the reporting financial institution under Part XXI.",
+     "pin": "Bill C-31 cl.92(6), new s.271(5)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CC_LEGIS2",
+    "C31",
+    "CC_MCAA"
+   ],
+   "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+   "minutes": 4,
+   "element_ids": [
+    "ca-status"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Proposed rule: this comes from Bill C-31, which is not law yet (no Royal Assent as of 2026-11-27). Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027.",
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "all"
+   ],
+   "kind": "spot",
+   "difficulty": 3,
+   "icon": null,
+   "doc_title": "Board briefing: CRS 2.0 and CARF in Canada",
+   "lines": [
+    {
+     "id": "L2C-012-l1",
+     "text": "Bill C-31 carries the Part XIX amendments and new Part XXI",
+     "is_error": false,
+     "explain": null,
+     "source_id": null
+    },
+    {
+     "id": "L2C-012-l2",
+     "text": "Bill C-31 received Royal Assent in June 2026",
+     "is_error": true,
+     "explain": "No Royal Assent as of 2026-11-27; it is at third reading in the House.",
+     "source_id": "CC_LEGIS2"
+    },
+    {
+     "id": "L2C-012-l3",
+     "text": "Proposed start: January 1, 2027",
+     "is_error": false,
+     "explain": null,
+     "source_id": null
+    },
+    {
+     "id": "L2C-012-l4",
+     "text": "Canada signed the CARF MCAA on 22 November 2024",
+     "is_error": false,
+     "explain": null,
+     "source_id": null
+    },
+    {
+     "id": "L2C-012-l5",
+     "text": "Gross proceeds will be reported twice, under both Parts",
+     "is_error": true,
+     "explain": "Proposed s.271(5) removes the overlap unless the FI elects otherwise.",
+     "source_id": "C31"
+    },
+    {
+     "id": "L2C-012-l6",
+     "text": "CRA published a 2028V2 XML spec for 2027 data",
+     "is_error": false,
+     "explain": null,
+     "source_id": null
+    }
+   ],
+   "answers": [
+    "L2C-012-l2",
+    "L2C-012-l5"
+   ],
+   "title_long": "Board briefing on 2027 changes",
+   "batch": "crs2/batch_012",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-013",
+   "track": "CRS2",
+   "title": "Branch visit: new chequing client",
+   "short": "story - about 5 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "Upon opening a new individual account, the reporting financial institution must obtain a self-certification (which may be a part of the account opening documentation) that allows the reporting financial institution to",
+     "pin": "ITA s.274(1)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-274.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the self-certification must also include the account holder’s TIN with respect to the reportable jurisdiction (subject to subsection 271(4)) and the account holder’s date of birth.",
+     "pin": "ITA s.274(2)(b)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-274.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "must provide a reasonable explanation on their self-certification . The reportable person must provide the TIN to the reporting financial institution as soon as it becomes available.",
+     "pin": "CRA CRS Guidance para 8.12 (accessed 2026-11-18)",
+     "source_id": "CRA_CRS",
+     "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/enhanced-financial-account-information-reporting/reporting-sharing-financial-account-information-other-jurisdictions/guidance-on-common-reporting-standard-part-income-tax-act.html",
+     "lang": "en",
+     "accessed": "2026-11-18",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "ITA",
+    "CRA_CRS"
+   ],
+   "source_url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-274.html",
+   "minutes": 5,
+   "element_ids": [
+    "ca-pind",
+    "ca-rep"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": null,
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "bank"
+   ],
+   "kind": "story",
+   "difficulty": 1,
+   "icon": null,
+   "steps": [
+    {
+     "id": "L2C-013-s1",
+     "who": [
+      {
+       "name": "Branch advisor",
+       "line": "A client just moved from France and wants a chequing account today."
+      }
+     ],
+     "evidence": [
+      "Passport",
+      "French address on lease"
+     ],
+     "prompt": "What do you need first?",
+     "options": [
+      {
+       "id": "L2C-013-s1o1",
+       "text": "Get a self-certification at opening",
+       "risk": 0,
+       "correct": true,
+       "explain": "s.274(1).",
+       "source_id": "ITA"
+      },
+      {
+       "id": "L2C-013-s1o2",
+       "text": "Open now, ask for residence next year",
+       "risk": 3,
+       "correct": false,
+       "explain": "The self-certification is needed at opening.",
+       "source_id": "ITA"
+      },
+      {
+       "id": "L2C-013-s1o3",
+       "text": "Ask only for a Canadian SIN",
+       "risk": 2,
+       "correct": false,
+       "explain": "Residence for tax purposes and foreign TIN are needed.",
+       "source_id": "ITA"
+      }
+     ]
+    },
+    {
+     "id": "L2C-013-s2",
+     "who": [
+      {
+       "name": "Client",
+       "line": "I applied for my French TIN but have not got it yet."
+      }
+     ],
+     "evidence": [
+      "Self-certification with TIN blank"
+     ],
+     "prompt": "What now?",
+     "options": [
+      {
+       "id": "L2C-013-s2o1",
+       "text": "Record a reasonable explanation and ask for the TIN when available",
+       "risk": 0,
+       "correct": true,
+       "explain": "CRA para 8.12.",
+       "source_id": "CRA_CRS"
+      },
+      {
+       "id": "L2C-013-s2o2",
+       "text": "Refuse the account",
+       "risk": 2,
+       "correct": false,
+       "explain": "Not required by CRA.",
+       "source_id": "CRA_CRS"
+      },
+      {
+       "id": "L2C-013-s2o3",
+       "text": "Enter a dummy TIN",
+       "risk": 3,
+       "correct": false,
+       "explain": "Never enter false data.",
+       "source_id": "ITA"
+      }
+     ]
+    }
+   ],
+   "answers": {
+    "L2C-013-s1": [
+     "L2C-013-s1o1"
+    ],
+    "L2C-013-s2": [
+     "L2C-013-s2o1"
+    ]
+   },
+   "title_long": "Branch visit: new chequing client",
+   "batch": "crs2/batch_012",
+   "legal_status": "enacted",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-014",
+   "track": "CRS2",
+   "title": "Dealer that also handles crypto",
+   "short": "story - about 6 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "the gross proceeds from the sale or redemption of a financial asset are not required to be reported to the extent that the gross proceeds are reported by the reporting financial institution under Part XXI.",
+     "pin": "Bill C-31 cl.92(6), new s.271(5)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "A reporting crypto-asset service provider that is also a financial institution (as defined in subsection 270(1)) may rely on the due diligence procedures completed under sections 274 and 276 for the purposes of the due diligence procedures in this section.",
+     "pin": "Bill C-31 cl.99(1), new ITA s.299(11)",
+     "source_id": "CC_C31R",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/second-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Subsections (1) to (6) apply to the 2027 and subsequent calendar years.",
+     "pin": "Bill C-31 cl.92(7)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "C31",
+    "CC_C31R"
+   ],
+   "source_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+   "minutes": 6,
+   "element_ids": [
+    "ca-rep",
+    "ca-status"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Proposed rule: this comes from Bill C-31, which is not law yet (no Royal Assent as of 2026-11-27). Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027.",
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "sec",
+    "crypto"
+   ],
+   "kind": "story",
+   "difficulty": 3,
+   "icon": null,
+   "steps": [
+    {
+     "id": "L2C-014-s1",
+     "who": [
+      {
+       "name": "Head of operations",
+       "line": "From 2027 we also act as a crypto-asset service provider. Do we report crypto ETP sales twice?"
+      }
+     ],
+     "evidence": [
+      "Proposed s.271(5)"
+     ],
+     "prompt": "What is the default under the bill?",
+     "options": [
+      {
+       "id": "L2C-014-s1o1",
+       "text": "Report under Part XXI and drop the same proceeds from Part XIX, unless we elect otherwise",
+       "risk": 0,
+       "correct": true,
+       "explain": "Proposed s.271(5).",
+       "source_id": "C31"
+      },
+      {
+       "id": "L2C-014-s1o2",
+       "text": "Report under both regimes always",
+       "risk": 2,
+       "correct": false,
+       "explain": "s.271(5) removes the overlap.",
+       "source_id": "C31"
+      },
+      {
+       "id": "L2C-014-s1o3",
+       "text": "Report under neither",
+       "risk": 3,
+       "correct": false,
+       "explain": "One regime still reports.",
+       "source_id": "C31"
+      }
+     ]
+    },
+    {
+     "id": "L2C-014-s2",
+     "who": [
+      {
+       "name": "Compliance analyst",
+       "line": "Can we reuse our CRS self-certifications for CARF?"
+      }
+     ],
+     "evidence": [
+      "Proposed s.299(11)"
+     ],
+     "prompt": "Your answer?",
+     "options": [
+      {
+       "id": "L2C-014-s2o1",
+       "text": "Yes, an RCASP that is also an FI may rely on Part XIX due diligence",
+       "risk": 0,
+       "correct": true,
+       "explain": "Proposed s.299(11).",
+       "source_id": "CC_C31R"
+      },
+      {
+       "id": "L2C-014-s2o2",
+       "text": "No, everything must be collected again",
+       "risk": 2,
+       "correct": false,
+       "explain": "The bill allows reliance.",
+       "source_id": "CC_C31R"
+      },
+      {
+       "id": "L2C-014-s2o3",
+       "text": "Only for entities",
+       "risk": 1,
+       "correct": false,
+       "explain": "Not limited to entities.",
+       "source_id": "CC_C31R"
+      }
+     ]
+    },
+    {
+     "id": "L2C-014-s3",
+     "who": [
+      {
+       "name": "Board member",
+       "line": "Is all of this law already?"
+      }
+     ],
+     "evidence": [
+      "LEGISinfo page"
+     ],
+     "prompt": "What do you say?",
+     "options": [
+      {
+       "id": "L2C-014-s3o1",
+       "text": "No: Bill C-31 is at third reading, no Royal Assent as of 2026-11-27",
+       "risk": 0,
+       "correct": true,
+       "explain": "LEGISinfo.",
+       "source_id": "CC_LEGIS2"
+      },
+      {
+       "id": "L2C-014-s3o2",
+       "text": "Yes, since Budget 2025",
+       "risk": 3,
+       "correct": false,
+       "explain": "A budget is not law.",
+       "source_id": "C31"
+      },
+      {
+       "id": "L2C-014-s3o3",
+       "text": "Yes, because Canada signed the MCAA",
+       "risk": 2,
+       "correct": false,
+       "explain": "International signature is not domestic law.",
+       "source_id": "CC_MCAA"
+      }
+     ]
+    }
+   ],
+   "answers": {
+    "L2C-014-s1": [
+     "L2C-014-s1o1"
+    ],
+    "L2C-014-s2": [
+     "L2C-014-s2o1"
+    ],
+    "L2C-014-s3": [
+     "L2C-014-s3o1"
+    ]
+   },
+   "title_long": "Dealer that also handles crypto",
+   "batch": "crs2/batch_012",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-015",
+   "track": "CRS2",
+   "title": "Trust company onboards a family trust",
+   "short": "story - about 6 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "an equity interest is deemed to be held by any person treated as a settlor or beneficiary of all or a portion of the trust or any other natural person exercising ultimate effective control over the trust",
+     "pin": "ITA s.270(4)(a)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-270.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the name, address, jurisdiction of residence, TIN and date of birth of each of those controlling persons;",
+     "pin": "ITA s.271(1)(b)(ii)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-271.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "CRS804 = Settlor of a trust",
+     "pin": "CRA, Part XIX XML specifications 2028V2 (updated 2026-10-19), controlling person type",
+     "source_id": "CRA_XML28",
+     "url": "https://www.canada.ca/en/revenue-agency/services/e-services/filing-information-returns-electronically-t4-t5-other-types-returns-overview/xml-specs/part-xix-2028.html",
+     "lang": "en",
+     "accessed": "2026-11-18",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "ITA",
+    "CRA_XML28"
+   ],
+   "source_url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-270.html",
+   "minutes": 6,
+   "element_ids": [
+    "ca-pent",
+    "ca-cp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": null,
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "trust"
+   ],
+   "kind": "story",
+   "difficulty": 2,
+   "icon": null,
+   "steps": [
+    {
+     "id": "L2C-015-s1",
+     "who": [
+      {
+       "name": "Relationship manager",
+       "line": "A family trust with no professional manager wants a custody account."
+      }
+     ],
+     "evidence": [
+      "Trust deed",
+      "List of beneficiaries"
+     ],
+     "prompt": "How do you classify the trust?",
+     "options": [
+      {
+       "id": "L2C-015-s1o1",
+       "text": "Passive NFE: identify controlling persons",
+       "risk": 0,
+       "correct": true,
+       "explain": "Report each reportable controlling person.",
+       "source_id": "ITA"
+      },
+      {
+       "id": "L2C-015-s1o2",
+       "text": "Active NFE",
+       "risk": 2,
+       "correct": false,
+       "explain": "It has no active business.",
+       "source_id": "ITA"
+      },
+      {
+       "id": "L2C-015-s1o3",
+       "text": "Excluded account",
+       "risk": 3,
+       "correct": false,
+       "explain": "Not on the excluded list.",
+       "source_id": "ITA"
+      }
+     ]
+    },
+    {
+     "id": "L2C-015-s2",
+     "who": [
+      {
+       "name": "Analyst",
+       "line": "The settlor is also a beneficiary. Which roles do we report?"
+      }
+     ],
+     "evidence": [
+      "CRA guidance note"
+     ],
+     "prompt": "Your answer?",
+     "options": [
+      {
+       "id": "L2C-015-s2o1",
+       "text": "Report each role",
+       "risk": 0,
+       "correct": true,
+       "explain": "CRA para 12.58 note.",
+       "source_id": "CRA_CRS"
+      },
+      {
+       "id": "L2C-015-s2o2",
+       "text": "Only the first role",
+       "risk": 2,
+       "correct": false,
+       "explain": "Each role should be reported.",
+       "source_id": "CRA_CRS"
+      },
+      {
+       "id": "L2C-015-s2o3",
+       "text": "No roles",
+       "risk": 3,
+       "correct": false,
+       "explain": "Roles are coded (CRS804-807).",
+       "source_id": "CRA_XML28"
+      }
+     ]
+    }
+   ],
+   "answers": {
+    "L2C-015-s1": [
+     "L2C-015-s1o1"
+    ],
+    "L2C-015-s2": [
+     "L2C-015-s2o1"
+    ]
+   },
+   "title_long": "Trust company onboards a family trust",
+   "batch": "crs2/batch_012",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-016",
+   "track": "CRS2",
+   "title": "Pack for a 2027 passive NFE slip",
+   "short": "build - about 4 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "the name, address, jurisdiction of residence, TIN and date of birth of each of those controlling persons;",
+     "pin": "ITA s.271(1)(b)(ii)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-271.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the role by virtue of which each reportable person is a controlling person of the entity and whether a valid self-certification has been provided for each reportable person;",
+     "pin": "Bill C-31 cl.92(2), new s.271(1)(b)(iii)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the account number (or functional equivalent in the absence of an account number) of the account, the type of account and whether the account is a preexisting account or a new account;",
+     "pin": "Bill C-31 cl.92(3), new s.271(1)(c)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "whether the account is a joint account and, if so, the number of joint account holders; and",
+     "pin": "Bill C-31 cl.92(4), new s.271(1)(i)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "ITA",
+    "C31"
+   ],
+   "source_url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-271.html",
+   "minutes": 4,
+   "element_ids": [
+    "ca-rep"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Proposed rule: this comes from Bill C-31, which is not law yet (no Royal Assent as of 2026-11-27). Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027.",
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "all"
+   ],
+   "kind": "build",
+   "difficulty": 3,
+   "icon": null,
+   "prompt": "Pick everything a 2027 slip for a passive NFE with reportable controlling persons needs (if Bill C-31 is enacted).",
+   "need": 4,
+   "options": [
+    {
+     "id": "L2C-016-o1",
+     "text": "Each controlling person's name, address, residence, TIN, date of birth",
+     "correct": true,
+     "explain": "s.271(1)(b)(ii).",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-016-o2",
+     "text": "Each controlling person's role and self-certification flag",
+     "correct": true,
+     "explain": "Proposed s.271(1)(b)(iii).",
+     "source_id": "C31"
+    },
+    {
+     "id": "L2C-016-o3",
+     "text": "Account type and new/preexisting flag",
+     "correct": true,
+     "explain": "Proposed s.271(1)(c).",
+     "source_id": "C31"
+    },
+    {
+     "id": "L2C-016-o4",
+     "text": "Joint account flag and number of holders",
+     "correct": true,
+     "explain": "Proposed s.271(1)(i).",
+     "source_id": "C31"
+    },
+    {
+     "id": "L2C-016-o5",
+     "text": "Controlling persons' annual salary",
+     "correct": false,
+     "explain": "Not reported.",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-016-o6",
+     "text": "Client's credit score",
+     "correct": false,
+     "explain": "Not reported.",
+     "source_id": "ITA"
+    }
+   ],
+   "answers": [
+    "L2C-016-o1",
+    "L2C-016-o2",
+    "L2C-016-o3",
+    "L2C-016-o4"
+   ],
+   "title_long": "Pack for a 2027 passive NFE slip",
+   "batch": "crs2/batch_012",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-017",
+   "track": "CRS2",
+   "title": "Year-end filing kit",
+   "short": "build - about 3 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "Every reporting financial institution shall file with the Minister, before May 2 of each calendar year, an information return in prescribed form",
+     "pin": "ITA s.278(1)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-278.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The information return required under subsection (1) shall be filed by way of electronic filing.",
+     "pin": "ITA s.278(2)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-278.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "shall retain those records for a period of at least six years",
+     "pin": "ITA s.279(3)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-279.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "A reporting financial institution may use service providers to fulfil its reporting and due diligence obligations imposed, but these obligations shall remain the responsibility of the reporting financial institution.",
+     "pin": "ITA s.272(4)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-272.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "ITA"
+   ],
+   "source_url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-278.html",
+   "minutes": 3,
+   "element_ids": [
+    "ca-file"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": null,
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "all"
+   ],
+   "kind": "build",
+   "difficulty": 1,
+   "icon": null,
+   "prompt": "Pick what belongs in an FI's Part XIX year-end filing kit.",
+   "need": 3,
+   "options": [
+    {
+     "id": "L2C-017-o1",
+     "text": "Electronic filing before May 2",
+     "correct": true,
+     "explain": "s.278.",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-017-o2",
+     "text": "Records kept at least six years",
+     "correct": true,
+     "explain": "s.279(3).",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-017-o3",
+     "text": "Evidence of how service providers meet obligations",
+     "correct": true,
+     "explain": "CRA para 12.61.",
+     "source_id": "CRA_CRS"
+    },
+    {
+     "id": "L2C-017-o4",
+     "text": "Paper copies mailed to the CRA",
+     "correct": false,
+     "explain": "Electronic only.",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-017-o5",
+     "text": "Shift legal responsibility to the vendor",
+     "correct": false,
+     "explain": "The FI stays responsible.",
+     "source_id": "ITA"
+    }
+   ],
+   "answers": [
+    "L2C-017-o1",
+    "L2C-017-o2",
+    "L2C-017-o3"
+   ],
+   "title_long": "Year-end filing kit",
+   "batch": "crs2/batch_012",
+   "legal_status": "enacted",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-018",
+   "track": "CRS2",
+   "title": "Valid self-certification contents",
+   "short": "build - about 3 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "Upon opening a new individual account, the reporting financial institution must obtain a self-certification (which may be a part of the account opening documentation) that allows the reporting financial institution to",
+     "pin": "ITA s.274(1)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-274.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the self-certification must also include the account holder’s TIN with respect to the reportable jurisdiction (subject to subsection 271(4)) and the account holder’s date of birth.",
+     "pin": "ITA s.274(2)(b)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-274.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Financial institutions are expected to notify the person providing a self-certification of the person's obligation to notify the financial institution of a change in circumstances.",
+     "pin": "CRA CRS Guidance para 8.18 (accessed 2026-11-18)",
+     "source_id": "CRA_CRS",
+     "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/enhanced-financial-account-information-reporting/reporting-sharing-financial-account-information-other-jurisdictions/guidance-on-common-reporting-standard-part-income-tax-act.html",
+     "lang": "en",
+     "accessed": "2026-11-18",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "ITA",
+    "CRA_CRS"
+   ],
+   "source_url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-274.html",
+   "minutes": 3,
+   "element_ids": [
+    "ca-pind"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": null,
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "all"
+   ],
+   "kind": "build",
+   "difficulty": 2,
+   "icon": null,
+   "prompt": "Pick the items a reportable individual's self-certification should have.",
+   "need": 3,
+   "options": [
+    {
+     "id": "L2C-018-o1",
+     "text": "Residence for tax purposes",
+     "correct": true,
+     "explain": "s.274(1).",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-018-o2",
+     "text": "TIN for each reportable jurisdiction (or reason)",
+     "correct": true,
+     "explain": "s.274(2)(b) and CRA 8.12.",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-018-o3",
+     "text": "Date of birth",
+     "correct": true,
+     "explain": "s.274(2)(b).",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-018-o4",
+     "text": "Annual income",
+     "correct": false,
+     "explain": "Not needed.",
+     "source_id": "ITA"
+    },
+    {
+     "id": "L2C-018-o5",
+     "text": "Employer name",
+     "correct": false,
+     "explain": "Not needed.",
+     "source_id": "ITA"
+    }
+   ],
+   "answers": [
+    "L2C-018-o1",
+    "L2C-018-o2",
+    "L2C-018-o3"
+   ],
+   "title_long": "Valid self-certification contents",
+   "batch": "crs2/batch_012",
+   "legal_status": "enacted",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-019",
+   "track": "CRS2",
+   "title": "Note to the board on Bill C-31",
+   "short": "write - about 6 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "At third reading in the House of Commons",
+     "pin": "LEGISinfo, Bill C-31 (accessed 2026-11-27)",
+     "source_id": "CC_LEGIS2",
+     "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Subsections (1) to (6) apply to the 2027 and subsequent calendar years.",
+     "pin": "Bill C-31 cl.92(7)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CC_LEGIS2",
+    "C31"
+   ],
+   "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+   "minutes": 6,
+   "element_ids": [
+    "ca-status"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Proposed rule: this comes from Bill C-31, which is not law yet (no Royal Assent as of 2026-11-27). Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027.",
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "all"
+   ],
+   "kind": "write",
+   "difficulty": 2,
+   "icon": null,
+   "intro": "Your board asks if the 2027 CRS changes are law.",
+   "prompt": "In 3-4 sentences, explain the legal status and timing.",
+   "model_answer": "The CRS 2.0 changes are in Bill C-31, which is at third reading in the House of Commons and has no Royal Assent as of 2026-11-27, so they are proposed, not law. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027, and the bill applies to 2027 and later years. We should prepare systems now but treat dates as subject to enactment.",
+   "model_source_id": "CC_LEGIS2",
+   "rubric_keywords": [
+    {
+     "label": "Says proposed / not law",
+     "any": [
+      "proposed",
+      "not law",
+      "not yet law"
+     ]
+    },
+    {
+     "label": "Mentions Royal Assent",
+     "any": [
+      "royal assent"
+     ]
+    },
+    {
+     "label": "Gives 2027 start",
+     "any": [
+      "2027"
+     ]
+    },
+    {
+     "label": "Mentions Budget shift",
+     "any": [
+      "budget"
+     ]
+    }
+   ],
+   "checks": [
+    "Name the bill",
+    "Say what is not yet law",
+    "Give the dates"
+   ],
+   "answers": null,
+   "title_long": "Note to the board on Bill C-31",
+   "batch": "crs2/batch_012",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-020",
+   "track": "CRS2",
+   "title": "Reply to a client about her TFSA",
+   "short": "write - about 4 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "a TFSA; and",
+     "pin": "Income Tax Regulations s.9006(k)",
+     "source_id": "ITR",
+     "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-9006.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "despite paragraph (a), does not include an excluded account.",
+     "pin": "ITA s.270(1), definition of \"financial account\"",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-270.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "ITR",
+    "ITA"
+   ],
+   "source_url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-9006.html",
+   "minutes": 4,
+   "element_ids": [
+    "ca-excl"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": null,
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "all"
+   ],
+   "kind": "write",
+   "difficulty": 1,
+   "icon": null,
+   "intro": "A client living in Germany asks if her TFSA is reported to Germany under the CRS.",
+   "prompt": "Reply in 2-3 plain sentences.",
+   "model_answer": "Your TFSA is a prescribed excluded account under the Income Tax Regulations, so it is not reported under Part XIX. Other accounts you hold with us, such as a chequing account, may still be reported to Germany.",
+   "model_source_id": "ITR",
+   "rubric_keywords": [
+    {
+     "label": "Says excluded",
+     "any": [
+      "excluded"
+     ]
+    },
+    {
+     "label": "Mentions TFSA",
+     "any": [
+      "tfsa"
+     ]
+    },
+    {
+     "label": "Mentions other accounts",
+     "any": [
+      "other account",
+      "chequing",
+      "savings"
+     ]
+    }
+   ],
+   "checks": [
+    "Plain language",
+    "No promises beyond the law"
+   ],
+   "answers": null,
+   "title_long": "Reply to a client about her TFSA",
+   "batch": "crs2/batch_012",
+   "legal_status": "enacted",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-021",
+   "track": "CRS2",
+   "title": "Explaining s.271(5) to operations",
+   "short": "write - about 5 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "the gross proceeds from the sale or redemption of a financial asset are not required to be reported to the extent that the gross proceeds are reported by the reporting financial institution under Part XXI.",
+     "pin": "Bill C-31 cl.92(6), new s.271(5)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "C31"
+   ],
+   "source_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+   "minutes": 5,
+   "element_ids": [
+    "ca-rep"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Proposed rule: this comes from Bill C-31, which is not law yet (no Royal Assent as of 2026-11-27). Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027.",
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "sec",
+    "crypto"
+   ],
+   "kind": "write",
+   "difficulty": 3,
+   "icon": null,
+   "intro": "Operations asks why crypto ETP gross proceeds may disappear from the CRS file in 2027.",
+   "prompt": "Explain in 3 sentences.",
+   "model_answer": "Under proposed s.271(5) in Bill C-31, gross proceeds already reported by us under Part XXI (CARF) need not be reported again under Part XIX. We can elect to keep reporting them for a clearly identified group of accounts. This is proposed and not law until Royal Assent.",
+   "model_source_id": "C31",
+   "rubric_keywords": [
+    {
+     "label": "Names Part XXI or CARF",
+     "any": [
+      "part xxi",
+      "carf"
+     ]
+    },
+    {
+     "label": "Mentions election",
+     "any": [
+      "elect"
+     ]
+    },
+    {
+     "label": "Says proposed",
+     "any": [
+      "proposed",
+      "not law"
+     ]
+    }
+   ],
+   "checks": [
+    "Cite the provision",
+    "Mention the election"
+   ],
+   "answers": null,
+   "title_long": "Explaining s.271(5) to operations",
+   "batch": "crs2/batch_012",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-022",
+   "track": "CRS2",
+   "title": "Warm-up: Canada basics",
+   "short": "quiz - about 3 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "Subsections (1) to (6) apply to the 2027 and subsequent calendar years.",
+     "pin": "Bill C-31 cl.92(7)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "reportable jurisdiction means a jurisdiction other than Canada and the United States of America.",
+     "pin": "ITA s.270(1), definition of \"reportable jurisdiction\"",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-270.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "C31",
+    "ITA"
+   ],
+   "source_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+   "minutes": 3,
+   "element_ids": [
+    "ca-status",
+    "ca-rep"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Proposed rule: this comes from Bill C-31, which is not law yet (no Royal Assent as of 2026-11-27). Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027.",
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "all"
+   ],
+   "kind": "quiz",
+   "difficulty": 1,
+   "icon": null,
+   "pool": {
+    "file": "quiz.json",
+    "track": "CRS2",
+    "count": 8,
+    "seconds_per_question": 20
+   },
+   "answers": null,
+   "title_long": "Warm-up: Canada basics",
+   "batch": "crs2/batch_012",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-023",
+   "track": "CRS2",
+   "title": "Speed round: institutions",
+   "short": "quiz - about 4 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "financial institution means an entity, other than a passive NFE, that is a custodial institution, a depository institution, an investment entity or a specified insurance company.",
+     "pin": "ITA s.270(1), definition of \"financial institution\"",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-270.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "ITA"
+   ],
+   "source_url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-270.html",
+   "minutes": 4,
+   "element_ids": [
+    "ca-fi",
+    "ca-fa"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": null,
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "all"
+   ],
+   "kind": "quiz",
+   "difficulty": 2,
+   "icon": null,
+   "pool": {
+    "file": "quiz.json",
+    "track": "CRS2",
+    "count": 12,
+    "seconds_per_question": 15
+   },
+   "answers": null,
+   "title_long": "Speed round: institutions",
+   "batch": "crs2/batch_012",
+   "legal_status": "enacted",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "L2C-024",
+   "track": "CRS2",
+   "title": "Final challenge: CRS 2.0",
+   "short": "quiz - about 6 min",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "the name, address, jurisdiction of residence, TIN and date of birth (in the case of a natural person) of each reportable person that is an account holder of the account;",
+     "pin": "ITA s.271(1)(a)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-271.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Every reporting financial institution shall file with the Minister, before May 2 of each calendar year, an information return in prescribed form",
+     "pin": "ITA s.278(1)",
+     "source_id": "ITA",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-278.html",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "ITA"
+   ],
+   "source_url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-271.html",
+   "minutes": 6,
+   "element_ids": [
+    "ca-rep",
+    "ca-file"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": null,
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "all"
+   ],
+   "kind": "quiz",
+   "difficulty": 3,
+   "icon": null,
+   "pool": {
+    "file": "quiz.json",
+    "track": "CRS2",
+    "count": 20,
+    "seconds_per_question": 15
+   },
+   "answers": null,
+   "title_long": "Final challenge: CRS 2.0",
+   "batch": "crs2/batch_012",
+   "legal_status": "enacted",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "LCC-001",
+   "track": "CARF",
+   "title": "Part XXI terms and meanings",
+   "short": "Link five Bill C-31 terms to their meanings",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "crypto-asset means a digital representation of value that relies on a cryptographically secured distributed ledger or a similar technology to validate and secure transactions.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.296(1) \"crypto-asset\"",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "reporting crypto-asset service provider means any individual or entity that, as a business, provides a service effectuating exchange transactions for or on behalf of customers, including by acting as a counterparty or as an intermediary to the exchange transactions, or by making available a trading platform.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.296(1) \"reporting crypto-asset service provider\"",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "exchange transaction means an exchange between relevant crypto-assets and fiat currencies or an exchange between one or more forms of relevant crypto-assets.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.296(1) \"exchange transaction\"",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "reportable retail payment transaction means a transfer of a relevant crypto-asset in consideration for goods or services for a value exceeding 50,000 USD.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.296(1) \"reportable retail payment transaction\"",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "reportable jurisdiction means any jurisdiction, including Canada.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.296(1) \"reportable jurisdiction\"",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    }
+   ],
+   "sources": [
+    "C31"
+   ],
+   "source_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+   "minutes": 3,
+   "element_ids": [
+    "cc-scope",
+    "cc-rcasp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027.",
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "crypto"
+   ],
+   "kind": "match",
+   "difficulty": 1,
+   "icon": null,
+   "pairs": [
+    {
+     "id": "p1",
+     "left": "Crypto-asset",
+     "right": "Digital value on a cryptographically secured ledger",
+     "source_id": "C31"
+    },
+    {
+     "id": "p2",
+     "left": "RCASP",
+     "right": "Business effectuating exchange transactions for customers",
+     "source_id": "C31"
+    },
+    {
+     "id": "p3",
+     "left": "Exchange transaction",
+     "right": "Crypto for fiat, or crypto for crypto",
+     "source_id": "C31"
+    },
+    {
+     "id": "p4",
+     "left": "Reportable retail payment transaction",
+     "right": "Transfer for goods or services over 50,000 USD",
+     "source_id": "C31"
+    },
+    {
+     "id": "p5",
+     "left": "Reportable jurisdiction",
+     "right": "Any jurisdiction, including Canada",
+     "source_id": "C31"
+    }
+   ],
+   "answers": {
+    "p1": "p1",
+    "p2": "p2",
+    "p3": "p3",
+    "p4": "p4",
+    "p5": "p5"
+   },
+   "title_long": "Pair Bill C-31 Part XXI terms with their meanings",
+   "batch": "carf/batch_011",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "LCC-002",
+   "track": "CARF",
+   "title": "Relevant or not?",
+   "short": "Place six assets in the right bucket",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "relevant crypto-asset means any crypto-asset that is not a central bank digital currency, a specified electronic money product (as those terms are defined in subsection 270(1)) or any crypto-asset for which the reporting crypto-asset service provider has adequately determined that it cannot be used for payment or investment purposes.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.296(1) \"relevant crypto-asset\"",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "central bank digital currency means a digital fiat currency issued by a central bank.",
+     "pin": "Bill C-31 cl.91(11), proposed ITA s.270(1) \"central bank digital currency\"",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "cannot be sold or exchanged at a market rate inside or outside of the closed-loop, such Crypto-Assets would generally not be able to be used for payment or investment purposes.",
+     "pin": "OECD CARF Commentary, Section IV",
+     "source_id": "OECD2023",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+     "lang": "en",
+     "accessed": "2026-11-18",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": null
+    },
+    {
+     "text": "the term “Crypto-Asset” encompasses both fungible and non-fungible tokens",
+     "pin": "OECD CARF Commentary, Section IV para 4",
+     "source_id": "OECD2023",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+     "lang": "en",
+     "accessed": "2026-11-18",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": null
+    }
+   ],
+   "sources": [
+    "C31",
+    "OECD2023"
+   ],
+   "source_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+   "minutes": 4,
+   "element_ids": [
+    "cc-scope"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027. OECD material is the model standard, not Canadian law; Bill C-31 s.296(2) would make it an interpretive aid.",
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "crypto"
+   ],
+   "kind": "sort",
+   "difficulty": 2,
+   "icon": null,
+   "buckets": [
+    "Relevant crypto-asset",
+    "Not a relevant crypto-asset"
+   ],
+   "items": [
+    {
+     "id": "i1",
+     "text": "Bitcoin",
+     "bucket": 0,
+     "explain": "A crypto-asset with no exclusion.",
+     "source_id": "C31"
+    },
+    {
+     "id": "i2",
+     "text": "A CBDC",
+     "bucket": 1,
+     "explain": "CBDCs are excluded by the definition.",
+     "source_id": "C31"
+    },
+    {
+     "id": "i3",
+     "text": "A SEMP stablecoin",
+     "bucket": 1,
+     "explain": "SEMPs are excluded and treated as fiat currency.",
+     "source_id": "C31"
+    },
+    {
+     "id": "i4",
+     "text": "An NFT traded at investment prices",
+     "bucket": 0,
+     "explain": "NFTs can be crypto-assets; this one is usable for investment.",
+     "source_id": "C31"
+    },
+    {
+     "id": "i5",
+     "text": "A closed-loop token adequately determined not usable for payment or investment",
+     "bucket": 1,
+     "explain": "Third exclusion, once adequately determined.",
+     "source_id": "C31"
+    },
+    {
+     "id": "i6",
+     "text": "A governance token traded on exchanges",
+     "bucket": 0,
+     "explain": "Tradeable at market value, so usable for investment.",
+     "source_id": "C31"
+    }
+   ],
+   "answers": {
+    "i1": 0,
+    "i2": 1,
+    "i3": 1,
+    "i4": 0,
+    "i5": 1,
+    "i6": 0
+   },
+   "title_long": "Relevant crypto-asset or excluded? Six assets",
+   "batch": "carf/batch_011",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "LCC-003",
+   "track": "CARF",
+   "title": "Which s.298(1)(d) item?",
+   "short": "Route six events to the right reporting item",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "the aggregate gross amount paid, aggregate number of units and number of relevant transactions in respect of acquisitions against fiat currency,",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.298(1)(d)(ii)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "the aggregate gross amount received, aggregate number of units and number of relevant transactions in respect of dispositions against fiat currency,",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.298(1)(d)(iii)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "the aggregate fair market value, aggregate number of units and number of relevant transactions in respect of acquisitions against other relevant crypto-assets,",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.298(1)(d)(iv)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "the aggregate fair market value, aggregate number of units and number of reportable retail payment transactions,",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.298(1)(d)(vi)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "and subdivided by transfer type where known by the reporting crypto-asset service provider, in respect of transfers to the crypto-asset user not covered by subparagraphs (ii) and (iv),",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.298(1)(d)(vii)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "in respect of transfers by the crypto-asset user not covered by subparagraphs (iii), (v) and (vi), and",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.298(1)(d)(viii)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    }
+   ],
+   "sources": [
+    "C31"
+   ],
+   "source_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+   "minutes": 5,
+   "element_ids": [
+    "cc-rep"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027.",
+   "non_statutory": false,
+   "roles": [
+    "r3",
+    "r2"
+   ],
+   "industries": [
+    "crypto"
+   ],
+   "kind": "sort",
+   "difficulty": 3,
+   "icon": null,
+   "buckets": [
+    "(ii) fiat acquisitions",
+    "(iii) fiat dispositions",
+    "(iv)/(v) crypto-to-crypto",
+    "(vi) retail payments",
+    "(vii)/(viii) transfers"
+   ],
+   "items": [
+    {
+     "id": "i1",
+     "text": "User buys ETH with CAD",
+     "bucket": 0,
+     "explain": "Acquisition against fiat currency.",
+     "source_id": "C31"
+    },
+    {
+     "id": "i2",
+     "text": "User sells BTC for USD",
+     "bucket": 1,
+     "explain": "Disposition against fiat currency.",
+     "source_id": "C31"
+    },
+    {
+     "id": "i3",
+     "text": "User swaps ETH for SOL",
+     "bucket": 2,
+     "explain": "Exchange between relevant crypto-assets: (iv) for SOL, (v) for ETH.",
+     "source_id": "C31"
+    },
+    {
+     "id": "i4",
+     "text": "User pays 60,000 USD in BTC for a car via your merchant service",
+     "bucket": 3,
+     "explain": "Transfer for goods over 50,000 USD.",
+     "source_id": "C31"
+    },
+    {
+     "id": "i5",
+     "text": "User receives staking rewards",
+     "bucket": 4,
+     "explain": "Inbound transfer, with transfer type where known.",
+     "source_id": "C31"
+    },
+    {
+     "id": "i6",
+     "text": "User withdraws BTC to a hardware wallet",
+     "bucket": 4,
+     "explain": "Outbound transfer; check (ix) for unknown wallets.",
+     "source_id": "C31"
+    }
+   ],
+   "answers": {
+    "i1": 0,
+    "i2": 1,
+    "i3": 2,
+    "i4": 3,
+    "i5": 4,
+    "i6": 4
+   },
+   "title_long": "Route six crypto events to the s.298(1)(d) reporting items",
+   "batch": "carf/batch_011",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "LCC-004",
+   "track": "CARF",
+   "title": "From onboarding to filing",
+   "short": "Put six compliance steps in sequence",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "A reporting crypto-asset service provider must complete the due diligence procedures set out in this section when establishing a relationship with a crypto-asset user or, with respect to preexisting crypto-asset users, before 2028.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.299(6)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "obtain a valid self-certification that allows it to determine the individual crypto-asset user’s residence for tax purposes, and",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.299(2)(a)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "confirm the reasonableness of such self-certification based on the information obtained by the reporting crypto-asset service provider, including any documentation collected under AML/KYC procedures.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.299(2)(b)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "the reporting crypto-asset service provider must report the following information with respect to each of its crypto-asset users that are reportable users or that have controlling persons that are reportable persons at any time during the year:",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.298(1)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "Every reporting crypto-asset service provider to which section 298 applies must file with the Minister, before May 2 of each calendar year, an information return in prescribed form containing the information that is required to be reported in respect of the preceding calendar year under this Part.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.300(1)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "must retain those records for a period of at least six years following the end of the last calendar year in respect of which the record is relevant.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.301(3)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    }
+   ],
+   "sources": [
+    "C31"
+   ],
+   "source_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+   "minutes": 4,
+   "element_ids": [
+    "cc-dd",
+    "cc-file"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027.",
+   "non_statutory": false,
+   "roles": [
+    "r2",
+    "r3"
+   ],
+   "industries": [
+    "crypto"
+   ],
+   "kind": "order",
+   "difficulty": 2,
+   "icon": null,
+   "items": [
+    {
+     "id": "s2",
+     "text": "Confirm its reasonableness against AML/KYC information",
+     "explain": "s.299(2)(b).",
+     "source_id": "C31"
+    },
+    {
+     "id": "s1",
+     "text": "Obtain a valid self-certification when establishing the relationship",
+     "explain": "s.299(6) and s.299(2)(a).",
+     "source_id": "C31"
+    },
+    {
+     "id": "s3",
+     "text": "Identify reportable users and controlling persons",
+     "explain": "s.299(1)-(4).",
+     "source_id": "C31"
+    },
+    {
+     "id": "s5",
+     "text": "File the electronic return before May 2 of the next year",
+     "explain": "s.300(1)-(2).",
+     "source_id": "C31"
+    },
+    {
+     "id": "s6",
+     "text": "Keep records for at least six years",
+     "explain": "s.301(3).",
+     "source_id": "C31"
+    },
+    {
+     "id": "s4",
+     "text": "Aggregate transactions per user and crypto-asset type",
+     "explain": "s.298(1)(d).",
+     "source_id": "C31"
+    }
+   ],
+   "answers": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ],
+   "title_long": "From onboarding to filing: six Part XXI steps",
+   "batch": "carf/batch_011",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "LCC-005",
+   "track": "CARF",
+   "title": "Fix the onboarding policy",
+   "short": "Find three errors in five policy lines",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "(i) first and last name, (ii) address of residence, (iii) jurisdiction of residence for tax purposes, (iv) TIN with respect to each reportable jurisdiction, and (v) date of birth.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.299(8)(b)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "reportable jurisdiction means any jurisdiction, including Canada.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.296(1) \"reportable jurisdiction\"",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "the name, address, jurisdiction of residence, TIN and date of birth of each reportable user;",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.298(1)(a)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "A reporting crypto-asset service provider must complete the due diligence procedures set out in this section when establishing a relationship with a crypto-asset user or, with respect to preexisting crypto-asset users, before 2028.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.299(6)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "is liable to a penalty of $500 for each such failure, unless",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.303(3)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    }
+   ],
+   "sources": [
+    "C31"
+   ],
+   "source_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+   "minutes": 4,
+   "element_ids": [
+    "cc-sc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027.",
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "crypto"
+   ],
+   "kind": "spot",
+   "difficulty": 2,
+   "icon": null,
+   "lines": [
+    {
+     "id": "l1",
+     "text": "We collect name, address, tax residence and date of birth.",
+     "is_error": false,
+     "explain": "Correct: these are s.299(8)(b) items (plus TIN).",
+     "source_id": "C31"
+    },
+    {
+     "id": "l2",
+     "text": "We collect TINs only for foreign jurisdictions.",
+     "is_error": true,
+     "explain": "Collect a TIN for each reportable jurisdiction, including Canada.",
+     "source_id": "C31"
+    },
+    {
+     "id": "l3",
+     "text": "We also collect place of birth for CARF reporting.",
+     "is_error": true,
+     "explain": "Not required by s.298(1)(a); collect only if needed for other reasons.",
+     "source_id": "C31"
+    },
+    {
+     "id": "l4",
+     "text": "New users may trade for 90 days before self-certifying.",
+     "is_error": true,
+     "explain": "Due diligence is completed when establishing the relationship (s.299(6)).",
+     "source_id": "C31"
+    },
+    {
+     "id": "l5",
+     "text": "Users who refuse a TIN may face a $500 penalty per failure.",
+     "is_error": false,
+     "explain": "Correct: s.303(3), subject to its exceptions.",
+     "source_id": "C31"
+    }
+   ],
+   "answers": [
+    "l2",
+    "l3",
+    "l4"
+   ],
+   "title_long": "Fix an RCASP onboarding policy (self-certification and TINs)",
+   "batch": "carf/batch_011",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "LCC-006",
+   "track": "CARF",
+   "title": "A foreign exchange enters Canada",
+   "short": "Four decisions on nexus, relief and branches",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "an entity or individual that carries on a business in Canada.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.297(1)(d)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "A reporting crypto-asset service provider is not required to complete the reporting and due diligence requirements in sections 298 and 299 because of paragraphs (1)(b) to (d) if equivalent requirements are completed by the reporting crypto-asset service provider in a partner jurisdiction by virtue of it being resident in the partner jurisdiction.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.297(3)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "Sections 298 and 299 apply to a reporting crypto-asset service provider described in paragraph (1)(d) for a calendar year with respect to relevant transactions effectuated through a branch in Canada if those sections would otherwise not apply to the reporting crypto-asset service provider because of any of subsections (3) to (5) and (7).",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.297(2)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "if it has notified the Minister, in the manner specified by the Minister, that the reporting crypto-asset service provider completed equivalent requirements under the rules of a partner jurisdiction because of a nexus that is substantially similar to one of those described in paragraphs (1)(a) to (d) to which the reporting crypto-asset service provider is subject to in Canada.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.297(7)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "partner jurisdiction means each jurisdiction identified as a partner jurisdiction by the Minister on the Internet webpage of the Canada Revenue Agency or by any other means that the Minister considers appropriate.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.296(1) \"partner jurisdiction\"",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    }
+   ],
+   "sources": [
+    "C31"
+   ],
+   "source_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+   "minutes": 6,
+   "element_ids": [
+    "cc-rcasp"
+   ],
+   "status": "UNVERIFIED",
+   "unverified_reason": "U6: CRA partner-jurisdiction list not published (checked 2026-11-27).",
+   "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027.",
+   "non_statutory": false,
+   "roles": [
+    "r2",
+    "r4"
+   ],
+   "industries": [
+    "crypto"
+   ],
+   "kind": "story",
+   "difficulty": 3,
+   "icon": null,
+   "steps": [
+    {
+     "id": "st1",
+     "prompt": "ZetaEx (resident abroad) starts marketing to and serving Canadian customers. First question?",
+     "options": [
+      {
+       "id": "st1o1",
+       "text": "Does it carry on a business in Canada (s.297(1)(d))?",
+       "risk": 0,
+       "correct": true,
+       "explain": "That is the nexus to test first.",
+       "source_id": "C31"
+      },
+      {
+       "id": "st1o2",
+       "text": "Is it a Canadian bank?",
+       "risk": 2,
+       "correct": false,
+       "explain": "Not relevant to RCASP nexus.",
+       "source_id": "C31"
+      },
+      {
+       "id": "st1o3",
+       "text": "Ignore Canada: it is foreign",
+       "risk": 3,
+       "correct": false,
+       "explain": "Nexus (d) can catch foreign RCASPs.",
+       "source_id": "C31"
+      }
+     ],
+     "who": [
+      {
+       "name": "Head of compliance, ZetaEx",
+       "line": "We have no office in Canada, but many new sign-ups are Canadian."
+      }
+     ],
+     "evidence": [
+      "Marketing plan aimed at Canada",
+      "Proposed s.297(1)(d)"
+     ]
+    },
+    {
+     "id": "st2",
+     "prompt": "Its home country is a partner jurisdiction and it reports CARF there as a resident. Effect?",
+     "options": [
+      {
+       "id": "st2o1",
+       "text": "Relief under s.297(3)",
+       "risk": 0,
+       "correct": true,
+       "explain": "Equivalent requirements completed as a resident of a partner jurisdiction.",
+       "source_id": "C31"
+      },
+      {
+       "id": "st2o2",
+       "text": "No relief",
+       "risk": 2,
+       "correct": false,
+       "explain": "Section 297(3) applies.",
+       "source_id": "C31"
+      },
+      {
+       "id": "st2o3",
+       "text": "Relief only after notifying the Minister",
+       "risk": 1,
+       "correct": false,
+       "explain": "Notification is for s.297(7).",
+       "source_id": "C31"
+      }
+     ],
+     "who": [
+      {
+       "name": "Group tax manager",
+       "line": "We already file CARF returns at home as a resident there."
+      }
+     ],
+     "evidence": [
+      "Home-country residence certificate",
+      "Proposed s.297(3)"
+     ]
+    },
+    {
+     "id": "st3",
+     "prompt": "ZetaEx opens a Canadian branch. What changes?",
+     "options": [
+      {
+       "id": "st3o1",
+       "text": "Transactions through the Canadian branch are reported in Canada (s.297(2))",
+       "risk": 0,
+       "correct": true,
+       "explain": "Branch override.",
+       "source_id": "C31"
+      },
+      {
+       "id": "st3o2",
+       "text": "Nothing",
+       "risk": 3,
+       "correct": false,
+       "explain": "The override applies.",
+       "source_id": "C31"
+      },
+      {
+       "id": "st3o3",
+       "text": "All its global users become Canadian-reportable",
+       "risk": 2,
+       "correct": false,
+       "explain": "Only branch transactions.",
+       "source_id": "C31"
+      }
+     ],
+     "who": [
+      {
+       "name": "COO",
+       "line": "We are opening a Toronto office that will execute Canadian trades."
+      }
+     ],
+     "evidence": [
+      "Branch registration",
+      "Proposed s.297(2)"
+     ]
+    },
+    {
+     "id": "st4",
+     "prompt": "The CRA partner list is not yet published. What do you do?",
+     "options": [
+      {
+       "id": "st4o1",
+       "text": "Record the dependency and re-check the CRA list before relying on relief",
+       "risk": 0,
+       "correct": true,
+       "explain": "Partner list unpublished (U6).",
+       "source_id": "C31"
+      },
+      {
+       "id": "st4o2",
+       "text": "Assume relief",
+       "risk": 2,
+       "correct": false,
+       "explain": "Unsafe.",
+       "source_id": "C31"
+      },
+      {
+       "id": "st4o3",
+       "text": "Assume no relief and stop all Canadian trades",
+       "risk": 1,
+       "correct": false,
+       "explain": "Overreaction.",
+       "source_id": "C31"
+      }
+     ],
+     "who": [
+      {
+       "name": "Compliance analyst",
+       "line": "I cannot find the CRA partner-jurisdiction list yet."
+      }
+     ],
+     "evidence": [
+      "CRA webpage check, 2026-11-27",
+      "Proposed s.296(1) \"partner jurisdiction\""
+     ]
+    }
+   ],
+   "answers": {
+    "st1": [
+     "st1o1"
+    ],
+    "st2": [
+     "st2o1"
+    ],
+    "st3": [
+     "st3o1"
+    ],
+    "st4": [
+     "st4o1"
+    ]
+   },
+   "title_long": "A foreign exchange enters Canada: nexus, partner relief and branches",
+   "batch": "carf/batch_011",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "LCC-007",
+   "track": "CARF",
+   "title": "A difficult entity customer",
+   "short": "Four decisions on an entity user",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "to determine whether an entity crypto-asset user is a reportable user or is an entity, other than an excluded person or an active entity, with one or more controlling persons who are reportable persons:",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.299(3)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "if the self-certification indicates that the entity crypto-asset user is resident in a reportable jurisdiction, treat the entity crypto-asset user as a reportable user, unless it reasonably determines based on the self-certification or on information in its possession or that is publicly available, that the entity crypto-asset user is an excluded person.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.299(3)(d)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "with respect to an entity crypto-asset user, other than an excluded person or an active entity, to determine whether it has one or more controlling persons who are reportable persons:",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.299(4)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "less than 50% of the entity’s gross income for the preceding calendar year is passive income and less than 50% of the assets held by the entity during the preceding calendar year are assets that produce or are held for the production of passive income;",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.296(1) \"active entity\" (a)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "the gross income of which is primarily attributable to investing, reinvesting or trading in financial assets or relevant crypto-assets, if the entity is managed by another entity that is a depository institution, custodial institution, specified insurance company or entity described in paragraph (a).",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.296(1) \"investment entity\" (b)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "a financial institution, other than an investment entity described in paragraph (b) of the definition investment entity.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.296(1) \"excluded person\" (f)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    }
+   ],
+   "sources": [
+    "C31"
+   ],
+   "source_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+   "minutes": 6,
+   "element_ids": [
+    "cc-entity",
+    "cc-dd"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027.",
+   "non_statutory": false,
+   "roles": [
+    "r1",
+    "r4"
+   ],
+   "industries": [
+    "crypto"
+   ],
+   "kind": "story",
+   "difficulty": 3,
+   "icon": null,
+   "steps": [
+    {
+     "id": "st1",
+     "prompt": "A private holding company opens an account. It self-certifies residence in Canada. Next step?",
+     "options": [
+      {
+       "id": "st1o1",
+       "text": "Determine if it is an excluded person or active entity",
+       "risk": 0,
+       "correct": true,
+       "explain": "Needed under s.299(3).",
+       "source_id": "C31"
+      },
+      {
+       "id": "st1o2",
+       "text": "Report nothing: it is Canadian",
+       "risk": 3,
+       "correct": false,
+       "explain": "Canada is reportable.",
+       "source_id": "C31"
+      },
+      {
+       "id": "st1o3",
+       "text": "Ask only for the TIN",
+       "risk": 2,
+       "correct": false,
+       "explain": "Incomplete.",
+       "source_id": "C31"
+      }
+     ],
+     "who": [
+      {
+       "name": "Onboarding officer",
+       "line": "A private holding company wants an account and says it is resident in Canada."
+      }
+     ],
+     "evidence": [
+      "Entity self-certification",
+      "Proposed s.299(3)"
+     ]
+    },
+    {
+     "id": "st2",
+     "prompt": "It has 80% passive income. Active entity under para (a)?",
+     "options": [
+      {
+       "id": "st2o1",
+       "text": "No: passive income must be less than 50%",
+       "risk": 0,
+       "correct": true,
+       "explain": "Para (a).",
+       "source_id": "C31"
+      },
+      {
+       "id": "st2o2",
+       "text": "Yes",
+       "risk": 2,
+       "correct": false,
+       "explain": "Fails the test.",
+       "source_id": "C31"
+      },
+      {
+       "id": "st2o3",
+       "text": "Only if listed",
+       "risk": 1,
+       "correct": false,
+       "explain": "Listing is a different test.",
+       "source_id": "C31"
+      }
+     ],
+     "who": [
+      {
+       "name": "KYC analyst",
+       "line": "Its financial statements show mostly dividends and interest."
+      }
+     ],
+     "evidence": [
+      "Prior-year financial statements",
+      "Proposed s.296(1) \"active entity\" para (a)"
+     ]
+    },
+    {
+     "id": "st3",
+     "prompt": "It is not active and not excluded. What else?",
+     "options": [
+      {
+       "id": "st3o1",
+       "text": "Identify controlling persons who are reportable persons",
+       "risk": 0,
+       "correct": true,
+       "explain": "Section 299(4).",
+       "source_id": "C31"
+      },
+      {
+       "id": "st3o2",
+       "text": "Nothing else",
+       "risk": 3,
+       "correct": false,
+       "explain": "Look-through applies.",
+       "source_id": "C31"
+      },
+      {
+       "id": "st3o3",
+       "text": "Treat as a financial institution",
+       "risk": 2,
+       "correct": false,
+       "explain": "No basis.",
+       "source_id": "C31"
+      }
+     ],
+     "who": [
+      {
+       "name": "Second-line reviewer",
+       "line": "It is neither active nor excluded. What else do we need?"
+      }
+     ],
+     "evidence": [
+      "Shareholder register",
+      "Proposed s.299(4)"
+     ]
+    },
+    {
+     "id": "st4",
+     "prompt": "A sister fund is managed by a trust company and trades crypto. Excluded as an FI?",
+     "options": [
+      {
+       "id": "st4o1",
+       "text": "No: para (b) investment entities are not excluded persons",
+       "risk": 0,
+       "correct": true,
+       "explain": "Excluded person para (f).",
+       "source_id": "C31"
+      },
+      {
+       "id": "st4o2",
+       "text": "Yes, all FIs are excluded",
+       "risk": 2,
+       "correct": false,
+       "explain": "Not para (b) IEs.",
+       "source_id": "C31"
+      },
+      {
+       "id": "st4o3",
+       "text": "Only if Canadian",
+       "risk": 1,
+       "correct": false,
+       "explain": "Residence is not the test.",
+       "source_id": "C31"
+      }
+     ],
+     "who": [
+      {
+       "name": "Relationship manager",
+       "line": "Its sister fund, run by a trust company, wants to trade crypto too."
+      }
+     ],
+     "evidence": [
+      "Fund management agreement",
+      "Proposed s.296(1) \"excluded person\" para (f)"
+     ]
+    }
+   ],
+   "answers": {
+    "st1": [
+     "st1o1"
+    ],
+    "st2": [
+     "st2o1"
+    ],
+    "st3": [
+     "st3o1"
+    ],
+    "st4": [
+     "st4o1"
+    ]
+   },
+   "title_long": "A difficult entity customer: excluded, active or look-through?",
+   "batch": "carf/batch_011",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "LCC-008",
+   "track": "CARF",
+   "title": "Status dates for Bill C-31",
+   "short": "Pair six dates with Bill C-31 milestones",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "Introduction and first reading, Wednesday, May 6, 2026",
+     "pin": "LEGISinfo, Bill C-31 (re-checked 2026-11-27 04:47)",
+     "source_id": "CC_LEGIS2",
+     "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": null
+    },
+    {
+     "text": "Second reading and referral to committee, Wednesday, June 3, 2026",
+     "pin": "LEGISinfo, Bill C-31 (re-checked 2026-11-27 04:47)",
+     "source_id": "CC_LEGIS2",
+     "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": null
+    },
+    {
+     "text": "On Wednesday, June 10, 2026, the Senate adopted the following motion:",
+     "pin": "LEGISinfo, Bill C-31 (re-checked 2026-11-27 04:47)",
+     "source_id": "CC_LEGIS2",
+     "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": null
+    },
+    {
+     "text": "and agreed on Thursday, October 29, 2026, to report it with the following amendments: Clause 282",
+     "pin": "House of Commons FINA, Report 6 (Bill C-31)",
+     "source_id": "CC_FINA6",
+     "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/FINA/report-6",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": null
+    },
+    {
+     "text": "Concurrence at report stage, Tuesday, November 24, 2026",
+     "pin": "LEGISinfo, Bill C-31 (re-checked 2026-11-27 04:47)",
+     "source_id": "CC_LEGIS2",
+     "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": null
+    },
+    {
+     "text": "Debate at third reading on Thursday, November 26, 2026 (House of Commons)",
+     "pin": "LEGISinfo, Bill C-31 (re-checked 2026-11-27 04:47)",
+     "source_id": "CC_LEGIS2",
+     "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": null
+    }
+   ],
+   "sources": [
+    "CC_LEGIS2",
+    "CC_FINA6"
+   ],
+   "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+   "minutes": 3,
+   "element_ids": [
+    "cc-status"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027.",
+   "non_statutory": false,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "crypto"
+   ],
+   "kind": "match",
+   "difficulty": 2,
+   "icon": null,
+   "pairs": [
+    {
+     "id": "p1",
+     "left": "6 May 2026",
+     "right": "Introduction and first reading",
+     "source_id": "CC_LEGIS2"
+    },
+    {
+     "id": "p2",
+     "left": "3 June 2026",
+     "right": "Second reading and referral to committee",
+     "source_id": "CC_LEGIS2"
+    },
+    {
+     "id": "p3",
+     "left": "10 June 2026",
+     "right": "Senate pre-study motion adopted",
+     "source_id": "CC_LEGIS2"
+    },
+    {
+     "id": "p4",
+     "left": "29 October 2026",
+     "right": "Finance Committee agrees to report with amendments",
+     "source_id": "CC_LEGIS2"
+    },
+    {
+     "id": "p5",
+     "left": "24 November 2026",
+     "right": "Concurrence at report stage",
+     "source_id": "CC_LEGIS2"
+    },
+    {
+     "id": "p6",
+     "left": "26 November 2026",
+     "right": "Third reading debate",
+     "source_id": "CC_LEGIS2"
+    }
+   ],
+   "answers": {
+    "p1": "p1",
+    "p2": "p2",
+    "p3": "p3",
+    "p4": "p4",
+    "p5": "p5",
+    "p6": "p6"
+   },
+   "title_long": "Bill C-31 in Parliament: pair six dates with milestones",
+   "batch": "carf/batch_011",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "LCC-009",
+   "track": "CARF",
+   "title": "Canada vs OECD model",
+   "short": "Classify six features",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "reportable jurisdiction means any jurisdiction, including Canada.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.296(1) \"reportable jurisdiction\"",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "which is identified as such in a list published by [Jurisdiction].",
+     "pin": "OECD CARF Section IV.D(9)",
+     "source_id": "OECD2023",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+     "lang": "en",
+     "accessed": "2026-11-18",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": null
+    },
+    {
+     "text": "must retain those records for a period of at least six years following the end of the last calendar year in respect of which the record is relevant.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.301(3)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "not less than five years after the end of the period within which the Reporting Crypto-Asset Service Provider must report",
+     "pin": "OECD CARF Section III.D(3)",
+     "source_id": "OECD2023",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+     "lang": "en",
+     "accessed": "2026-11-18",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": null
+    },
+    {
+     "text": "crypto-asset means a digital representation of value that relies on a cryptographically secured distributed ledger or a similar technology to validate and secure transactions.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.296(1) \"crypto-asset\"",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "without the intervention of traditional financial intermediaries, including stablecoins, derivatives issued in the form of a Crypto-Asset and certain non-fungible tokens (NFTs).",
+     "pin": "OECD CARF Commentary, Section IV para 11",
+     "source_id": "OECD2023",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+     "lang": "en",
+     "accessed": "2026-11-18",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": null
+    },
+    {
+     "text": "reportable retail payment transaction means a transfer of a relevant crypto-asset in consideration for goods or services for a value exceeding 50,000 USD.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.296(1) \"reportable retail payment transaction\"",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    }
+   ],
+   "sources": [
+    "C31",
+    "OECD2023"
+   ],
+   "source_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+   "minutes": 4,
+   "element_ids": [
+    "cc-oecd"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027. OECD material is the model standard, not Canadian law; Bill C-31 s.296(2) would make it an interpretive aid.",
+   "non_statutory": false,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "crypto"
+   ],
+   "kind": "sort",
+   "difficulty": 3,
+   "icon": null,
+   "buckets": [
+    "Same as OECD",
+    "Canada differs"
+   ],
+   "items": [
+    {
+     "id": "i1",
+     "text": "Crypto-asset definition",
+     "bucket": 0,
+     "explain": "Same wording in s.296(1) and the OECD rules.",
+     "source_id": "C31"
+    },
+    {
+     "id": "i2",
+     "text": "Reportable jurisdiction (any, incl. Canada)",
+     "bucket": 1,
+     "explain": "OECD: jurisdictions on a published list.",
+     "source_id": "C31"
+    },
+    {
+     "id": "i3",
+     "text": "Record retention (six years)",
+     "bucket": 1,
+     "explain": "OECD: not less than five years.",
+     "source_id": "C31"
+    },
+    {
+     "id": "i4",
+     "text": "Retail payment threshold (50,000 USD)",
+     "bucket": 0,
+     "explain": "Same threshold.",
+     "source_id": "C31"
+    },
+    {
+     "id": "i5",
+     "text": "RCASP definition",
+     "bucket": 0,
+     "explain": "Same in substance.",
+     "source_id": "C31"
+    },
+    {
+     "id": "i6",
+     "text": "Management nexus only for partnerships",
+     "bucket": 1,
+     "explain": "OECD: any entity managed from the jurisdiction.",
+     "source_id": "C31"
+    }
+   ],
+   "answers": {
+    "i1": 0,
+    "i2": 1,
+    "i3": 1,
+    "i4": 0,
+    "i5": 0,
+    "i6": 1
+   },
+   "title_long": "Canada's proposed Part XXI vs the OECD model rules",
+   "batch": "carf/batch_011",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "LCC-010",
+   "track": "CARF",
+   "title": "Fix the board memo",
+   "short": "Find three errors in a board memo",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "At third reading in the House of Commons",
+     "pin": "LEGISinfo, Bill C-31 (45-1)",
+     "source_id": "LEGIS",
+     "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": null
+    },
+    {
+     "text": "Subsection (1) applies to the 2027 and subsequent calendar years.",
+     "pin": "Bill C-31 cl.99(2)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "Every reporting crypto-asset service provider to which section 298 applies must file with the Minister, before May 2 of each calendar year, an information return in prescribed form containing the information that is required to be reported in respect of the preceding calendar year under this Part.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.300(1)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "is liable to a penalty of $500 for each such failure, unless",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.303(3)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "must retain those records for a period of at least six years following the end of the last calendar year in respect of which the record is relevant.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.301(3)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    }
+   ],
+   "sources": [
+    "LEGIS",
+    "C31"
+   ],
+   "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+   "minutes": 4,
+   "element_ids": [
+    "cc-status",
+    "cc-enf"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027. The date \"before May 2, 2028\" is derived from proposed s.300(1) (\"before May 2\" of the following year) and clause 99(2) (2027 is the first year); it is not a date published by the CRA or Finance.",
+   "non_statutory": false,
+   "roles": [
+    "r5",
+    "r2"
+   ],
+   "industries": [
+    "crypto"
+   ],
+   "kind": "spot",
+   "difficulty": 2,
+   "icon": null,
+   "lines": [
+    {
+     "id": "l1",
+     "text": "Bill C-31 is not yet law as of 27 November 2026.",
+     "is_error": false,
+     "explain": "Correct: third reading in the House of Commons, no Royal Assent.",
+     "source_id": "C31"
+    },
+    {
+     "id": "l2",
+     "text": "Part XXI would apply from the 2026 calendar year.",
+     "is_error": true,
+     "explain": "Clause 99(2): 2027 and subsequent calendar years.",
+     "source_id": "C31"
+    },
+    {
+     "id": "l3",
+     "text": "The first return is due before May 2, 2028.",
+     "is_error": false,
+     "explain": "Correct as derived from s.300(1) and clause 99(2); not a published CRA date.",
+     "source_id": "C31"
+    },
+    {
+     "id": "l4",
+     "text": "RCASPs face a fixed $500 Part XXI penalty per late return.",
+     "is_error": true,
+     "explain": "The $500 penalty is for failure to provide a TIN (s.303(3)).",
+     "source_id": "C31"
+    },
+    {
+     "id": "l5",
+     "text": "Records must be kept for five years.",
+     "is_error": true,
+     "explain": "At least six years (s.301(3)).",
+     "source_id": "C31"
+    }
+   ],
+   "answers": [
+    "l2",
+    "l4",
+    "l5"
+   ],
+   "title_long": "Fix a board memo on CARF dates, penalties and records",
+   "batch": "carf/batch_011",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "LIC-001",
+   "track": "INTEG",
+   "title": "CRS or CARF?",
+   "short": "Place six products in the right regime",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "an account or notional account that represents all specified electronic money products held for the benefit of a customer; and (d) an account that holds one or more central bank digital currencies for the benefit of a customer.",
+     "pin": "Bill C-31 cl.91(1), proposed ITA s.270(1) \"depository account\" (c)-(d)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "relevant crypto-asset means any crypto-asset that is not a central bank digital currency, a specified electronic money product (as those terms are defined in subsection 270(1)) or any crypto-asset for which the reporting crypto-asset service provider has adequately determined that it cannot be used for payment or investment purposes.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.296(1) \"relevant crypto-asset\"",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "any interest (including a futures or forward contract or option) in a security, relevant crypto-asset, partnership interest, commodity, swap, insurance contract or annuity contract; and",
+     "pin": "Bill C-31 cl.91(7), proposed ITA s.270(1) \"financial asset\" (a)(vi)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "exchange transaction means an exchange between relevant crypto-assets and fiat currencies or an exchange between one or more forms of relevant crypto-assets.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.296(1) \"exchange transaction\"",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    }
+   ],
+   "sources": [
+    "C31"
+   ],
+   "source_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+   "minutes": 4,
+   "element_ids": [
+    "ic-fa",
+    "ic-emoney"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027.",
+   "non_statutory": false,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "sec",
+    "crypto"
+   ],
+   "kind": "sort",
+   "difficulty": 2,
+   "icon": null,
+   "buckets": [
+    "CRS (Part XIX)",
+    "CARF (Part XXI)"
+   ],
+   "items": [
+    {
+     "id": "i1",
+     "text": "A SEMP wallet held by an e-money issuer",
+     "bucket": 0,
+     "explain": "SEMP accounts are depository accounts; SEMPs are not relevant crypto-assets.",
+     "source_id": "C31"
+    },
+    {
+     "id": "i2",
+     "text": "A retail CBDC account",
+     "bucket": 0,
+     "explain": "CBDC accounts are depository accounts; CBDCs are excluded from CARF.",
+     "source_id": "C31"
+    },
+    {
+     "id": "i3",
+     "text": "Bitcoin futures held in a brokerage account",
+     "bucket": 0,
+     "explain": "Interests in relevant crypto-assets are financial assets.",
+     "source_id": "C31"
+    },
+    {
+     "id": "i4",
+     "text": "A user swapping ETH for BTC on an exchange",
+     "bucket": 1,
+     "explain": "Exchange transaction between relevant crypto-assets.",
+     "source_id": "C31"
+    },
+    {
+     "id": "i5",
+     "text": "A user buying SOL for CAD",
+     "bucket": 1,
+     "explain": "Exchange transaction against fiat.",
+     "source_id": "C31"
+    },
+    {
+     "id": "i6",
+     "text": "A 60,000 USD crypto payment to a merchant via a processor",
+     "bucket": 1,
+     "explain": "Reportable retail payment transaction.",
+     "source_id": "C31"
+    }
+   ],
+   "answers": {
+    "i1": 0,
+    "i2": 0,
+    "i3": 0,
+    "i4": 1,
+    "i5": 1,
+    "i6": 1
+   },
+   "title_long": "CRS or CARF? Place six crypto and e-money products in the right regime",
+   "batch": "integ/batch_carf_001",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "LIC-002",
+   "track": "INTEG",
+   "title": "Bill C-31 dates that line up",
+   "short": "Link five dates to their rules",
+   "detail": null,
+   "quotes": [
+    {
+     "text": "preexisting crypto-asset user means a crypto-asset user that has established a relationship with the reporting crypto-asset service provider as of December 31, 2026.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.296(1) \"preexisting crypto-asset user\"",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "a financial account maintained by a reporting financial institution on June 30, 2017 or, if the account is an ACRS account, on December 31, 2026; and",
+     "pin": "Bill C-31 cl.91(9), proposed ITA s.270(1) \"preexisting account\" (a)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "new account means a financial account maintained by a reporting financial institution opened (a) if the account is an ACRS account, after 2026; and (b) in any other case, after June 2017.",
+     "pin": "Bill C-31 cl.91(1), proposed ITA s.270(1) \"new account\"",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "Subsection (1) applies to the 2027 and subsequent calendar years.",
+     "pin": "Bill C-31 cl.99(2)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "A reporting crypto-asset service provider must complete the due diligence procedures set out in this section when establishing a relationship with a crypto-asset user or, with respect to preexisting crypto-asset users, before 2028.",
+     "pin": "Bill C-31 cl.99(1), proposed ITA s.299(6)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    },
+    {
+     "text": "With respect to each reportable account that is maintained by a reporting financial institution as of January 1, 2027 and for reporting periods ending before 2029",
+     "pin": "Bill C-31 cl.92(6), proposed ITA s.271(6)",
+     "source_id": "C31",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null,
+     "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027."
+    }
+   ],
+   "sources": [
+    "C31"
+   ],
+   "source_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+   "minutes": 3,
+   "element_ids": [
+    "ic-time"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "caveat": "Bill C-31 is not law: no Royal Assent as of 2026-11-27 (third reading, House of Commons). Wording may change. Budget 2024 proposed a 2026 start; Budget 2025 moved it to January 1, 2027.",
+   "non_statutory": false,
+   "roles": [
+    "r5",
+    "r2"
+   ],
+   "industries": [
+    "bank",
+    "sec",
+    "crypto"
+   ],
+   "kind": "match",
+   "difficulty": 2,
+   "icon": null,
+   "pairs": [
+    {
+     "id": "p1",
+     "left": "December 31, 2026",
+     "right": "CARF preexisting user and ACRS preexisting account cut-off",
+     "source_id": "C31"
+    },
+    {
+     "id": "p2",
+     "left": "After 2026",
+     "right": "ACRS new account",
+     "source_id": "C31"
+    },
+    {
+     "id": "p3",
+     "left": "2027 calendar year",
+     "right": "First year for Part XXI and the CRS amendments",
+     "source_id": "C31"
+    },
+    {
+     "id": "p4",
+     "left": "Before 2028",
+     "right": "CARF due diligence on preexisting users",
+     "source_id": "C31"
+    },
+    {
+     "id": "p5",
+     "left": "Before 2029",
+     "right": "End of s.271(6) transitional role relief",
+     "source_id": "C31"
+    }
+   ],
+   "answers": {
+    "p1": "p1",
+    "p2": "p2",
+    "p3": "p3",
+    "p4": "p4",
+    "p5": "p5"
+   },
+   "title_long": "Bill C-31 dates that line up across CARF and the amended CRS",
+   "batch": "integ/batch_carf_001",
+   "legal_status": "bill",
+   "updated": "2026-11-27"
+  }
+ ]
+}

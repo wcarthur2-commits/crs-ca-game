@@ -1,0 +1,123 @@
+{
+ "schema": "library",
+ "items": [
+  {
+   "id": "lib-status",
+   "track": "INTEG",
+   "title": "Status at a glance",
+   "short": "What is law in Canada today and what is only proposed",
+   "detail": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "sources": [
+    "LEGIS",
+    "ITA",
+    "C31",
+    "CRA_CRS",
+    "BUD25"
+   ],
+   "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+   "blocks": [
+    {
+     "id": "lib-status-1",
+     "track": "INTEG",
+     "type": "Properties",
+     "props": {
+      "items": [
+       {
+        "label": "Law today (CRS 1.0)",
+        "value": "Income Tax Act Part XIX, ss.270-281 (consolidated to 2026-11-12)"
+       },
+       {
+        "label": "Amended CRS (CRS 2.0)",
+        "value": "Bill C-31 - NOT law yet (third reading, House of Commons, 2026-11-27)"
+       },
+       {
+        "label": "Proposed application",
+        "value": "2027 and later calendar years"
+       },
+       {
+        "label": "CRA guidance",
+        "value": "Revised July 2, 2026 on the basis of the May 2026 NWMM"
+       }
+      ]
+     }
+    }
+   ],
+   "updated": "2026-11-27"
+  },
+  {
+   "id": "lib-status-explainer",
+   "track": "CRS2",
+   "title": "Status explainer: enacted, proposed, unannounced",
+   "short": "Read this before trusting any 2027 rule",
+   "detail": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "sources": [
+    "ITA",
+    "C31",
+    "LEGIS",
+    "BUD24",
+    "BUD25",
+    "FIN25",
+    "NWMM26",
+    "CRA_CRS",
+    "OECD_ADD"
+   ],
+   "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+   "blocks": [
+    {
+     "id": "lib-se-1",
+     "track": "CRS2",
+     "type": "List",
+     "props": {
+      "title": "Enacted (law today)",
+      "items": [
+       "Income Tax Act Part XIX, ss.270-281 (CRS 1.0), due diligence since July 1, 2017; consolidation current to 2026-11-12, last amended 2026-06-18.",
+       "Filing before May 2 each year, electronically (s.278); records kept at least six years (s.279); $500 penalty for not providing a TIN on request (s.281(3))."
+      ]
+     }
+    },
+    {
+     "id": "lib-se-2",
+     "track": "CRS2",
+     "type": "List",
+     "props": {
+      "title": "Proposed only (not law)",
+      "items": [
+       "Amended CRS (CRS 2.0): Bill C-31 clauses 91-97, \"apply to the 2027 and subsequent calendar years\". Status 2026-11-27: third reading in the House of Commons; Senate pre-study; no Royal Assent.",
+       "History: Budget 2024 proposed 2026; August 2025 draft legislation (2026); Budget 2025 deferred to January 1, 2027; May 2026 NWMM; Bill C-31 first reading May 6, 2026.",
+       "CRA guidance (July 2, 2026) already describes the 2027 rules on the basis of the NWMM and says enacted legislation will prevail."
+      ]
+     }
+    },
+    {
+     "id": "lib-se-3",
+     "track": "CRS2",
+     "type": "List",
+     "props": {
+      "title": "Unannounced or unconfirmed",
+      "items": [
+       "Royal Assent date of Bill C-31: not announced.",
+       "Budget 2024 LSVCC changes: not found in Bill C-31 Part XIX clauses (UC3).",
+       "Statutory basis in Canada for the \"all residences, no tie-breaker\" rule: only CRA guidance found (UC4)."
+      ]
+     }
+    },
+    {
+     "id": "lib-se-4",
+     "track": "CRS2",
+     "type": "List",
+     "props": {
+      "title": "International",
+      "items": [
+       "Canada signed the Addendum to the CRS MCAA on 22 November 2024 (OECD list, status 10 November 2026)."
+      ]
+     }
+    }
+   ],
+   "updated": "2026-11-27"
+  }
+ ]
+}

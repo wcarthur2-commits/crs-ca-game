@@ -2,8 +2,8 @@
  "schema_version": "1.0.0",
  "jurisdiction": "CA",
  "language": "en",
- "content_version": "2026.11.27-54",
- "generated_at": "2026-11-27T06:14:00-05:00",
+ "content_version": "2026.11.27-61",
+ "generated_at": "2026-11-27T09:55:53-05:00",
  "last_checked": "2026-11-27T04:45:00-05:00",
  "last_checked_note": "LEGISinfo C-31 status, Justice Laws consolidation date and CRA guidance revision date re-checked.",
  "status_as_of": "2026-11-27",
@@ -90,6 +90,7 @@
   "carf/batch_009",
   "carf/batch_010",
   "carf/batch_011",
+  "carf/batch_012",
   "integ/batch_carf_001",
   "integ/batch_crs2_001"
  ]

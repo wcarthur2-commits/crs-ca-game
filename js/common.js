@@ -1,7 +1,7 @@
 // Shared building blocks: screen header, status chips, detail sheet, quotes, sources, cards.
-import { h, icon, btn, sheet, seg, closeSheets } from './ui.js?v=202611270627';
-import {  D, IX, P, TRACK, trackShort, route, setRoute, nav, isNewItem, sourceInfo, trackName  } from './state.js?v=202611270627';
-import { mastery } from './engine.js?v=202611270627';
+import { h, icon, btn, sheet, seg, closeSheets } from './ui.js?v=202611271005';
+import {  D, IX, P, TRACK, trackShort, route, setRoute, nav, isNewItem, sourceInfo, trackName  } from './state.js?v=202611271005';
+import { mastery } from './engine.js?v=202611271005';
 
 export function routeSeg() {
   return seg(Object.keys(TRACK).map((t) => [t, trackShort(t)]), route(), setRoute, 'route-seg r-' + route());
@@ -50,10 +50,12 @@ export function statusChips(item, { pending = true } = {}) {
     out.push(h('button', { type: 'button', class: 'tag tag-uv', onclick: (e) => { e.stopPropagation(); uvSheet(item); } }, 'UNVERIFIED'));
   }
   if (isBillC31(item)) out.push(h('span', { class: 'tag tag-bill' }, BILL_LABEL));
-  if (item.non_statutory) out.push(h('span', { class: 'tag tag-ns', title: 'non_statutory' }, 'Good practice · not statutory'));
-  if (item.legal_status) out.push(h('span', { class: 'tag tag-legal st-' + item.legal_status, title: 'legal_status' }, LEGAL_LABEL[item.legal_status] || item.legal_status));
+  if (item.non_statutory) out.push(h('span', { class: 'tag tag-ns', title: 'Good practice, not a legal requirement' }, 'Good practice · not statutory'));
+  if (item.legal_status && !(isBillC31(item) && item.legal_status === 'bill')) {
+    out.push(h('span', { class: 'tag tag-legal st-' + item.legal_status, title: 'Legal status' }, LEGAL_LABEL[item.legal_status] || item.legal_status));
+  }
   const pend = pending && item.pending_slots && item.pending_slots.length;
-  if (pend) out.push(h('button', { type: 'button', class: 'tag tag-pend', onclick: (e) => { e.stopPropagation(); pendSheet(item); } }, 'To fill'));
+  if (pend) out.push(h('button', { type: 'button', class: 'tag tag-pend', onclick: (e) => { e.stopPropagation(); pendSheet(item); } }, 'Still to fill'));
   if (item.id && isNewItem(item.id)) out.push(h('span', { class: 'tag tag-new' }, 'New'));
   return out;
 }
@@ -66,7 +68,7 @@ function uvList() {
 }
 function pendSheet(item) {
   const slots = D.unverified.pending_slots.filter((p) => p.element_id === item.id);
-  sheet('To fill',
+  sheet('Sources still to fill',
     slots.length ? h('ul', { class: 'plain' }, slots.map((p) => h('li', null, p.slot_name || p.slot))) : null);
 }
 
@@ -96,9 +98,13 @@ export function quoteBlock(q) {
     caveatNote(q));
 }
 
+export function spoilerShort(item) {
+  // quiz.short is the correct option (or a truncation); flash.short is the back truncated to 80 chars
+  return !!(item && ((item.options && item.answer != null) || (item.front && item.back)));
+}
 export function detailBody(item) {
   return [
-    item.short ? h('p', { class: 'lead' }, item.short) : null,
+    item.short && !spoilerShort(item) ? h('p', { class: 'lead' }, item.short) : null,
     h('div', { class: 'chip-row' }, statusChips(item)),
     legalNotes(item),
     item.detail && item.detail !== item.short ? h('p', { class: 'pre' }, item.detail) : null,
@@ -117,7 +123,7 @@ export function card(item, { onTap, iconName, meta, cls = '', right } = {}) {
     h('span', { class: 'card-ic t-' + (item.track || 'INTEG') }, icon(iconName || item.icon || 'doc', 22)),
     h('span', { class: 'card-main' },
       h('span', { class: 'card-title' }, item.title),
-      item.short && item.short !== item.title ? h('span', { class: 'card-short' }, item.short) : null,
+      item.short && item.short !== item.title && !spoilerShort(item) ? h('span', { class: 'card-short' }, item.short) : null,
       meta ? h('span', { class: 'card-meta' }, meta) : null,
       h('span', { class: 'chip-row' }, statusChips(item))),
     right || h('span', { class: 'card-go', 'aria-hidden': 'true' }, '›'));
@@ -125,14 +131,33 @@ export function card(item, { onTap, iconName, meta, cls = '', right } = {}) {
 
 export const SLOT_GROUPS = [
   { id: 'law', keys: ['law', 'ca', 'hk'], label: 'Canadian law' },
-  { id: 'bill', keys: ['bill'], label: 'Bill' },
-  { id: 'cra', keys: ['cra', 'ird'], label: 'CRA' },
-  { id: 'finance', keys: ['finance'], label: 'Finance' },
-  { id: 'oecd', keys: ['oecd'], label: 'OECD' },
-  { id: 'industry', keys: ['industry'], label: 'Industry' },
+  { id: 'bill', keys: ['bill'], label: 'Bill text' },
+  { id: 'cra', keys: ['cra', 'ird'], label: 'CRA guidance' },
+  { id: 'finance', keys: ['finance'], label: 'Department of Finance' },
+  { id: 'oecd', keys: ['oecd'], label: 'OECD standard' },
+  { id: 'industry', keys: ['industry'], label: 'Industry guidance' },
 ];
 export const SLOT = Object.fromEntries(SLOT_GROUPS.flatMap((g) => g.keys.map((k) => [k, g.label])));
-export const LEGAL_LABEL = { enacted: 'Enacted', bill: 'Bill', draft: 'Draft', budget: 'Budget', guidance: 'Guidance', oecd: 'OECD', other: 'Other' };
+export const LEGAL_LABEL = {
+  enacted: 'Enacted law',
+  bill: 'Proposed bill',
+  draft: 'Draft proposal',
+  budget: 'Budget announcement',
+  guidance: 'Official guidance',
+  oecd: 'OECD standard',
+  other: 'Other authority',
+};
+// Clear display names for one-word level kinds; otherwise use the content label.
+const KIND_LABEL = {
+  match: 'Match the pairs',
+  sort: 'Sort into buckets',
+  order: 'Put in order',
+  write: 'Write an answer',
+  quiz: 'Quickfire quiz',
+};
+export function kindLabel(k) {
+  return KIND_LABEL[k] || (D.levels && D.levels.kinds && D.levels.kinds[k]) || k;
+}
 
 export function elementSheet(el) {
   const m = mastery(D, el.id, P);
@@ -152,8 +177,8 @@ export function elementSheet(el) {
         const isPend = pend.some((sl) => g.keys.includes(sl));
         return h('button', { type: 'button', class: 'slot', disabled: !qs.length && !isPend, onclick: () => {
           if (qs.length) sheet(`${el.title} · ${g.label}`, qs.map(quoteBlock));
-          else sheet(`${g.label}: to fill`, h('p', null, 'To fill'));
-        } }, h('b', null, g.label), h('span', null, qs.length ? `${qs.length} excerpts` : isPend ? 'To fill' : '—'), isPend ? h('span', { class: 'tag tag-pend' }, 'To fill') : null);
+          else sheet(`${g.label}: still to fill`, h('p', null, 'This source slot has not been filled yet.'));
+        } }, h('b', null, g.label), h('span', null, qs.length ? `${qs.length} excerpts` : isPend ? 'Still to fill' : '—'), isPend ? h('span', { class: 'tag tag-pend' }, 'Still to fill') : null);
       })),
       (el.provision_ids || []).length ? btn(`${el.provisions_label || 'Read full text'} (${el.provision_ids.length})`, () => {
         if (el.provision_ids.length === 1) { closeSheets(); nav('#/reader/' + encodeURIComponent(el.provision_ids[0])); return; }
@@ -170,10 +195,9 @@ export function elementSheet(el) {
 
 export function levelCard(l, opts = {}) {
   const best = P.best[l.id];
-  const kindLabel = (D.levels.kinds || {})[l.kind] || l.kind;
   return card(l, {
     iconName: l.icon || 'games',
-    meta: `${kindLabel} · ${l.minutes} min · ${'★'.repeat(l.difficulty)}${best >= 0 ? ' · best ' + best : ''}`,
+    meta: `${kindLabel(l.kind)} · ${l.minutes} min · ${'★'.repeat(l.difficulty)}${best >= 0 ? ' · best score ' + best : ''}`,
     onTap: opts.onTap || (() => { closeSheets(); nav('#/level/' + encodeURIComponent(l.id)); }),
     cls: best >= 0 ? 'done' : '',
   });

@@ -164,7 +164,7 @@
     {
      "id": "r_relief",
      "verdict": "Relieved",
-     "why": "Equivalent requirements completed in a partner jurisdiction (s.297(3)-(5), (7)); confirm on the CRA list once published.",
+     "why": "Equivalent requirements are completed in a partner jurisdiction (s.297(3)-(5), (7)); confirm this on the CRA list once it is published.",
      "tone": "success",
      "source_id": "C31"
     }
@@ -285,7 +285,7 @@
     },
     {
      "id": "n3",
-     "q": "Is the entity an excluded person (listed, related to listed, governmental, IO, central bank, FI other than para (b) IE)?",
+     "q": "Is the entity an excluded person (a listed entity or one related to it, a governmental entity, an international organization, a central bank, or a financial institution other than an investment entity under paragraph (b))?",
      "hint": "Excluded person definition",
      "yes": "r_excl",
      "no": "n4"
@@ -323,7 +323,7 @@
     {
      "id": "r_rep_ent",
      "verdict": "Entity reportable if resident in a jurisdiction",
-     "why": "No look-through to controlling persons for active entities (s.299(3)-(4)).",
+     "why": "For active entities, there is no look-through to controlling persons (s.299(3)-(4)).",
      "tone": "warning",
      "source_id": "C31"
     },
@@ -456,14 +456,14 @@
     {
      "id": "r_none",
      "verdict": "No s.303(3) penalty",
-     "why": "No request, an exception in s.303(3)(a)-(b), or the TIN was provided. Keep a record of the request and dates.",
+     "why": "There was no request, an exception in s.303(3)(a)-(b) applies, or the TIN was provided. Keep a record of the request and dates.",
      "tone": "success",
      "source_id": "C31"
     },
     {
      "id": "r_pen",
      "verdict": "Penalty exposure: $500 per failure",
-     "why": "Section 303(3); the Minister may assess at any time (s.303(4)).",
+     "why": "The penalty is in section 303(3); the Minister may assess it at any time (s.303(4)).",
      "tone": "danger",
      "source_id": "C31"
     }
@@ -568,7 +568,7 @@
     },
     {
      "id": "n2",
-     "q": "Is it a CBDC or a specified electronic money product?",
+     "q": "Is it a central bank digital currency (CBDC) or a specified electronic money product (SEMP)?",
      "hint": "Excluded from relevant crypto-assets",
      "yes": "r_crs_dep",
      "no": "n3"
@@ -599,28 +599,28 @@
     {
      "id": "r_none",
      "verdict": "Outside CARF",
-     "why": "Not a relevant crypto-asset; record the determination.",
+     "why": "It is not a relevant crypto-asset; record the determination.",
      "tone": "success",
      "source_id": "C31"
     },
     {
      "id": "r_carf",
      "verdict": "CARF: relevant crypto-asset",
-     "why": "Transactions reportable by RCASPs under Part XXI; the CRS may also apply to accounts, with s.271(5) relief.",
+     "why": "Its transactions are reportable by RCASPs under Part XXI; the CRS may also apply to accounts, with s.271(5) relief.",
      "tone": "danger",
      "source_id": "C31"
     },
     {
      "id": "r_crs_fa",
      "verdict": "CRS: financial asset",
-     "why": "Reportable under the amended CRS, possibly as an ACRS account.",
+     "why": "It is reportable under the amended CRS, possibly as an ACRS account (an account in scope only because of the 2023 amendments).",
      "tone": "danger",
      "source_id": "C31"
     },
     {
      "id": "r_other",
      "verdict": "Apply ordinary CRS rules",
-     "why": "Not a crypto-specific case.",
+     "why": "This is not a crypto-specific case.",
      "tone": "info",
      "source_id": "C31"
     }

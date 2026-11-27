@@ -1,5 +1,5 @@
 // App state: content (D), progress (P, localStorage only), indexes, navigation.
-import { emptyProgress, dayKey } from './engine.js?v=202611270627';
+import { emptyProgress, dayKey } from './engine.js?v=202611271005';
 
 export const STORE_KEY = 'crs-ca-game-progress-v1';
 export const D = {};

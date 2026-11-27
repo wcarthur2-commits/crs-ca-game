@@ -1,12 +1,11 @@
 // All screens except play and the provision reader.
-import { h, s, icon, btn, ring, bar, sheet, seg, chips, toast, closeSheets } from './ui.js?v=202611270627';
-import {  D, IX, P, save, nav, route, setRoute, TRACK, trackShort, trackName, unreadNews, unseenLog, liveLog, logKey, isNewItem, storageOk, RECENT_DAYS  } from './state.js?v=202611270627';
-import { buildSession, maxMinutes, queueMinutes, tonightLevel, trackPct, trackDone, mastery, badgeEarned, badgeKnown, caseActDone, dayKey, rng, shuffle, inTrack, inInfo, sessionPlan, noteQuickfire } from './engine.js?v=202611270627';
-import { screenHead, statusChips, card, detailSheet, detailBody, elementSheet, levelCard, srcLink, quoteBlock, sourcesList, termSheet, SCHEME, caveatNote, legalNotes } from './common.js?v=202611270627';
-import { startSession, playOne, mcqBody } from './play.js?v=202611270627';
-import { layeredGraph, treeFlow, venn } from './diagram.js?v=202611270627';
+import { h, s, icon, btn, ring, bar, sheet, seg, chips, toast, closeSheets } from './ui.js?v=202611271005';
+import {  D, IX, P, save, nav, route, setRoute, TRACK, trackShort, trackName, unreadNews, unseenLog, liveLog, logKey, isNewItem, storageOk, RECENT_DAYS  } from './state.js?v=202611271005';
+import { buildSession, maxMinutes, queueMinutes, tonightLevel, trackPct, trackDone, mastery, badgeEarned, badgeKnown, caseActDone, dayKey, rng, shuffle, inTrack, inInfo, sessionPlan, noteQuickfire } from './engine.js?v=202611271005';
+import { screenHead, statusChips, card, detailSheet, detailBody, elementSheet, levelCard, srcLink, quoteBlock, sourcesList, termSheet, SCHEME, caveatNote, legalNotes, kindLabel } from './common.js?v=202611271005';
+import { startSession, playOne, mcqBody } from './play.js?v=202611271005';
+import { layeredGraph, treeFlow, venn } from './diagram.js?v=202611271005';
 
-const kindLabel = (k) => (D.levels.kinds || {})[k] || k;
 const KIND_ICON = { match: 'link', sort: 'buckets', order: 'list', spot: 'search', story: 'chat', build: 'blocks', write: 'pen', quiz: 'timer' };
 const playerLevel = () => { const pts = P.points || 0; return { lv: Math.floor(pts / 500) + 1, pct: ((pts % 500) / 500) * 100, pts }; };
 
@@ -31,25 +30,25 @@ export function renderHome(root) {
   root.append(h('div', { class: 'home' },
     h('div', { class: 'home-top' },
       h('div', { class: 'avatar', 'aria-hidden': 'true' }, 'Lv' + pl.lv),
-      h('div', { class: 'who' }, h('b', null, 'CRS Canada Trainer'), h('span', null, (sampleOn ? 'SAMPLE DATA · ' : '') + `${streakDays()}-night streak`)),
-      h('button', { type: 'button', class: 'pill', onclick: () => nav('#/badges'), 'aria-label': 'Score' }, icon('star', 16), String(pl.pts)),
+      h('div', { class: 'who' }, h('b', null, 'CRS Canada Trainer'), h('span', null, (sampleOn ? 'SAMPLE DATA · ' : '') + (streakDays() ? `${streakDays()}-night streak` : 'No nightly session yet'))),
+      h('button', { type: 'button', class: 'pill', onclick: () => nav('#/badges'), 'aria-label': 'Your score' }, icon('star', 16), String(pl.pts)),
       h('button', { type: 'button', class: 'icon-btn sq', onclick: () => nav('#/glossary'), 'aria-label': 'Glossary' }, icon('abc', 20)),
       h('button', { type: 'button', class: 'icon-btn sq', onclick: () => nav('#/library'), 'aria-label': 'Library and provisions' }, icon('book', 20)),
       h('button', { type: 'button', class: 'icon-btn sq', onclick: () => nav('#/settings'), 'aria-label': 'Settings' }, icon('gear', 20))),
-    h('div', { class: 'routes', role: 'group', 'aria-label': 'Track' }, ['CRS2', 'CARF', 'INTEG'].map(routeTile)),
+    h('div', { class: 'routes', role: 'group', 'aria-label': 'Choose a learning track' }, ['CRS2', 'CARF', 'INTEG'].map(routeTile)),
     h('button', { type: 'button', class: 'hero', onclick: () => nav('#/tonight') },
       h('span', { class: 'hero-t' }, 'Tonight'),
-      h('span', { class: 'hero-s' }, tl ? `${kindLabel(tl.kind)} · ${tl.title}` : 'Pick a length to start'),
+      h('span', { class: 'hero-s' }, tl ? `${kindLabel(tl.kind)} · ${tl.title}` : 'Choose a session length to begin'),
       h('span', { class: 'hero-x' }, nightDone ? '✓ Done tonight · play again' : '5 / 15 / 30 min or custom'),
       h('span', { class: 'hero-play', 'aria-hidden': 'true' }, icon('play', 26))),
     h('div', { class: 'grid4' },
-      tile('#/games', 'games', 'c-games', 'Games', `${D.levels.items.filter(inTrack(route())).length} levels · 8 modes`),
-      tile('#/map', 'map', 'c-map', 'Map', `${mastered}/${els.length} mastered`),
-      tile('#/case', 'case', 'c-case', 'Case', caseC ? `${actsDone}/${caseC.acts.length} acts` : 'Progress'),
-      tile('#/news', 'news', 'c-news', 'Updates', `${D.news.items.length} items · timeline`, newsN || logN ? h('span', { class: 'dot' }, newsN ? `${newsN} new` : 'New') : null)),
+      tile('#/games', 'games', 'c-games', 'Games', `${D.levels.items.filter(inTrack(route())).length} levels in 8 modes`),
+      tile('#/map', 'map', 'c-map', 'Map', `${mastered} of ${els.length} topics mastered`),
+      tile('#/case', 'case', 'c-case', 'Case', caseC ? `${actsDone} of ${caseC.acts.length} acts done` : 'No case study yet'),
+      tile('#/news', 'news', 'c-news', 'Updates', `${D.news.items.length} updates and a timeline`, newsN || logN ? h('span', { class: 'dot' }, newsN ? `${newsN} new` : 'New') : null)),
     h('button', { type: 'button', class: 'tile wide c-badge', onclick: () => nav('#/badges') },
       h('span', { class: 'tile-ic' }, icon('badge', 24)),
-      h('span', { class: 'wide-main' }, h('span', { class: 'tile-t' }, 'Badges'), h('span', { class: 'tile-s' }, `${earned.length}/${D.badges.items.length} badges · best streak ${P.streakBest || 0}`)),
+      h('span', { class: 'wide-main' }, h('span', { class: 'tile-t' }, 'Badges'), h('span', { class: 'tile-s' }, `${earned.length} of ${D.badges.items.length} badges earned · best streak ${P.streakBest || 0}`)),
       h('span', { class: 'medals' }, D.badges.items.slice(0, 3).map((b) => h('span', { class: 'mini-medal' + (badgeEarned(D, b, P) ? ' on' : '') }, icon(badgeEarned(D, b, P) ? 'badge' : 'lock', 16)))))));
 }
 function streakDays() {
@@ -73,8 +72,8 @@ export function renderTonight(root) {
   if (P.session && P.session.pos < P.session.queue.length) {
     root.append(h('div', { class: 'resume' }, h('span', null, `In progress: ${P.session.label} (${P.session.pos}/${P.session.queue.length})`), btn('Resume', () => nav('#/play'), 'primary small')));
   }
-  if (tl) root.append(h('div', { class: 'feature' }, h('span', { class: 'muted small' }, 'Tonight’s lead'), levelCard(tl, { onTap: () => detailSheet(tl) })));
-  root.append(h('h3', { class: 'sub' }, 'Length'),
+  if (tl) root.append(h('div', { class: 'feature' }, h('span', { class: 'muted small' }, 'Tonight’s featured level'), levelCard(tl, { onTap: () => detailSheet(tl) })));
+  root.append(h('h3', { class: 'sub' }, 'Session length'),
     h('div', { class: 'len-grid' }, [5, 15, 30, 'c'].map((m) => h('button', { type: 'button', class: 'len' + (pick.mins === m ? ' on' : ''), 'aria-pressed': String(pick.mins === m), onclick: () => { pick.mins = m; rerender(); } },
       h('b', null, m === 'c' ? 'Custom' : String(m)), h('span', null, m === 'c' ? `${pick.custom} min` : 'min')))));
   if (pick.mins === 'c') {
@@ -88,7 +87,7 @@ export function renderTonight(root) {
     h('div', { class: 'plan-strip', 'aria-hidden': 'true' }, q.map((x) => h('i', { class: 'k-' + x.t, style: `flex:${x.min}` }))),
     h('ol', { class: 'plan-list' }, q.map((x) => {
       const it = x.t === 'level' ? IX.lv[x.id] : x.t === 'quiz' ? IX.q[x.id] : x.t === 'flash' ? IX.fc[x.id] : x.t === 'tree' ? IX.tree[x.id] : IX.news[x.id];
-      return h('li', { class: 'k-' + x.t }, icon(TI[x.t], 18), h('span', { class: 'pl-t' }, x.t === 'level' ? `${kindLabel(it.kind)}: ${it.title}` : TL[x.t]), h('span', { class: 'pl-m' }, `${x.min}′`));
+      return h('li', { class: 'k-' + x.t }, icon(TI[x.t], 18), h('span', { class: 'pl-t' }, x.t === 'level' ? `${kindLabel(it.kind)}: ${it.title}` : (it && (it.title || it.front) ? `${TL[x.t]}: ${it.title || it.front}` : TL[x.t])), h('span', { class: 'pl-m' }, `${x.min}′`));
     }))),
     btn(`Start (${total} min)`, () => startSession(q, { label: `Tonight · ${trackShort(r)} · ${mins} min`, target: total, night: true, seed: pick.seed }), 'primary big'));
 }
@@ -104,7 +103,7 @@ export function renderLevel(root, id) {
       h('h2', null, L.title_long || L.title), h('p', { class: 'lead' }, L.short),
       h('div', { class: 'chip-row' }, h('span', { class: 'tag t-' + L.track }, trackName(L.track)), h('span', { class: 'tag' }, '★'.repeat(L.difficulty)), ...L.roles.map((r0) => h('span', { class: 'tag' }, (D.levels.role_labels || {})[r0] || r0)), ...statusChips(L)),
       legalNotes(L),
-      P.best[L.id] >= 0 ? h('p', { class: 'muted' }, `Best ${P.best[L.id]}`) : null,
+      P.best[L.id] >= 0 ? h('p', { class: 'muted' }, `Best score so far: ${P.best[L.id]}`) : null,
       h('div', { class: 'el-chips' }, L.element_ids.map((e) => IX.el[e] ? h('button', { type: 'button', class: 'chip', onclick: () => elementSheet(IX.el[e]) }, IX.el[e].title) : null)),
       L.detail || (L.quotes || []).length ? btn('How to play', () => detailSheet(L), 'ghost') : null,
       btn('Start ▶', () => playOne('level', L.id), 'primary big')));
@@ -116,14 +115,14 @@ export function renderGames(root, sub) {
   if (sub && KIND_ICON[sub]) {
     root.append(screenHead(kindLabel(sub), { iconName: KIND_ICON[sub] }));
     const ls = D.levels.items.filter((l) => l.kind === sub && l.track === r);
-    root.append(ls.length ? h('div', { class: 'list' }, ls.map((l) => levelCard(l))) : h('p', { class: 'muted' }, `No levels of this type on ${trackShort(r)}. Try another track.`));
+    root.append(ls.length ? h('div', { class: 'list' }, ls.map((l) => levelCard(l))) : h('p', { class: 'muted' }, `There are no ${kindLabel(sub).toLowerCase()} levels on the ${trackShort(r)} track. Try another track.`));
     return;
   }
   root.append(screenHead('Games', { iconName: 'games' }));
   const cnt = (k) => D.levels.items.filter((l) => l.kind === k && l.track === r).length;
   const t = (hash, ic, title, sub2, cls = '') => h('button', { type: 'button', class: 'gtile ' + cls, onclick: () => nav(hash) }, h('span', { class: 'gt-ic' }, icon(ic, 26)), h('b', null, title), h('span', null, sub2));
-  root.append(h('h3', { class: 'sub' }, '8 modes'),
-    h('div', { class: 'ggrid' }, Object.keys(KIND_ICON).map((k) => t('#/games/' + k, KIND_ICON[k], kindLabel(k), `${cnt(k)}`, cnt(k) ? '' : 'dim'))),
+  root.append(h('h3', { class: 'sub' }, 'Eight game modes'),
+    h('div', { class: 'ggrid' }, Object.keys(KIND_ICON).map((k) => t('#/games/' + k, KIND_ICON[k], kindLabel(k), cnt(k) ? `${cnt(k)} level${cnt(k) === 1 ? '' : 's'}` : 'No levels yet', cnt(k) ? '' : 'dim'))),
     h('h3', { class: 'sub' }, 'More modes'),
     h('div', { class: 'ggrid' },
       t('#/challenge', 'bolt', 'Score challenge', 'Timed · streak multiplier'),
@@ -132,14 +131,14 @@ export function renderGames(root, sub) {
       t('#/mini', 'checklist', 'Mini quiz', `${Math.min(MINI_N, D.quiz.items.filter((q) => q.track === r).length)} per set`),
       t('#/flash', 'cards', 'Flashcards', `${D.flashcards.items.filter((f) => f.track === r).length} cards`),
       t('#/trees', 'tree', 'Decision tree', `${D.trees.items.filter((x) => r === 'INTEG' || x.track === r).length} trees`),
-      t('#/roles', 'people', 'Roles × industries', `${D.roles.items.length} roles`),
+      t('#/roles', 'people', 'Roles and industries', `${D.roles.items.length} roles`),
       t('#/compare', 'venn', 'Compare the two regimes', 'Side-by-side table')));
 }
 
 // ================= ROLES x INDUSTRIES =================
 let roleSel = { role: 'r1', ind: 'all' };
 export function renderRoles(root) {
-  root.append(screenHead('Roles × industries', { iconName: 'people' }));
+  root.append(screenHead('Roles and industries', { iconName: 'people' }));
   const role = IX.role[roleSel.role];
   root.append(h('h3', { class: 'sub' }, 'Roles'), chips(D.roles.items.map((x) => [x.id, x.label || x.title]), roleSel.role, (v) => { roleSel.role = v; rerender(); }),
     role ? h('button', { type: 'button', class: 'info-line', onclick: () => detailSheet(role) }, icon('info', 18), h('span', null, role.title)) : null,
@@ -187,15 +186,15 @@ let fcPos = 0; let fcFlip = false;
 export function renderFlash(root) {
   root.append(screenHead('Flashcards', { iconName: 'cards' }));
   const fs = D.flashcards.items.filter((f) => f.track === route());
-  if (!fs.length) { root.append(h('p', { class: 'muted' }, 'No flashcards on this track.')); return; }
+  if (!fs.length) { root.append(h('p', { class: 'muted' }, 'There are no flashcards on this track yet.')); return; }
   fcPos = Math.min(fcPos, fs.length - 1);
   const f = fs[fcPos]; const known = fs.filter((x) => P.flash[x.id]).length;
-  root.append(h('div', { class: 'progress-line' }, bar((100 * known) / fs.length, 'var(--ok)'), h('span', null, `Got it ${known}/${fs.length}`)),
+  root.append(h('div', { class: 'progress-line' }, bar((100 * known) / fs.length, 'var(--ok)'), h('span', null, `Marked as known: ${known} of ${fs.length}`)),
     h('button', { type: 'button', class: 'flash' + (fcFlip ? ' back' : ''), onclick: () => { fcFlip = !fcFlip; rerender(); } },
       h('span', { class: 'flash-side' }, `${fcPos + 1}/${fs.length} · ${fcFlip ? 'Answer' : 'Question'}`), h('span', { class: 'flash-t pre' }, fcFlip ? f.back : f.front), h('span', { class: 'muted small' }, fcFlip ? 'Tap to flip back' : 'Tap to flip')),
     h('div', { class: 'chip-row' }, ...statusChips(f), P.flash[f.id] ? h('span', { class: 'tag tag-ok' }, 'Got it') : null),
     legalNotes(f),
-    h('div', { class: 'row-btns' }, btn('‹ Previous', () => { fcPos = (fcPos - 1 + fs.length) % fs.length; fcFlip = false; rerender(); }, 'big'), btn(P.flash[f.id] ? 'Mark as not yet' : 'Got it ✓', () => { P.flash[f.id] = !P.flash[f.id]; save(); rerender(); }, 'big'), btn('Next ›', () => { fcPos = (fcPos + 1) % fs.length; fcFlip = false; rerender(); }, 'primary big')),
+    h('div', { class: 'row-btns' }, btn('‹ Previous', () => { fcPos = (fcPos - 1 + fs.length) % fs.length; fcFlip = false; rerender(); }, 'big'), btn(P.flash[f.id] ? 'Mark as not known yet' : 'Got it ✓', () => { P.flash[f.id] = !P.flash[f.id]; save(); rerender(); }, 'big'), btn('Next ›', () => { fcPos = (fcPos + 1) % fs.length; fcFlip = false; rerender(); }, 'primary big')),
     btn('Sources', () => detailSheet(f), 'small ghost'));
 }
 
@@ -230,14 +229,14 @@ export function renderBank(root) {
   const topics = [...new Set(all.map((q) => q.topic).filter(Boolean))];
   const fmts = [...new Set(all.map((q) => q.format).filter(Boolean))];
   const sets = [...new Set(all.map((q) => q.set))];
-  const SETN = { quickfire: 'Quiz', mini: 'Mini', bank: 'Question bank', integ: trackShort('INTEG') };
+  const SETN = { quickfire: 'Quickfire quiz', mini: 'Mini quiz', bank: 'Question bank', integ: trackShort('INTEG') };
   const f = all.filter((q) => (!bank.topic || q.topic === bank.topic) && (!bank.diff || q.difficulty === bank.diff) && (!bank.set || q.set === bank.set) && (!bank.fmt || q.format === bank.fmt));
   const filt = h('details', { class: 'filters', open: !bank.cur },
     h('summary', null, icon('search', 18), `Filters (${f.length}/${all.length})`),
     h('h3', { class: 'sub' }, 'Topic'), chips([['', 'All'], ...topics.map((t) => [t, t])], bank.topic, (v) => { bank.topic = v; bank.show = 30; rerender(); }),
     h('h3', { class: 'sub' }, 'Difficulty'), chips([[0, 'All'], [1, '★'], [2, '★★'], [3, '★★★']], bank.diff, (v) => { bank.diff = v; rerender(); }),
     h('h3', { class: 'sub' }, 'Type'), chips([['', 'All'], ...fmts.map((t) => [t, t])], bank.fmt, (v) => { bank.fmt = v; rerender(); }),
-    h('h3', { class: 'sub' }, 'Set'), chips([['', 'All'], ...sets.map((t) => [t, SETN[t] || t])], bank.set, (v) => { bank.set = v; rerender(); }));
+    h('h3', { class: 'sub' }, 'Question set'), chips([['', 'All'], ...sets.map((t) => [t, SETN[t] || t])], bank.set, (v) => { bank.set = v; rerender(); }));
   root.append(filt, btn('🎲 Random question', () => { if (!f.length) return; bank.cur = f[Math.floor(Math.random() * f.length)].id; bank.sel = null; rerender(); window.scrollTo(0, 0); }, 'primary big', { disabled: !f.length }));
   if (bank.cur && IX.q[bank.cur]) {
     const q = IX.q[bank.cur];
@@ -389,7 +388,7 @@ export function renderMap(root, sub) {
   const W = Math.min(window.innerWidth - 32, 900); const per = W >= 700 ? 5 : W >= 520 ? 4 : 3;
   if (tab === 'map') {
     const dg = mapDiagramFor(route());
-    if (!dg) { root.append(h('p', null, 'No map is available.')); return; }
+    if (!dg) { root.append(h('p', null, 'No map is available for this track.')); return; }
     const groups = [...new Set(dg.nodes.map((n) => n.group))];
     const nodes = dg.nodes.map((n) => { const m = n.element_id ? mastery(D, n.element_id, P).m : -1; return { ...n, row: n.group, state: m >= 60 ? 'ok' : m >= 0 ? 'mid' : 'off', badge: m >= 0 ? String(m) : '', dot: n.element_id && isNewItem(n.element_id), m }; });
     const col = (n) => (n.m >= 60 ? 'var(--ok)' : n.m >= 0 ? 'var(--crs)' : 'var(--node-off)');
@@ -436,6 +435,7 @@ export function renderCase(root) {
     const avg = ms.length ? Math.round(ms.reduce((a, b) => a + b, 0) / ms.length) : 0;
     return h('button', { type: 'button', class: 'chap', onclick: () => nav('#/map') }, ring(avg, { size: 56, color: TRACK[route()].color }), h('b', null, c), h('span', null, `${ms.length} topics`));
   })));
+  if (!D.case.items.length) root.append(h('p', { class: 'muted' }, 'No case study is available yet. Chapter mastery for this track is shown above.'));
   D.case.items.forEach((c) => {
     const acts = c.acts;
     root.append(h('section', { class: 'panel' }, h('div', { class: 'panel-head' }, h('h2', null, c.title), h('div', { class: 'chip-row' }, h('span', { class: 'tag t-' + c.track }, trackName(c.track)), h('span', { class: 'tag' }, `${c.minutes} min`), ...statusChips(c), h('button', { type: 'button', class: 'tag tag-info', onclick: () => detailSheet(c) }, 'Notes'))),
@@ -444,7 +444,7 @@ export function renderCase(root) {
         const done = caseActDone(c, a, P); const open = i === 0 || caseActDone(c, acts[i - 1], P);
         return h('li', { class: (done ? 'done' : open ? 'open' : 'locked') },
           h('span', { class: 'act-dot' }, done ? icon('check', 18) : open ? String(a.n) : icon('lock', 16)),
-          h('div', { class: 'act-main' }, h('b', null, a.title), h('div', { class: 'act-lv' }, a.level_ids.map((id) => IX.lv[id] ? h('button', { type: 'button', class: 'chip' + (P.best[id] >= 0 ? ' on' : ''), disabled: !open, onclick: () => nav('#/level/' + id) }, `${(D.levels.kinds || {})[IX.lv[id].kind] || ''} ${P.best[id] >= 0 ? '✓ ' + P.best[id] : '▶'}`) : null))));
+          h('div', { class: 'act-main' }, h('b', null, a.title), h('div', { class: 'act-lv' }, a.level_ids.map((id) => IX.lv[id] ? h('button', { type: 'button', class: 'chip' + (P.best[id] >= 0 ? ' on' : ''), disabled: !open, onclick: () => nav('#/level/' + id) }, `${kindLabel(IX.lv[id].kind)} ${P.best[id] >= 0 ? '✓ ' + P.best[id] : '▶'}`) : null))));
       }))));
   });
 }
@@ -464,12 +464,12 @@ export function renderNews(root) {
     root.append(h('div', { class: 'timeline' }, ns.map((n) => h('button', { type: 'button', class: 'tl-item news-card', onclick: () => { P.newsRead[n.id] = true; save(); rerender(); detailSheet(n, ...(n.element_ids || []).map((e) => IX.el[e] ? btn('Topic: ' + IX.el[e].title, () => elementSheet(IX.el[e]), 'ghost') : null)); } },
       h('span', { class: 'tl-dot t-' + n.track }), !P.newsRead[n.id] ? h('span', { class: 'reddot', 'aria-label': 'Unread' }) : null,
       h('span', { class: 'date' }, n.date), h('b', null, n.title), h('span', { class: 'card-short' }, n.short),
-      h('span', { class: 'chip-row' }, h('span', { class: 'tag t-' + n.track }, TRACK[n.track] ? trackShort(n.track) : n.track), h('span', { class: 'tag st-' + n.status }, n.status === 'enacted' ? 'Enacted / published' : n.status === 'planned' ? 'Planned' : n.status === 'proposed' ? 'Proposed' : n.status), ...statusChips(n))))),
+      h('span', { class: 'chip-row' }, h('span', { class: 'tag t-' + n.track }, TRACK[n.track] ? trackShort(n.track) : n.track), h('span', { class: 'tag st-' + n.status }, n.status === 'enacted' ? 'Enacted / published' : n.status === 'planned' ? 'Planned (not yet in force)' : n.status === 'proposed' ? 'Proposed (not yet law)' : n.status), ...statusChips(n))))),
     unreadNews().length ? btn('Mark all as read', () => { D.news.items.forEach((n) => { P.newsRead[n.id] = true; }); save(); rerender(); }, 'ghost') : null);
   } else if (newsTab === 'tl') {
     const items = D.timeline.items.filter(inInfo(route())).slice().sort((a, b) => a.date.localeCompare(b.date));
     const today = dayKey();
-    root.append(h('div', { class: 'legend' }, h('span', null, h('i', { class: 'k-enacted' }), 'Enacted'), h('span', null, h('i', { class: 'k-planned' }), 'Planned'), h('span', null, h('i', { class: 'k-event' }), 'Event'), h('span', null, h('i', { class: 'k-proposed' }), 'Proposed')));
+    root.append(h('div', { class: 'legend' }, h('span', null, h('i', { class: 'k-enacted' }), 'Enacted / published'), h('span', null, h('i', { class: 'k-planned' }), 'Planned (not yet in force)'), h('span', null, h('i', { class: 'k-event' }), 'Event'), h('span', null, h('i', { class: 'k-proposed' }), 'Proposed (not yet law)')));
     let nowPlaced = false;
     const list = h('div', { class: 'timeline vt' });
     items.forEach((t) => {
@@ -532,7 +532,7 @@ export function renderBadges(root) {
   root.append(h('div', { class: 'score-hero pop' }, ring(pl.pct, { size: 110, stroke: 11, color: 'var(--hero)', label: 'Lv' + pl.lv }), h('div', null, h('b', { class: 'big-num' }, String(pl.pts)), h('span', null, 'Total score'), h('span', { class: 'muted small' }, `${500 - (pl.pts % 500)} points to the next level`))),
     h('div', { class: 'stats' },
       stat('Badges', `${earned.length}/${D.badges.items.length}`), stat('Levels done', String(Object.keys(P.best).length)), stat('Best streak', String(P.streakBest || 0)), stat('Best quiz score', String(P.quickBest || 0)), stat('Nights played', String(Object.keys(P.nights).length)), stat('Streak', String(streakDays()))),
-    h('h3', { class: 'sub' }, 'Badge wall'),
+    h('h3', { class: 'sub' }, 'All badges'),
     h('div', { class: 'medal-grid' }, D.badges.items.map((b) => {
       const on = badgeEarned(D, b, P);
       return h('button', { type: 'button', class: 'medal' + (on ? ' on' : ''), onclick: () => sheet(b.title, h('p', { class: 'lead' }, b.short), h('p', null, on ? '✓ Earned' : 'Not yet earned'), badgeKnown(b) ? null : h('p', { class: 'uv-note' }, 'This badge rule is not supported yet: ' + JSON.stringify(b.rule)), ...statusChips(b)) },
@@ -544,7 +544,7 @@ export function renderBadges(root) {
       const best = bs.length ? Math.max(...bs) : 0;
       return h('div', { class: 'kb' }, icon(KIND_ICON[k], 18), h('span', null, kindLabel(k)), bar(best, 'var(--games)'), h('b', null, bs.length ? String(best) : '—'));
     })),
-    h('h3', { class: 'sub' }, 'Challenge highs'), h('div', { class: 'stats' }, ['CRS2', 'CARF', 'INTEG'].flatMap((t) => [1, 2, 3].map((tier) => stat(`${trackShort(t)} ${['Basic', 'Advanced', 'Expert'][tier - 1]}`, String(P.chal[t + ':' + tier] || 0))))));
+    h('h3', { class: 'sub' }, 'Best challenge scores'), h('div', { class: 'stats' }, ['CRS2', 'CARF', 'INTEG'].flatMap((t) => [1, 2, 3].map((tier) => stat(`${trackShort(t)} ${['Basic', 'Advanced', 'Expert'][tier - 1]}`, String(P.chal[t + ':' + tier] || 0))))));
 }
 const stat = (label, v) => h('div', { class: 'stat' }, h('b', null, v), h('span', null, label));
 function nightCalendar() {
@@ -564,7 +564,7 @@ export function renderLibrary(root) {
     const ps = D.provisions.items.filter((p) => provFilter === 'all' || (provFilter === 'bm' ? P.bookmarks.includes(p.id) : p.track === route()));
     root.append(h('p', { class: 'muted small' }, `${ps.length} provisions · verbatim full text · tap to read`),
       h('div', { class: 'list' }, ps.map((p) => card({ ...p, title: p.ref, short: p.excerpt ? 'Excerpt' : '' }, { iconName: 'gavel', meta: `${p.lang === 'en' ? 'English' : p.lang} · ${p.accessed || ''}${P.bookmarks.includes(p.id) ? ' · 🔖' : ''}`, onTap: () => nav('#/reader/' + encodeURIComponent(p.id)) }))));
-    if (!ps.length) root.append(h('p', { class: 'muted' }, provFilter === 'bm' ? 'No bookmarks yet. Tap Bookmark in the provision reader.' : 'No provisions.'));
+    if (!ps.length) root.append(h('p', { class: 'muted' }, provFilter === 'bm' ? 'No bookmarks yet. Open a provision and tap Bookmark to save it here.' : 'There are no provisions in this view.'));
   } else if (libTab === 'lib') {
     const ls = D.library.items.filter(inInfo(route()));
     root.append(h('div', { class: 'list' }, ls.map((it) => card(it, { iconName: 'book', onTap: () => sheet(it.title, ...libBlocks(it), ...statusChips(it), sourcesList(it)) }))));
@@ -575,9 +575,9 @@ export function renderLibrary(root) {
     Object.keys(byKind).forEach((k) => root.append(h('details', { class: 'more' }, h('summary', null, `${KN[k] || k} (${byKind[k].length})`),
       h('div', { class: 'list' }, byKind[k].map((x) => h('a', { class: 'card', href: x.url, target: '_blank', rel: 'noopener noreferrer' }, h('span', { class: 'card-ic' }, icon('link')), h('span', { class: 'card-main' }, h('span', { class: 'card-title' }, x.title), h('span', { class: 'card-meta' }, `${x.id} · Accessed ${x.accessed || '—'}${x.link_check ? ` · HTTP ${x.link_check.http}` : ''}`), h('span', { class: 'chip-row' }, ...statusChips(x))), h('span', { class: 'card-go' }, '↗')))))));
   } else {
-    root.append(h('h3', { class: 'sub' }, 'UNVERIFIED list'), h('div', { class: 'list' }, D.unverified.items.map((u) => h('div', { class: 'card static' }, h('span', { class: 'tag tag-uv' }, u.id), h('span', { class: 'card-main' }, h('span', { class: 'card-short pre' }, u.text), u.applies_to ? h('span', { class: 'card-meta' }, 'Applies to: ' + u.applies_to) : null)))),
-      h('h3', { class: 'sub' }, `Source slots to fill (${D.unverified.pending_slots.length})`),
-      h('div', { class: 'list' }, D.unverified.pending_slots.map((p) => { const el = IX.el[p.element_id]; return h('button', { type: 'button', class: 'card', onclick: () => el && elementSheet(el) }, h('span', { class: 'tag tag-pend' }, 'To fill'), h('span', { class: 'card-main' }, h('span', { class: 'card-title' }, el ? el.title : p.element_id), h('span', { class: 'card-meta' }, p.slot_name || p.slot)), h('span', { class: 'card-go' }, '›')); })));
+    root.append(h('h3', { class: 'sub' }, 'Items marked UNVERIFIED'), h('div', { class: 'list' }, D.unverified.items.map((u) => h('div', { class: 'card static' }, h('span', { class: 'tag tag-uv' }, u.id), h('span', { class: 'card-main' }, h('span', { class: 'card-short pre' }, u.text), u.applies_to ? h('span', { class: 'card-meta' }, 'Applies to: ' + u.applies_to) : null)))),
+      h('h3', { class: 'sub' }, `Source slots still to fill (${D.unverified.pending_slots.length})`),
+      h('div', { class: 'list' }, D.unverified.pending_slots.map((p) => { const el = IX.el[p.element_id]; return h('button', { type: 'button', class: 'card', onclick: () => el && elementSheet(el) }, h('span', { class: 'tag tag-pend' }, 'Still to fill'), h('span', { class: 'card-main' }, h('span', { class: 'card-title' }, el ? el.title : p.element_id), h('span', { class: 'card-meta' }, p.slot_name || p.slot)), h('span', { class: 'card-go' }, '›')); })));
   }
 }
 function libBlocks(it) {
@@ -605,7 +605,7 @@ export function renderSettings(root) {
   const m = D.meta;
   const disc = D.library.items.find((x) => x.id === 'lib-unverified') || D.library.items.find((x) => (x.blocks || []).some((b) => b.type === 'Callout' && b.lead === 'Disclaimer'));
   const discBlock = disc && disc.blocks.find((b) => b.type === 'Callout' && b.lead === 'Disclaimer');
-  root.append(h('section', { class: 'panel' }, h('h2', null, 'Type size'), seg([[0, 'Standard'], [1, 'Large'], [2, 'Extra large']], P.font || 0, (v) => { P.font = v; save(); applyFont(); rerender(); })),
+  root.append(h('section', { class: 'panel' }, h('h2', null, 'Text size'), seg([[0, 'Standard'], [1, 'Large'], [2, 'Extra large']], P.font || 0, (v) => { P.font = v; save(); applyFont(); rerender(); })),
     D.meta && D.meta.sample ? h('div', { class: 'callout sample-banner', role: 'status' }, h('b', null, 'Sample data'), h('p', null, 'The current build uses placeholder items so the app can be tested. They are not Canadian legal questions and must not be treated as official content.')) : null,
     h('section', { class: 'panel' }, h('h2', null, 'Content'), h('dl', { class: 'props' },
       h('dt', null, 'Content version'), h('dd', null, m.content_version), h('dt', null, 'Generated at'), h('dd', null, m.generated_at), h('dt', null, 'Source check'), h('dd', null, m.last_checked || '—'), h('dt', null, 'Schema'), h('dd', null, m.schema_version), h('dt', null, 'App version'), h('dd', null, window.__BUILD__ || 'dev'))),
@@ -621,7 +621,7 @@ export function renderGlossary(root) {
   root.append(screenHead('Glossary', { iconName: 'abc', showRoute: false }));
   const all = D.terms.items.slice().sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
   const schemes = [...new Set(all.map((t) => t.scheme))];
-  const input = h('input', { type: 'search', class: 'search', placeholder: 'Search terms', 'aria-label': 'Search terms', value: gloss.q, autocomplete: 'off' });
+  const input = h('input', { type: 'search', class: 'search', placeholder: 'Search defined terms', 'aria-label': 'Search defined terms', value: gloss.q, autocomplete: 'off' });
   const count = h('p', { class: 'muted small', 'aria-live': 'polite' });
   const rows = all.map((t) => {
     const el = h('button', { type: 'button', class: 'card term-card', onclick: () => termSheet(t) },
@@ -642,7 +642,7 @@ export function renderGlossary(root) {
     count.textContent = `${n} / ${all.length} terms · tap for the verbatim definition and source`;
     empty.hidden = n > 0;
   };
-  const empty = h('p', { class: 'muted' }, 'No matches.');
+  const empty = h('p', { class: 'muted' }, 'No terms match this search.');
   input.addEventListener('input', () => { gloss.q = input.value; apply(); });
   const chipBox = h('div', { class: 'chips' });
   const drawChips = () => chipBox.replaceChildren(...[['', 'All'], ...schemes.map((x) => [x, SCHEME[x] || x])].map(([v, label]) => h('button', { type: 'button', class: 'chip' + (gloss.scheme === v ? ' on' : ''), 'aria-pressed': String(gloss.scheme === v), onclick: () => { gloss.scheme = v; drawChips(); apply(); } }, label)));

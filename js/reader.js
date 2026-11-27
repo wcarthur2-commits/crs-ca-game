@@ -1,8 +1,8 @@
 // Provision reader: full verbatim English text, never truncated or rewritten.
-import { h, icon, btn, sheet, closeSheets, toast } from './ui.js?v=202611270627';
-import { IX, P, save, nav, isNewItem } from './state.js?v=202611270627';
-import { provisionDepths } from './engine.js?v=202611270627';
-import { srcLink, elementSheet, termSheet, fullTerm, caveatNote } from './common.js?v=202611270627';
+import { h, icon, btn, sheet, closeSheets, toast } from './ui.js?v=202611271005';
+import { IX, P, save, nav, isNewItem } from './state.js?v=202611271005';
+import { provisionDepths } from './engine.js?v=202611271005';
+import { srcLink, elementSheet, termSheet, fullTerm, caveatNote } from './common.js?v=202611271005';
 
 const isHeading = (t) => /^\d+[A-Z]*\.\s/.test(t) || /^Part\s+(\d+[A-Z]*|[IVXLCDM]+)\b/.test(t) || /^Division \d+/.test(t) || /^Schedule /.test(t) || /^ITA\b/.test(t);
 export function resetReaderCache() {}

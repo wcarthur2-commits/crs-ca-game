@@ -1535,14 +1535,14 @@
       "Passport",
       "French address on lease"
      ],
-     "prompt": "What do you need first?",
+     "prompt": "What do you need from the client first?",
      "options": [
       {
        "id": "L2C-013-s1o1",
        "text": "Get a self-certification at opening",
        "risk": 0,
        "correct": true,
-       "explain": "s.274(1).",
+       "explain": "Section 274(1) requires a self-certification when the account is opened.",
        "source_id": "ITA"
       },
       {
@@ -1574,14 +1574,14 @@
      "evidence": [
       "Self-certification with TIN blank"
      ],
-     "prompt": "What now?",
+     "prompt": "The client has applied for a French TIN but does not have it yet. What should you do?",
      "options": [
       {
        "id": "L2C-013-s2o1",
        "text": "Record a reasonable explanation and ask for the TIN when available",
        "risk": 0,
        "correct": true,
-       "explain": "CRA para 8.12.",
+       "explain": "This is what the CRA guidance says to do (para 8.12).",
        "source_id": "CRA_CRS"
       },
       {
@@ -1589,7 +1589,7 @@
        "text": "Refuse the account",
        "risk": 2,
        "correct": false,
-       "explain": "Not required by CRA.",
+       "explain": "The CRA does not require you to refuse the account.",
        "source_id": "CRA_CRS"
       },
       {
@@ -1691,14 +1691,14 @@
      "evidence": [
       "Proposed s.271(5)"
      ],
-     "prompt": "What is the default under the bill?",
+     "prompt": "Under Bill C-31, what would the default rule be for crypto ETP sale proceeds?",
      "options": [
       {
        "id": "L2C-014-s1o1",
        "text": "Report under Part XXI and drop the same proceeds from Part XIX, unless we elect otherwise",
        "risk": 0,
        "correct": true,
-       "explain": "Proposed s.271(5).",
+       "explain": "This is the default under the proposed s.271(5).",
        "source_id": "C31"
       },
       {
@@ -1714,7 +1714,7 @@
        "text": "Report under neither",
        "risk": 3,
        "correct": false,
-       "explain": "One regime still reports.",
+       "explain": "One of the two regimes still reports the proceeds.",
        "source_id": "C31"
       }
      ]
@@ -1730,14 +1730,14 @@
      "evidence": [
       "Proposed s.299(11)"
      ],
-     "prompt": "Your answer?",
+     "prompt": "How do you answer the analyst?",
      "options": [
       {
        "id": "L2C-014-s2o1",
        "text": "Yes, an RCASP that is also an FI may rely on Part XIX due diligence",
        "risk": 0,
        "correct": true,
-       "explain": "Proposed s.299(11).",
+       "explain": "The proposed s.299(11) would allow this reliance.",
        "source_id": "CC_C31R"
       },
       {
@@ -1753,7 +1753,7 @@
        "text": "Only for entities",
        "risk": 1,
        "correct": false,
-       "explain": "Not limited to entities.",
+       "explain": "The reliance is not limited to entities.",
        "source_id": "CC_C31R"
       }
      ]
@@ -1769,14 +1769,14 @@
      "evidence": [
       "LEGISinfo page"
      ],
-     "prompt": "What do you say?",
+     "prompt": "What do you tell the board member?",
      "options": [
       {
        "id": "L2C-014-s3o1",
        "text": "No: Bill C-31 is at third reading, no Royal Assent as of 2026-11-27",
        "risk": 0,
        "correct": true,
-       "explain": "LEGISinfo.",
+       "explain": "LEGISinfo shows this status.",
        "source_id": "CC_LEGIS2"
       },
       {
@@ -1912,7 +1912,7 @@
        "text": "Excluded account",
        "risk": 3,
        "correct": false,
-       "explain": "Not on the excluded list.",
+       "explain": "It is not on the list of excluded accounts.",
        "source_id": "ITA"
       }
      ]
@@ -1928,14 +1928,14 @@
      "evidence": [
       "CRA guidance note"
      ],
-     "prompt": "Your answer?",
+     "prompt": "Which roles do you report for the settlor?",
      "options": [
       {
        "id": "L2C-015-s2o1",
        "text": "Report each role",
        "risk": 0,
        "correct": true,
-       "explain": "CRA para 12.58 note.",
+       "explain": "The CRA guidance says to report each role (note to para 12.58).",
        "source_id": "CRA_CRS"
       },
       {
@@ -1951,7 +1951,7 @@
        "text": "No roles",
        "risk": 3,
        "correct": false,
-       "explain": "Roles are coded (CRS804-807).",
+       "explain": "Roles are reported, using codes CRS804 to CRS807.",
        "source_id": "CRA_XML28"
       }
      ]
@@ -2855,25 +2855,25 @@
     {
      "id": "p1",
      "left": "Crypto-asset",
-     "right": "Digital value on a cryptographically secured ledger",
+     "right": "Digital value recorded on a cryptographically secured ledger",
      "source_id": "C31"
     },
     {
      "id": "p2",
-     "left": "RCASP",
-     "right": "Business effectuating exchange transactions for customers",
+     "left": "RCASP (reporting crypto-asset service provider)",
+     "right": "A business that effectuates exchange transactions for customers",
      "source_id": "C31"
     },
     {
      "id": "p3",
      "left": "Exchange transaction",
-     "right": "Crypto for fiat, or crypto for crypto",
+     "right": "Swapping crypto for fiat money, or crypto for other crypto",
      "source_id": "C31"
     },
     {
      "id": "p4",
      "left": "Reportable retail payment transaction",
-     "right": "Transfer for goods or services over 50,000 USD",
+     "right": "A crypto payment for goods or services worth over 50,000 USD",
      "source_id": "C31"
     },
     {
@@ -2979,19 +2979,19 @@
      "id": "i1",
      "text": "Bitcoin",
      "bucket": 0,
-     "explain": "A crypto-asset with no exclusion.",
+     "explain": "It is a crypto-asset and no exclusion applies.",
      "source_id": "C31"
     },
     {
      "id": "i2",
-     "text": "A CBDC",
+     "text": "A central bank digital currency (CBDC)",
      "bucket": 1,
      "explain": "CBDCs are excluded by the definition.",
      "source_id": "C31"
     },
     {
      "id": "i3",
-     "text": "A SEMP stablecoin",
+     "text": "A stablecoin that is a specified electronic money product (SEMP)",
      "bucket": 1,
      "explain": "SEMPs are excluded and treated as fiat currency.",
      "source_id": "C31"
@@ -3007,14 +3007,14 @@
      "id": "i5",
      "text": "A closed-loop token adequately determined not usable for payment or investment",
      "bucket": 1,
-     "explain": "Third exclusion, once adequately determined.",
+     "explain": "It falls under the third exclusion, once the RCASP has adequately determined this.",
      "source_id": "C31"
     },
     {
      "id": "i6",
      "text": "A governance token traded on exchanges",
      "bucket": 0,
-     "explain": "Tradeable at market value, so usable for investment.",
+     "explain": "It can be traded at market value, so it is usable for investment.",
      "source_id": "C31"
     }
    ],
@@ -3137,44 +3137,44 @@
    "items": [
     {
      "id": "i1",
-     "text": "User buys ETH with CAD",
+     "text": "A user buys ETH with CAD",
      "bucket": 0,
-     "explain": "Acquisition against fiat currency.",
+     "explain": "This is an acquisition of crypto against fiat currency.",
      "source_id": "C31"
     },
     {
      "id": "i2",
-     "text": "User sells BTC for USD",
+     "text": "A user sells BTC for USD",
      "bucket": 1,
-     "explain": "Disposition against fiat currency.",
+     "explain": "This is a disposal of crypto against fiat currency.",
      "source_id": "C31"
     },
     {
      "id": "i3",
-     "text": "User swaps ETH for SOL",
+     "text": "A user swaps ETH for SOL",
      "bucket": 2,
-     "explain": "Exchange between relevant crypto-assets: (iv) for SOL, (v) for ETH.",
+     "explain": "This is an exchange between relevant crypto-assets: report SOL under (iv) and ETH under (v).",
      "source_id": "C31"
     },
     {
      "id": "i4",
-     "text": "User pays 60,000 USD in BTC for a car via your merchant service",
+     "text": "A user pays 60,000 USD in BTC for a car through your merchant service",
      "bucket": 3,
-     "explain": "Transfer for goods over 50,000 USD.",
+     "explain": "This is a transfer for goods worth more than 50,000 USD.",
      "source_id": "C31"
     },
     {
      "id": "i5",
-     "text": "User receives staking rewards",
+     "text": "A user receives staking rewards",
      "bucket": 4,
-     "explain": "Inbound transfer, with transfer type where known.",
+     "explain": "This is an inbound transfer; show the transfer type where known.",
      "source_id": "C31"
     },
     {
      "id": "i6",
-     "text": "User withdraws BTC to a hardware wallet",
+     "text": "A user withdraws BTC to a hardware wallet",
      "bucket": 4,
-     "explain": "Outbound transfer; check (ix) for unknown wallets.",
+     "explain": "This is an outbound transfer; also check item (ix) for transfers to unknown wallets.",
      "source_id": "C31"
     }
    ],
@@ -3292,37 +3292,37 @@
     {
      "id": "s2",
      "text": "Confirm its reasonableness against AML/KYC information",
-     "explain": "s.299(2)(b).",
+     "explain": "See s.299(2)(b).",
      "source_id": "C31"
     },
     {
      "id": "s1",
      "text": "Obtain a valid self-certification when establishing the relationship",
-     "explain": "s.299(6) and s.299(2)(a).",
+     "explain": "See s.299(6) and s.299(2)(a).",
      "source_id": "C31"
     },
     {
      "id": "s3",
      "text": "Identify reportable users and controlling persons",
-     "explain": "s.299(1)-(4).",
+     "explain": "See s.299(1)-(4).",
      "source_id": "C31"
     },
     {
      "id": "s5",
      "text": "File the electronic return before May 2 of the next year",
-     "explain": "s.300(1)-(2).",
+     "explain": "See s.300(1)-(2).",
      "source_id": "C31"
     },
     {
      "id": "s6",
      "text": "Keep records for at least six years",
-     "explain": "s.301(3).",
+     "explain": "See s.301(3).",
      "source_id": "C31"
     },
     {
      "id": "s4",
      "text": "Aggregate transactions per user and crypto-asset type",
-     "explain": "s.298(1)(d).",
+     "explain": "See s.298(1)(d).",
      "source_id": "C31"
     }
    ],
@@ -3429,7 +3429,7 @@
      "id": "l1",
      "text": "We collect name, address, tax residence and date of birth.",
      "is_error": false,
-     "explain": "Correct: these are s.299(8)(b) items (plus TIN).",
+     "explain": "This line is correct: these are s.299(8)(b) items, together with the TIN.",
      "source_id": "C31"
     },
     {
@@ -3443,7 +3443,7 @@
      "id": "l3",
      "text": "We also collect place of birth for CARF reporting.",
      "is_error": true,
-     "explain": "Not required by s.298(1)(a); collect only if needed for other reasons.",
+     "explain": "Place of birth is not required by s.298(1)(a); collect it only if needed for other reasons.",
      "source_id": "C31"
     },
     {
@@ -3457,7 +3457,7 @@
      "id": "l5",
      "text": "Users who refuse a TIN may face a $500 penalty per failure.",
      "is_error": false,
-     "explain": "Correct: s.303(3), subject to its exceptions.",
+     "explain": "This line is correct under s.303(3), subject to its exceptions.",
      "source_id": "C31"
     }
    ],
@@ -3559,14 +3559,14 @@
    "steps": [
     {
      "id": "st1",
-     "prompt": "ZetaEx (resident abroad) starts marketing to and serving Canadian customers. First question?",
+     "prompt": "ZetaEx, an exchange resident abroad, starts marketing to and serving Canadian customers. What should you ask first?",
      "options": [
       {
        "id": "st1o1",
        "text": "Does it carry on a business in Canada (s.297(1)(d))?",
        "risk": 0,
        "correct": true,
-       "explain": "That is the nexus to test first.",
+       "explain": "This is the link to Canada (nexus) to test first.",
        "source_id": "C31"
       },
       {
@@ -3574,15 +3574,15 @@
        "text": "Is it a Canadian bank?",
        "risk": 2,
        "correct": false,
-       "explain": "Not relevant to RCASP nexus.",
+       "explain": "Being a bank is not relevant to the RCASP nexus tests.",
        "source_id": "C31"
       },
       {
        "id": "st1o3",
-       "text": "Ignore Canada: it is foreign",
+       "text": "Ignore Canada, because ZetaEx is foreign",
        "risk": 3,
        "correct": false,
-       "explain": "Nexus (d) can catch foreign RCASPs.",
+       "explain": "Nexus (d) can apply to foreign RCASPs too.",
        "source_id": "C31"
       }
      ],
@@ -3599,19 +3599,19 @@
     },
     {
      "id": "st2",
-     "prompt": "Its home country is a partner jurisdiction and it reports CARF there as a resident. Effect?",
+     "prompt": "ZetaEx's home country is a partner jurisdiction, and ZetaEx does its CARF reporting there as a resident. What is the effect in Canada?",
      "options": [
       {
        "id": "st2o1",
-       "text": "Relief under s.297(3)",
+       "text": "It gets relief under s.297(3)",
        "risk": 0,
        "correct": true,
-       "explain": "Equivalent requirements completed as a resident of a partner jurisdiction.",
+       "explain": "It completes equivalent requirements as a resident of a partner jurisdiction.",
        "source_id": "C31"
       },
       {
        "id": "st2o2",
-       "text": "No relief",
+       "text": "It gets no relief",
        "risk": 2,
        "correct": false,
        "explain": "Section 297(3) applies.",
@@ -3619,10 +3619,10 @@
       },
       {
        "id": "st2o3",
-       "text": "Relief only after notifying the Minister",
+       "text": "It gets relief only after notifying the Minister",
        "risk": 1,
        "correct": false,
-       "explain": "Notification is for s.297(7).",
+       "explain": "Notification is needed only for the s.297(7) relief.",
        "source_id": "C31"
       }
      ],
@@ -3646,23 +3646,23 @@
        "text": "Transactions through the Canadian branch are reported in Canada (s.297(2))",
        "risk": 0,
        "correct": true,
-       "explain": "Branch override.",
+       "explain": "The branch override in s.297(2) applies.",
        "source_id": "C31"
       },
       {
        "id": "st3o2",
-       "text": "Nothing",
+       "text": "Nothing changes",
        "risk": 3,
        "correct": false,
-       "explain": "The override applies.",
+       "explain": "The branch override applies, so something does change.",
        "source_id": "C31"
       },
       {
        "id": "st3o3",
-       "text": "All its global users become Canadian-reportable",
+       "text": "All its users worldwide become reportable in Canada",
        "risk": 2,
        "correct": false,
-       "explain": "Only branch transactions.",
+       "explain": "Only transactions through the Canadian branch are affected.",
        "source_id": "C31"
       }
      ],
@@ -3679,22 +3679,22 @@
     },
     {
      "id": "st4",
-     "prompt": "The CRA partner list is not yet published. What do you do?",
+     "prompt": "The CRA has not yet published its list of partner jurisdictions. What do you do?",
      "options": [
       {
        "id": "st4o1",
        "text": "Record the dependency and re-check the CRA list before relying on relief",
        "risk": 0,
        "correct": true,
-       "explain": "Partner list unpublished (U6).",
+       "explain": "The partner list is not yet published (open point U6).",
        "source_id": "C31"
       },
       {
        "id": "st4o2",
-       "text": "Assume relief",
+       "text": "Assume the relief applies",
        "risk": 2,
        "correct": false,
-       "explain": "Unsafe.",
+       "explain": "This is unsafe until the list is published.",
        "source_id": "C31"
       },
       {
@@ -3702,7 +3702,7 @@
        "text": "Assume no relief and stop all Canadian trades",
        "risk": 1,
        "correct": false,
-       "explain": "Overreaction.",
+       "explain": "This is an overreaction.",
        "source_id": "C31"
       }
      ],
@@ -3837,22 +3837,22 @@
    "steps": [
     {
      "id": "st1",
-     "prompt": "A private holding company opens an account. It self-certifies residence in Canada. Next step?",
+     "prompt": "A private holding company opens an account. It self-certifies residence in Canada. What is the next step?",
      "options": [
       {
        "id": "st1o1",
-       "text": "Determine if it is an excluded person or active entity",
+       "text": "Determine whether it is an excluded person or an active entity",
        "risk": 0,
        "correct": true,
-       "explain": "Needed under s.299(3).",
+       "explain": "This is required under s.299(3).",
        "source_id": "C31"
       },
       {
        "id": "st1o2",
-       "text": "Report nothing: it is Canadian",
+       "text": "Report nothing, because it is Canadian",
        "risk": 3,
        "correct": false,
-       "explain": "Canada is reportable.",
+       "explain": "Canada is a reportable jurisdiction too.",
        "source_id": "C31"
       },
       {
@@ -3860,7 +3860,7 @@
        "text": "Ask only for the TIN",
        "risk": 2,
        "correct": false,
-       "explain": "Incomplete.",
+       "explain": "This is incomplete.",
        "source_id": "C31"
       }
      ],
@@ -3877,27 +3877,27 @@
     },
     {
      "id": "st2",
-     "prompt": "It has 80% passive income. Active entity under para (a)?",
+     "prompt": "The company has 80% passive income. Is it an active entity under paragraph (a)?",
      "options": [
       {
        "id": "st2o1",
        "text": "No: passive income must be less than 50%",
        "risk": 0,
        "correct": true,
-       "explain": "Para (a).",
+       "explain": "This is the test in paragraph (a).",
        "source_id": "C31"
       },
       {
        "id": "st2o2",
-       "text": "Yes",
+       "text": "Yes, it is an active entity",
        "risk": 2,
        "correct": false,
-       "explain": "Fails the test.",
+       "explain": "It fails the test.",
        "source_id": "C31"
       },
       {
        "id": "st2o3",
-       "text": "Only if listed",
+       "text": "Only if it is listed",
        "risk": 1,
        "correct": false,
        "explain": "Listing is a different test.",
@@ -3917,30 +3917,30 @@
     },
     {
      "id": "st3",
-     "prompt": "It is not active and not excluded. What else?",
+     "prompt": "The company is neither an active entity nor an excluded person. What else must you do?",
      "options": [
       {
        "id": "st3o1",
        "text": "Identify controlling persons who are reportable persons",
        "risk": 0,
        "correct": true,
-       "explain": "Section 299(4).",
+       "explain": "This is required by section 299(4).",
        "source_id": "C31"
       },
       {
        "id": "st3o2",
-       "text": "Nothing else",
+       "text": "Nothing else is needed",
        "risk": 3,
        "correct": false,
-       "explain": "Look-through applies.",
+       "explain": "The look-through to controlling persons applies.",
        "source_id": "C31"
       },
       {
        "id": "st3o3",
-       "text": "Treat as a financial institution",
+       "text": "Treat it as a financial institution",
        "risk": 2,
        "correct": false,
-       "explain": "No basis.",
+       "explain": "There is no basis for this.",
        "source_id": "C31"
       }
      ],
@@ -3957,27 +3957,27 @@
     },
     {
      "id": "st4",
-     "prompt": "A sister fund is managed by a trust company and trades crypto. Excluded as an FI?",
+     "prompt": "A sister fund is managed by a trust company and trades crypto. Is it excluded as a financial institution?",
      "options": [
       {
        "id": "st4o1",
-       "text": "No: para (b) investment entities are not excluded persons",
+       "text": "No: investment entities under paragraph (b) are not excluded persons",
        "risk": 0,
        "correct": true,
-       "explain": "Excluded person para (f).",
+       "explain": "See paragraph (f) of the excluded person definition.",
        "source_id": "C31"
       },
       {
        "id": "st4o2",
-       "text": "Yes, all FIs are excluded",
+       "text": "Yes, all financial institutions are excluded",
        "risk": 2,
        "correct": false,
-       "explain": "Not para (b) IEs.",
+       "explain": "Investment entities under paragraph (b) are not excluded.",
        "source_id": "C31"
       },
       {
        "id": "st4o3",
-       "text": "Only if Canadian",
+       "text": "Only if it is Canadian",
        "risk": 1,
        "correct": false,
        "explain": "Residence is not the test.",
@@ -4285,37 +4285,37 @@
     },
     {
      "id": "i2",
-     "text": "Reportable jurisdiction (any, incl. Canada)",
+     "text": "Reportable jurisdiction (any jurisdiction, including Canada)",
      "bucket": 1,
-     "explain": "OECD: jurisdictions on a published list.",
+     "explain": "The OECD model uses jurisdictions on a published list.",
      "source_id": "C31"
     },
     {
      "id": "i3",
      "text": "Record retention (six years)",
      "bucket": 1,
-     "explain": "OECD: not less than five years.",
+     "explain": "The OECD model requires not less than five years.",
      "source_id": "C31"
     },
     {
      "id": "i4",
      "text": "Retail payment threshold (50,000 USD)",
      "bucket": 0,
-     "explain": "Same threshold.",
+     "explain": "The threshold is the same.",
      "source_id": "C31"
     },
     {
      "id": "i5",
      "text": "RCASP definition",
      "bucket": 0,
-     "explain": "Same in substance.",
+     "explain": "The definition is the same in substance.",
      "source_id": "C31"
     },
     {
      "id": "i6",
      "text": "Management nexus only for partnerships",
      "bucket": 1,
-     "explain": "OECD: any entity managed from the jurisdiction.",
+     "explain": "The OECD model covers any entity managed from the jurisdiction.",
      "source_id": "C31"
     }
    ],
@@ -4424,21 +4424,21 @@
      "id": "l1",
      "text": "Bill C-31 is not yet law as of 27 November 2026.",
      "is_error": false,
-     "explain": "Correct: third reading in the House of Commons, no Royal Assent.",
+     "explain": "This line is correct: the bill is at third reading in the House of Commons and has no Royal Assent.",
      "source_id": "C31"
     },
     {
      "id": "l2",
      "text": "Part XXI would apply from the 2026 calendar year.",
      "is_error": true,
-     "explain": "Clause 99(2): 2027 and subsequent calendar years.",
+     "explain": "Clause 99(2) applies Part XXI to the 2027 and subsequent calendar years.",
      "source_id": "C31"
     },
     {
      "id": "l3",
      "text": "The first return is due before May 2, 2028.",
      "is_error": false,
-     "explain": "Correct as derived from s.300(1) and clause 99(2); not a published CRA date.",
+     "explain": "This line is correct, as derived from s.300(1) and clause 99(2); it is not a date published by the CRA.",
      "source_id": "C31"
     },
     {
@@ -4452,7 +4452,7 @@
      "id": "l5",
      "text": "Records must be kept for five years.",
      "is_error": true,
-     "explain": "At least six years (s.301(3)).",
+     "explain": "Records must be kept for at least six years (s.301(3)).",
      "source_id": "C31"
     }
    ],
@@ -4550,14 +4550,14 @@
    "items": [
     {
      "id": "i1",
-     "text": "A SEMP wallet held by an e-money issuer",
+     "text": "A wallet of specified electronic money (SEMP) held by an e-money issuer",
      "bucket": 0,
      "explain": "SEMP accounts are depository accounts; SEMPs are not relevant crypto-assets.",
      "source_id": "C31"
     },
     {
      "id": "i2",
-     "text": "A retail CBDC account",
+     "text": "A retail central bank digital currency (CBDC) account",
      "bucket": 0,
      "explain": "CBDC accounts are depository accounts; CBDCs are excluded from CARF.",
      "source_id": "C31"
@@ -4573,21 +4573,21 @@
      "id": "i4",
      "text": "A user swapping ETH for BTC on an exchange",
      "bucket": 1,
-     "explain": "Exchange transaction between relevant crypto-assets.",
+     "explain": "This is an exchange transaction between relevant crypto-assets.",
      "source_id": "C31"
     },
     {
      "id": "i5",
      "text": "A user buying SOL for CAD",
      "bucket": 1,
-     "explain": "Exchange transaction against fiat.",
+     "explain": "This is an exchange transaction against fiat currency.",
      "source_id": "C31"
     },
     {
      "id": "i6",
      "text": "A 60,000 USD crypto payment to a merchant via a processor",
      "bucket": 1,
-     "explain": "Reportable retail payment transaction.",
+     "explain": "This is a reportable retail payment transaction.",
      "source_id": "C31"
     }
    ],

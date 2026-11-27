@@ -1,9 +1,9 @@
 // Boot, router, layout (sidebar on wide screens), service worker.
-import { h, icon, closeSheets } from './ui.js?v=202611270627';
-import {  D, P, loadContent, loadProgress, save, nav, route, unreadNews, TRACK, trackShort  } from './state.js?v=202611270627';
-import * as S from './screens.js?v=202611270627';
-import { renderPlay } from './play.js?v=202611270627';
-import { renderReader } from './reader.js?v=202611270627';
+import { h, icon, closeSheets } from './ui.js?v=202611271005';
+import {  D, P, loadContent, loadProgress, save, nav, route, unreadNews, TRACK, trackShort  } from './state.js?v=202611271005';
+import * as S from './screens.js?v=202611271005';
+import { renderPlay } from './play.js?v=202611271005';
+import { renderReader } from './reader.js?v=202611271005';
 
 const NAV = [
   ['#/home', 'home', 'Home'], ['#/tonight', 'play', 'Tonight'], ['#/games', 'games', 'Games'], ['#/map', 'map', 'Map'], ['#/glossary', 'abc', 'Glossary'],
@@ -83,5 +83,5 @@ function registerSW() {
   });
 }
 
-window.__BUILD__ = '202611270627';
+window.__BUILD__ = '202611271005';
 boot().catch((err) => { console.error(err); if (window.__amFail) window.__amFail(err); });

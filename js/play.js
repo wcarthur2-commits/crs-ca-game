@@ -1,12 +1,11 @@
 // Session runner and the game engines for every level kind.
-import { h, icon, btn, ring, bar, sheet, toast } from './ui.js?v=202611270627';
-import { D, IX, P, save, nav, route, trackName } from './state.js?v=202611270627';
-import { rng, shuffle, score, quickPoints, writeKeywordHits, dayKey, badgeEarned, mastery, noteQuickfire } from './engine.js?v=202611270627';
-import { srcLink, quoteBlock, detailSheet, statusChips, legalNotes, screenHead, elementSheet } from './common.js?v=202611270627';
-import { treeWalker } from './screens.js?v=202611270627';
+import { h, icon, btn, ring, bar, sheet, toast } from './ui.js?v=202611271005';
+import { D, IX, P, save, nav, route, trackName } from './state.js?v=202611271005';
+import { rng, shuffle, score, quickPoints, writeKeywordHits, dayKey, badgeEarned, mastery, noteQuickfire } from './engine.js?v=202611271005';
+import { srcLink, quoteBlock, detailSheet, statusChips, legalNotes, screenHead, elementSheet, kindLabel } from './common.js?v=202611271005';
+import { treeWalker } from './screens.js?v=202611271005';
 
 const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
-const kindLabel = (k) => (D.levels.kinds || {})[k] || k;
 
 // ---------- session ----------
 export function startSession(queue, { label, target, night = false, seed = Date.now() % 1e6 }) {
@@ -43,7 +42,7 @@ function finishItem(item, sc, extra = {}) {
 let live = null; // transient state for the current item
 export function renderPlay(root) {
   const ses = P.session;
-  if (!ses || !ses.queue.length) { root.append(screenHead('Session', { showRoute: false }), h('div', { class: 'empty-cta' }, btn('Go to Tonight', () => nav('#/tonight'), 'primary'))); return; }
+  if (!ses || !ses.queue.length) { root.append(screenHead('Session', { showRoute: false }), h('p', { class: 'muted' }, 'There is no session in progress.'), h('div', { class: 'empty-cta' }, btn('Go to Tonight’s session', () => nav('#/tonight'), 'primary'))); return; }
   if (ses.pos >= ses.queue.length) return renderSummary(root, ses);
   const item = ses.queue[ses.pos];
   const done = ses.results.length > ses.pos;
@@ -71,7 +70,7 @@ function resultPanel(sc, ctx, extra) {
   const stars = sc >= 90 ? 3 : sc >= 60 ? 2 : sc > 0 ? 1 : 0;
   return h('div', { class: 'result pop' },
     h('div', { class: 'stars', 'aria-label': `${stars}  stars` }, [0, 1, 2].map((i) => icon('star', 30, i < stars ? 'on' : ''))),
-    h('div', { class: 'result-score' }, h('b', null, String(sc)), h('span', null, 'pts')),
+    h('div', { class: 'result-score' }, h('b', null, String(sc)), h('span', null, 'points')),
     extra || null,
     btn('Next ›', ctx.next, 'primary big'));
 }
